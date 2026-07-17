@@ -1,0 +1,1801 @@
+SurveyID,EmployeeID,Quarter,Department,TenureYears,EngagementScore,ManagerSupport,CareerGrowth,WorkLifeBalance,Recognition,eNPS_Category,OpenComment,CommentSentiment
+1,1,2025-Q3,Sales,5.3,9.0,9,9,8,8,Promoter,Happy with the growth opportunities here.,positive
+2,1,2025-Q4,Sales,5.3,9.3,9,8,10,10,Promoter,Leadership communicates clearly and often.,positive
+3,1,2026-Q1,Sales,5.3,8.9,8,10,8,9,Promoter,I feel supported by my manager.,positive
+4,1,2026-Q2,Sales,5.3,9.6,10,9,7,10,Promoter,I feel supported by my manager.,positive
+5,2,2025-Q3,Sales,0.4,8.2,8,7,8,7,Promoter,Proud to work on meaningful projects.,positive
+6,2,2025-Q4,Sales,0.4,6.6,5,7,4,5,Passive,Workload is manageable most weeks.,neutral
+7,2,2026-Q1,Sales,0.4,7.0,5,6,9,6,Passive,No strong opinion either way this quarter.,neutral
+8,2,2026-Q2,Sales,0.4,8.0,9,9,7,6,Passive,Proud to work on meaningful projects.,positive
+9,3,2025-Q3,Sales,4.3,9.6,10,9,9,9,Promoter,Proud to work on meaningful projects.,positive
+10,3,2025-Q4,Sales,4.3,10.0,10,9,8,10,Promoter,Proud to work on meaningful projects.,positive
+11,3,2026-Q1,Sales,4.3,10.0,9,10,10,8,Promoter,Great team culture and collaboration.,positive
+12,3,2026-Q2,Sales,4.3,9.2,8,8,7,10,Promoter,Happy with the growth opportunities here.,positive
+13,4,2025-Q3,Human Resources,2.2,6.8,7,8,7,6,Passive,"Things are okay, nothing stands out.",neutral
+14,4,2025-Q4,Human Resources,2.2,6.9,7,5,7,7,Passive,"Things are okay, nothing stands out.",neutral
+15,4,2026-Q1,Human Resources,2.2,6.7,6,6,8,8,Passive,Workload is manageable most weeks.,neutral
+16,4,2026-Q2,Human Resources,2.2,7.1,6,7,8,6,Passive,No strong opinion either way this quarter.,neutral
+17,5,2025-Q3,Human Resources,3.3,6.4,6,6,7,4,Passive,Workload is manageable most weeks.,neutral
+18,5,2025-Q4,Human Resources,3.3,6.0,6,7,9,3,Detractor,No strong opinion either way this quarter.,neutral
+19,5,2026-Q1,Human Resources,3.3,6.6,6,4,7,7,Passive,No strong opinion either way this quarter.,neutral
+20,5,2026-Q2,Human Resources,3.3,6.6,5,6,7,6,Passive,No strong opinion either way this quarter.,neutral
+21,6,2025-Q3,IT,0.2,9.4,9,8,10,8,Promoter,Great team culture and collaboration.,positive
+22,6,2025-Q4,IT,0.2,9.1,9,9,9,8,Promoter,Happy with the growth opportunities here.,positive
+23,6,2026-Q1,IT,0.2,10.0,10,10,10,8,Promoter,I feel supported by my manager.,positive
+24,6,2026-Q2,IT,0.2,9.2,9,9,7,6,Promoter,Leadership communicates clearly and often.,positive
+25,7,2025-Q3,Human Resources,0.8,8.1,9,10,7,9,Promoter,Proud to work on meaningful projects.,positive
+26,7,2025-Q4,Human Resources,0.8,6.7,6,4,6,7,Passive,No strong opinion either way this quarter.,neutral
+27,7,2026-Q1,Human Resources,0.8,7.3,9,9,5,7,Passive,"Things are okay, nothing stands out.",neutral
+28,7,2026-Q2,Human Resources,0.8,6.7,7,8,8,5,Passive,No strong opinion either way this quarter.,neutral
+29,8,2025-Q3,Sales,1.1,7.8,6,7,7,6,Passive,Great team culture and collaboration.,positive
+30,8,2025-Q4,Sales,1.1,8.0,7,6,8,6,Passive,I feel supported by my manager.,positive
+31,8,2026-Q1,Sales,1.1,6.8,6,7,5,6,Passive,No strong opinion either way this quarter.,neutral
+32,8,2026-Q2,Sales,1.1,7.9,7,8,8,9,Passive,Great team culture and collaboration.,positive
+33,9,2025-Q3,R&D,0.1,7.4,9,6,5,8,Passive,No strong opinion either way this quarter.,neutral
+34,9,2025-Q4,R&D,0.1,7.5,9,8,7,7,Passive,Proud to work on meaningful projects.,positive
+35,9,2026-Q1,R&D,0.1,7.2,7,7,9,9,Passive,"Things are okay, nothing stands out.",neutral
+36,9,2026-Q2,R&D,0.1,6.8,8,5,5,6,Passive,"Things are okay, nothing stands out.",neutral
+37,10,2025-Q3,Finance,2.0,8.2,7,10,6,8,Promoter,Proud to work on meaningful projects.,positive
+38,10,2025-Q4,Finance,2.0,8.4,8,8,8,8,Promoter,Leadership communicates clearly and often.,positive
+39,10,2026-Q1,Finance,2.0,8.6,10,7,9,8,Promoter,Happy with the growth opportunities here.,positive
+40,10,2026-Q2,Finance,2.0,8.4,8,8,7,8,Promoter,Great team culture and collaboration.,positive
+41,11,2025-Q3,R&D,8.4,7.6,8,7,4,8,Passive,I feel supported by my manager.,positive
+42,11,2025-Q4,R&D,8.4,8.1,8,8,9,7,Promoter,Happy with the growth opportunities here.,positive
+43,11,2026-Q1,R&D,8.4,7.9,7,5,7,6,Passive,Happy with the growth opportunities here.,positive
+44,11,2026-Q2,R&D,8.4,8.7,8,8,7,8,Promoter,Proud to work on meaningful projects.,positive
+45,12,2025-Q3,R&D,7.8,6.5,7,5,7,6,Passive,Workload is manageable most weeks.,neutral
+46,12,2025-Q4,R&D,7.8,6.7,6,7,7,7,Passive,No strong opinion either way this quarter.,neutral
+47,12,2026-Q1,R&D,7.8,6.1,6,7,6,5,Passive,No strong opinion either way this quarter.,neutral
+48,12,2026-Q2,R&D,7.8,7.0,7,7,4,7,Passive,No strong opinion either way this quarter.,neutral
+49,13,2025-Q3,Sales,6.8,5.3,6,4,6,5,Detractor,No strong opinion either way this quarter.,neutral
+50,13,2025-Q4,Sales,6.8,6.3,4,4,6,7,Passive,Workload is manageable most weeks.,neutral
+51,13,2026-Q1,Sales,6.8,6.6,7,6,6,5,Passive,Workload is manageable most weeks.,neutral
+52,13,2026-Q2,Sales,6.8,7.0,7,6,10,6,Passive,Workload is manageable most weeks.,neutral
+53,14,2025-Q3,R&D,9.2,8.5,9,9,8,8,Promoter,Proud to work on meaningful projects.,positive
+54,14,2025-Q4,R&D,9.2,9.8,10,9,9,10,Promoter,I feel supported by my manager.,positive
+55,14,2026-Q1,R&D,9.2,9.3,10,9,9,9,Promoter,Leadership communicates clearly and often.,positive
+56,14,2026-Q2,R&D,9.2,9.4,8,7,10,8,Promoter,Happy with the growth opportunities here.,positive
+57,15,2025-Q3,R&D,1.4,7.8,6,9,8,7,Passive,Proud to work on meaningful projects.,positive
+58,15,2025-Q4,R&D,1.4,7.7,7,6,7,5,Passive,Leadership communicates clearly and often.,positive
+59,15,2026-Q1,R&D,1.4,8.0,8,6,6,9,Promoter,I feel supported by my manager.,positive
+60,15,2026-Q2,R&D,1.4,8.3,8,6,9,7,Promoter,Proud to work on meaningful projects.,positive
+61,16,2025-Q3,IT,6.2,6.5,5,5,6,5,Passive,No strong opinion either way this quarter.,neutral
+62,16,2025-Q4,IT,6.2,6.4,5,5,8,7,Passive,"Things are okay, nothing stands out.",neutral
+63,16,2026-Q1,IT,6.2,6.3,6,6,7,5,Passive,"Things are okay, nothing stands out.",neutral
+64,16,2026-Q2,IT,6.2,5.7,6,6,6,4,Detractor,"Things are okay, nothing stands out.",neutral
+65,17,2025-Q3,Sales,3.2,10.0,10,9,6,7,Promoter,Great team culture and collaboration.,positive
+66,17,2025-Q4,Sales,3.2,9.9,9,6,8,9,Promoter,I feel supported by my manager.,positive
+67,17,2026-Q1,Sales,3.2,10.0,10,10,9,10,Promoter,Proud to work on meaningful projects.,positive
+68,17,2026-Q2,Sales,3.2,9.5,9,9,8,7,Promoter,Leadership communicates clearly and often.,positive
+69,18,2025-Q3,Finance,3.9,5.7,6,3,6,5,Detractor,No strong opinion either way this quarter.,neutral
+70,18,2025-Q4,Finance,3.9,5.1,5,5,4,3,Detractor,"Things are okay, nothing stands out.",neutral
+71,18,2026-Q1,Finance,3.9,6.0,7,6,6,5,Detractor,"Things are okay, nothing stands out.",neutral
+72,18,2026-Q2,Finance,3.9,5.6,6,3,5,4,Detractor,Workload is manageable most weeks.,neutral
+73,19,2025-Q3,Finance,3.8,5.9,6,4,5,6,Detractor,Workload is manageable most weeks.,neutral
+74,19,2025-Q4,Finance,3.8,6.0,6,5,5,5,Detractor,Workload is manageable most weeks.,neutral
+75,19,2026-Q1,Finance,3.8,5.6,6,6,5,3,Detractor,No strong opinion either way this quarter.,neutral
+76,19,2026-Q2,Finance,3.8,5.7,6,5,7,5,Detractor,No strong opinion either way this quarter.,neutral
+77,20,2025-Q3,IT,11.2,6.3,6,5,7,8,Passive,No strong opinion either way this quarter.,neutral
+78,20,2025-Q4,IT,11.2,5.2,4,6,4,6,Detractor,"Things are okay, nothing stands out.",neutral
+79,20,2026-Q1,IT,11.2,6.8,6,6,7,8,Passive,No strong opinion either way this quarter.,neutral
+80,20,2026-Q2,IT,11.2,6.6,7,6,7,6,Passive,No strong opinion either way this quarter.,neutral
+81,21,2025-Q3,R&D,0.6,7.1,8,6,6,7,Passive,No strong opinion either way this quarter.,neutral
+82,21,2025-Q4,R&D,0.6,8.0,9,7,9,7,Passive,Proud to work on meaningful projects.,positive
+83,21,2026-Q1,R&D,0.6,7.3,7,5,6,6,Passive,No strong opinion either way this quarter.,neutral
+84,21,2026-Q2,R&D,0.6,7.3,6,7,8,6,Passive,"Things are okay, nothing stands out.",neutral
+85,22,2025-Q3,Sales,17.1,4.3,5,6,2,4,Detractor,Feeling burnt out and under-supported.,negative
+86,22,2025-Q4,Sales,17.1,4.8,4,4,4,4,Detractor,Workload is manageable most weeks.,neutral
+87,22,2026-Q1,Sales,17.1,5.0,4,5,5,4,Detractor,No strong opinion either way this quarter.,neutral
+88,22,2026-Q2,Sales,17.1,4.7,7,5,5,3,Detractor,No strong opinion either way this quarter.,neutral
+89,23,2025-Q3,Sales,0.1,8.3,8,6,9,8,Promoter,Great team culture and collaboration.,positive
+90,23,2025-Q4,Sales,0.1,8.1,8,6,10,8,Promoter,Happy with the growth opportunities here.,positive
+91,23,2026-Q1,Sales,0.1,8.6,9,8,7,6,Promoter,Proud to work on meaningful projects.,positive
+92,23,2026-Q2,Sales,0.1,8.4,7,9,8,7,Promoter,Proud to work on meaningful projects.,positive
+93,24,2025-Q3,Sales,1.7,6.6,7,6,7,5,Passive,"Things are okay, nothing stands out.",neutral
+94,24,2025-Q4,Sales,1.7,5.8,6,5,7,4,Detractor,"Things are okay, nothing stands out.",neutral
+95,24,2026-Q1,Sales,1.7,7.5,7,9,10,9,Passive,Workload is manageable most weeks.,neutral
+96,24,2026-Q2,Sales,1.7,6.9,7,6,7,6,Passive,Workload is manageable most weeks.,neutral
+97,25,2025-Q3,IT,2.6,8.2,8,5,9,6,Promoter,Proud to work on meaningful projects.,positive
+98,25,2025-Q4,IT,2.6,8.4,8,7,8,7,Promoter,Leadership communicates clearly and often.,positive
+99,25,2026-Q1,IT,2.6,8.3,9,7,7,7,Promoter,Happy with the growth opportunities here.,positive
+100,25,2026-Q2,IT,2.6,8.8,9,8,10,10,Promoter,Leadership communicates clearly and often.,positive
+101,26,2025-Q3,Operations,1.8,7.5,6,8,5,5,Passive,No strong opinion either way this quarter.,neutral
+102,26,2025-Q4,Operations,1.8,7.7,7,8,4,7,Passive,Proud to work on meaningful projects.,positive
+103,26,2026-Q1,Operations,1.8,8.3,8,10,7,7,Promoter,Proud to work on meaningful projects.,positive
+104,26,2026-Q2,Operations,1.8,8.0,8,9,6,8,Passive,Great team culture and collaboration.,positive
+105,27,2025-Q3,IT,3.4,5.4,4,4,5,8,Detractor,"Things are okay, nothing stands out.",neutral
+106,27,2025-Q4,IT,3.4,4.7,4,4,4,5,Detractor,No strong opinion either way this quarter.,neutral
+107,27,2026-Q1,IT,3.4,5.4,6,4,4,3,Detractor,No strong opinion either way this quarter.,neutral
+108,27,2026-Q2,IT,3.4,5.7,7,3,4,5,Detractor,No strong opinion either way this quarter.,neutral
+109,28,2025-Q3,Sales,3.9,8.5,7,8,10,8,Promoter,Great team culture and collaboration.,positive
+110,28,2025-Q4,Sales,3.9,9.1,8,10,6,8,Promoter,I feel supported by my manager.,positive
+111,28,2026-Q1,Sales,3.9,8.8,7,8,9,10,Promoter,Great team culture and collaboration.,positive
+112,28,2026-Q2,Sales,3.9,8.8,10,8,9,8,Promoter,Proud to work on meaningful projects.,positive
+113,29,2025-Q3,Human Resources,1.3,6.9,6,7,9,5,Passive,Workload is manageable most weeks.,neutral
+114,29,2025-Q4,Human Resources,1.3,8.1,7,8,7,8,Promoter,Proud to work on meaningful projects.,positive
+115,29,2026-Q1,Human Resources,1.3,7.7,8,7,5,8,Passive,I feel supported by my manager.,positive
+116,29,2026-Q2,Human Resources,1.3,8.2,9,7,4,8,Promoter,Happy with the growth opportunities here.,positive
+117,30,2025-Q3,R&D,8.7,7.9,9,7,9,5,Passive,Leadership communicates clearly and often.,positive
+118,30,2025-Q4,R&D,8.7,8.3,7,8,7,6,Promoter,Happy with the growth opportunities here.,positive
+119,30,2026-Q1,R&D,8.7,7.4,7,6,7,7,Passive,"Things are okay, nothing stands out.",neutral
+120,30,2026-Q2,R&D,8.7,8.1,8,6,9,8,Promoter,Happy with the growth opportunities here.,positive
+121,31,2025-Q3,Finance,0.8,8.6,7,8,8,9,Promoter,I feel supported by my manager.,positive
+122,31,2025-Q4,Finance,0.8,8.8,10,9,8,9,Promoter,Happy with the growth opportunities here.,positive
+123,31,2026-Q1,Finance,0.8,9.0,9,7,7,6,Promoter,I feel supported by my manager.,positive
+124,31,2026-Q2,Finance,0.8,8.7,8,10,8,9,Promoter,Proud to work on meaningful projects.,positive
+125,32,2025-Q3,R&D,0.4,5.0,4,4,3,6,Detractor,"Things are okay, nothing stands out.",neutral
+126,32,2025-Q4,R&D,0.4,5.1,7,5,4,3,Detractor,No strong opinion either way this quarter.,neutral
+127,32,2026-Q1,R&D,0.4,5.7,6,7,5,5,Detractor,"Things are okay, nothing stands out.",neutral
+128,32,2026-Q2,R&D,0.4,6.0,7,5,6,5,Detractor,"Things are okay, nothing stands out.",neutral
+129,33,2025-Q3,Human Resources,2.2,8.4,9,8,10,8,Promoter,Proud to work on meaningful projects.,positive
+130,33,2025-Q4,Human Resources,2.2,8.2,8,8,8,6,Promoter,Proud to work on meaningful projects.,positive
+131,33,2026-Q1,Human Resources,2.2,8.5,8,8,8,8,Promoter,Great team culture and collaboration.,positive
+132,33,2026-Q2,Human Resources,2.2,8.0,8,6,8,8,Promoter,Proud to work on meaningful projects.,positive
+133,34,2025-Q3,IT,0.6,9.4,10,9,9,8,Promoter,Happy with the growth opportunities here.,positive
+134,34,2025-Q4,IT,0.6,9.2,9,9,10,9,Promoter,I feel supported by my manager.,positive
+135,34,2026-Q1,IT,0.6,8.9,9,9,9,8,Promoter,Happy with the growth opportunities here.,positive
+136,34,2026-Q2,IT,0.6,9.2,10,9,9,8,Promoter,Leadership communicates clearly and often.,positive
+137,35,2025-Q3,Sales,0.3,9.0,9,10,6,7,Promoter,Great team culture and collaboration.,positive
+138,35,2025-Q4,Sales,0.3,8.6,8,9,8,7,Promoter,Great team culture and collaboration.,positive
+139,35,2026-Q1,Sales,0.3,8.2,6,8,9,9,Promoter,Happy with the growth opportunities here.,positive
+140,35,2026-Q2,Sales,0.3,9.3,8,9,10,9,Promoter,Proud to work on meaningful projects.,positive
+141,36,2025-Q3,IT,0.6,5.3,5,7,6,7,Detractor,Workload is manageable most weeks.,neutral
+142,36,2025-Q4,IT,0.6,6.7,8,6,7,5,Passive,Workload is manageable most weeks.,neutral
+143,36,2026-Q1,IT,0.6,6.3,5,9,5,6,Passive,Workload is manageable most weeks.,neutral
+144,36,2026-Q2,IT,0.6,7.1,5,8,7,7,Passive,Workload is manageable most weeks.,neutral
+145,37,2025-Q3,Sales,1.4,6.7,7,4,7,6,Passive,"Things are okay, nothing stands out.",neutral
+146,37,2025-Q4,Sales,1.4,6.7,6,7,6,5,Passive,"Things are okay, nothing stands out.",neutral
+147,37,2026-Q1,Sales,1.4,6.8,6,8,7,7,Passive,Workload is manageable most weeks.,neutral
+148,37,2026-Q2,Sales,1.4,6.2,7,5,5,5,Passive,"Things are okay, nothing stands out.",neutral
+149,38,2025-Q3,Sales,7.9,7.9,6,7,5,8,Passive,Happy with the growth opportunities here.,positive
+150,38,2025-Q4,Sales,7.9,8.1,8,6,7,9,Promoter,I feel supported by my manager.,positive
+151,38,2026-Q1,Sales,7.9,8.0,9,8,8,8,Passive,Proud to work on meaningful projects.,positive
+152,38,2026-Q2,Sales,7.9,8.0,8,7,8,7,Passive,Leadership communicates clearly and often.,positive
+153,39,2025-Q3,Operations,4.7,4.9,5,3,5,2,Detractor,Workload is manageable most weeks.,neutral
+154,39,2025-Q4,Operations,4.7,4.7,5,5,5,4,Detractor,No strong opinion either way this quarter.,neutral
+155,39,2026-Q1,Operations,4.7,5.2,6,5,6,7,Detractor,"Things are okay, nothing stands out.",neutral
+156,39,2026-Q2,Operations,4.7,5.1,6,5,7,5,Detractor,"Things are okay, nothing stands out.",neutral
+157,40,2025-Q3,Sales,1.5,5.8,6,5,6,4,Detractor,Workload is manageable most weeks.,neutral
+158,40,2025-Q4,Sales,1.5,6.4,6,5,5,6,Passive,No strong opinion either way this quarter.,neutral
+159,40,2026-Q1,Sales,1.5,6.7,6,8,7,7,Passive,Workload is manageable most weeks.,neutral
+160,40,2026-Q2,Sales,1.5,6.5,6,9,5,4,Passive,Workload is manageable most weeks.,neutral
+161,41,2025-Q3,IT,5.2,6.2,6,4,6,6,Passive,"Things are okay, nothing stands out.",neutral
+162,41,2025-Q4,IT,5.2,6.2,6,5,7,7,Passive,Workload is manageable most weeks.,neutral
+163,41,2026-Q1,IT,5.2,5.9,7,5,5,5,Detractor,No strong opinion either way this quarter.,neutral
+164,41,2026-Q2,IT,5.2,6.0,7,5,3,5,Passive,Workload is manageable most weeks.,neutral
+165,42,2025-Q3,Finance,2.6,6.4,6,5,7,5,Passive,No strong opinion either way this quarter.,neutral
+166,42,2025-Q4,Finance,2.6,6.2,7,5,6,7,Passive,"Things are okay, nothing stands out.",neutral
+167,42,2026-Q1,Finance,2.6,6.8,8,6,5,7,Passive,Workload is manageable most weeks.,neutral
+168,42,2026-Q2,Finance,2.6,6.2,7,6,5,4,Passive,Workload is manageable most weeks.,neutral
+169,43,2025-Q3,Finance,4.5,5.0,5,4,5,5,Detractor,No strong opinion either way this quarter.,neutral
+170,43,2025-Q4,Finance,4.5,5.6,4,5,5,5,Detractor,"Things are okay, nothing stands out.",neutral
+171,43,2026-Q1,Finance,4.5,5.5,6,6,4,5,Detractor,Workload is manageable most weeks.,neutral
+172,43,2026-Q2,Finance,4.5,6.1,7,7,5,5,Passive,No strong opinion either way this quarter.,neutral
+173,44,2025-Q3,IT,0.0,7.0,7,5,6,6,Passive,Workload is manageable most weeks.,neutral
+174,44,2025-Q4,IT,0.0,6.8,6,6,7,7,Passive,No strong opinion either way this quarter.,neutral
+175,44,2026-Q1,IT,0.0,7.4,7,6,6,4,Passive,Workload is manageable most weeks.,neutral
+176,44,2026-Q2,IT,0.0,7.7,8,6,6,7,Passive,Happy with the growth opportunities here.,positive
+177,45,2025-Q3,Sales,5.3,6.0,7,6,8,5,Passive,Workload is manageable most weeks.,neutral
+178,45,2025-Q4,Sales,5.3,6.8,8,6,5,6,Passive,Workload is manageable most weeks.,neutral
+179,45,2026-Q1,Sales,5.3,7.2,7,6,7,7,Passive,Workload is manageable most weeks.,neutral
+180,45,2026-Q2,Sales,5.3,6.7,5,6,8,7,Passive,No strong opinion either way this quarter.,neutral
+181,46,2025-Q3,R&D,1.8,7.2,7,9,9,6,Passive,Workload is manageable most weeks.,neutral
+182,46,2025-Q4,R&D,1.8,7.1,7,7,7,8,Passive,Workload is manageable most weeks.,neutral
+183,46,2026-Q1,R&D,1.8,6.9,8,7,8,8,Passive,"Things are okay, nothing stands out.",neutral
+184,46,2026-Q2,R&D,1.8,6.8,8,6,7,6,Passive,Workload is manageable most weeks.,neutral
+185,47,2025-Q3,Human Resources,9.1,8.3,10,8,7,7,Promoter,Happy with the growth opportunities here.,positive
+186,47,2025-Q4,Human Resources,9.1,8.3,8,7,9,7,Promoter,Leadership communicates clearly and often.,positive
+187,47,2026-Q1,Human Resources,9.1,8.4,8,8,9,8,Promoter,Great team culture and collaboration.,positive
+188,47,2026-Q2,Human Resources,9.1,8.6,10,7,9,7,Promoter,Leadership communicates clearly and often.,positive
+189,48,2025-Q3,R&D,5.4,6.5,8,6,7,5,Passive,"Things are okay, nothing stands out.",neutral
+190,48,2025-Q4,R&D,5.4,7.8,8,6,7,8,Passive,Leadership communicates clearly and often.,positive
+191,48,2026-Q1,R&D,5.4,7.3,7,5,8,8,Passive,No strong opinion either way this quarter.,neutral
+192,48,2026-Q2,R&D,5.4,8.0,8,8,10,5,Promoter,Leadership communicates clearly and often.,positive
+193,49,2025-Q3,Sales,2.8,8.2,9,6,7,9,Promoter,Leadership communicates clearly and often.,positive
+194,49,2025-Q4,Sales,2.8,8.6,8,9,6,9,Promoter,Great team culture and collaboration.,positive
+195,49,2026-Q1,Sales,2.8,7.2,8,7,6,7,Passive,No strong opinion either way this quarter.,neutral
+196,49,2026-Q2,Sales,2.8,9.3,10,9,10,10,Promoter,Leadership communicates clearly and often.,positive
+197,50,2025-Q3,Sales,2.7,8.2,7,10,7,7,Promoter,I feel supported by my manager.,positive
+198,50,2025-Q4,Sales,2.7,8.0,8,6,8,7,Promoter,I feel supported by my manager.,positive
+199,50,2026-Q1,Sales,2.7,8.0,8,8,7,8,Passive,Leadership communicates clearly and often.,positive
+200,50,2026-Q2,Sales,2.7,8.3,9,9,7,8,Promoter,I feel supported by my manager.,positive
+201,51,2025-Q3,Operations,10.9,7.6,8,8,7,6,Passive,I feel supported by my manager.,positive
+202,51,2025-Q4,Operations,10.9,7.1,8,4,6,7,Passive,Workload is manageable most weeks.,neutral
+203,51,2026-Q1,Operations,10.9,7.7,6,5,6,6,Passive,Great team culture and collaboration.,positive
+204,51,2026-Q2,Operations,10.9,7.8,7,9,8,5,Passive,Happy with the growth opportunities here.,positive
+205,52,2025-Q3,R&D,3.4,7.2,9,6,8,8,Passive,Workload is manageable most weeks.,neutral
+206,52,2025-Q4,R&D,3.4,7.4,8,7,6,7,Passive,No strong opinion either way this quarter.,neutral
+207,52,2026-Q1,R&D,3.4,7.6,9,7,8,6,Passive,Proud to work on meaningful projects.,positive
+208,52,2026-Q2,R&D,3.4,7.5,8,6,6,8,Passive,Great team culture and collaboration.,positive
+209,53,2025-Q3,Operations,2.9,7.9,8,7,8,8,Passive,Happy with the growth opportunities here.,positive
+210,53,2025-Q4,Operations,2.9,8.2,9,6,9,6,Promoter,I feel supported by my manager.,positive
+211,53,2026-Q1,Operations,2.9,8.7,9,7,7,7,Promoter,Great team culture and collaboration.,positive
+212,53,2026-Q2,Operations,2.9,8.1,8,6,6,9,Promoter,I feel supported by my manager.,positive
+213,54,2025-Q3,Human Resources,6.3,6.5,5,5,7,6,Passive,No strong opinion either way this quarter.,neutral
+214,54,2025-Q4,Human Resources,6.3,6.6,7,6,6,7,Passive,No strong opinion either way this quarter.,neutral
+215,54,2026-Q1,Human Resources,6.3,5.9,7,6,8,6,Detractor,"Things are okay, nothing stands out.",neutral
+216,54,2026-Q2,Human Resources,6.3,6.1,6,5,5,5,Passive,No strong opinion either way this quarter.,neutral
+217,55,2025-Q3,R&D,0.1,7.7,9,7,5,7,Passive,Proud to work on meaningful projects.,positive
+218,55,2025-Q4,R&D,0.1,7.6,9,6,7,6,Passive,Proud to work on meaningful projects.,positive
+219,55,2026-Q1,R&D,0.1,7.3,8,6,7,8,Passive,"Things are okay, nothing stands out.",neutral
+220,55,2026-Q2,R&D,0.1,7.8,7,6,9,7,Passive,Leadership communicates clearly and often.,positive
+221,56,2025-Q3,Sales,4.9,4.7,5,3,4,5,Detractor,No strong opinion either way this quarter.,neutral
+222,56,2025-Q4,Sales,4.9,5.1,8,6,4,5,Detractor,"Things are okay, nothing stands out.",neutral
+223,56,2026-Q1,Sales,4.9,4.7,6,3,5,5,Detractor,"Things are okay, nothing stands out.",neutral
+224,56,2026-Q2,Sales,4.9,5.1,4,5,6,6,Detractor,Workload is manageable most weeks.,neutral
+225,57,2025-Q3,Human Resources,0.4,6.4,6,5,4,5,Passive,"Things are okay, nothing stands out.",neutral
+226,57,2025-Q4,Human Resources,0.4,6.4,7,6,8,5,Passive,No strong opinion either way this quarter.,neutral
+227,57,2026-Q1,Human Resources,0.4,6.9,8,7,5,6,Passive,No strong opinion either way this quarter.,neutral
+228,57,2026-Q2,Human Resources,0.4,7.0,7,5,8,7,Passive,Workload is manageable most weeks.,neutral
+229,58,2025-Q3,Sales,4.4,7.0,8,8,5,8,Passive,No strong opinion either way this quarter.,neutral
+230,58,2025-Q4,Sales,4.4,6.2,6,6,9,6,Passive,Workload is manageable most weeks.,neutral
+231,58,2026-Q1,Sales,4.4,7.5,7,7,6,7,Passive,"Things are okay, nothing stands out.",neutral
+232,58,2026-Q2,Sales,4.4,7.1,6,7,7,7,Passive,No strong opinion either way this quarter.,neutral
+233,59,2025-Q3,Finance,2.5,6.7,5,5,7,6,Passive,Workload is manageable most weeks.,neutral
+234,59,2025-Q4,Finance,2.5,6.8,6,8,5,5,Passive,Workload is manageable most weeks.,neutral
+235,59,2026-Q1,Finance,2.5,6.3,9,5,5,7,Passive,"Things are okay, nothing stands out.",neutral
+236,59,2026-Q2,Finance,2.5,6.8,6,8,8,6,Passive,No strong opinion either way this quarter.,neutral
+237,60,2025-Q3,Human Resources,0.7,9.7,10,9,10,10,Promoter,Great team culture and collaboration.,positive
+238,60,2025-Q4,Human Resources,0.7,9.1,8,9,9,8,Promoter,Happy with the growth opportunities here.,positive
+239,60,2026-Q1,Human Resources,0.7,9.9,10,9,10,9,Promoter,I feel supported by my manager.,positive
+240,60,2026-Q2,Human Resources,0.7,8.8,10,8,8,7,Promoter,Happy with the growth opportunities here.,positive
+241,61,2025-Q3,IT,11.7,4.6,5,7,1,6,Detractor,"Things are okay, nothing stands out.",neutral
+242,61,2025-Q4,IT,11.7,4.0,4,5,4,3,Detractor,Not enough recognition for extra effort.,negative
+243,61,2026-Q1,IT,11.7,5.0,5,6,4,3,Detractor,No strong opinion either way this quarter.,neutral
+244,61,2026-Q2,IT,11.7,5.3,5,5,6,6,Detractor,"Things are okay, nothing stands out.",neutral
+245,62,2025-Q3,Sales,0.9,7.2,8,7,6,7,Passive,Workload is manageable most weeks.,neutral
+246,62,2025-Q4,Sales,0.9,7.4,8,5,6,6,Passive,No strong opinion either way this quarter.,neutral
+247,62,2026-Q1,Sales,0.9,6.9,6,5,8,5,Passive,"Things are okay, nothing stands out.",neutral
+248,62,2026-Q2,Sales,0.9,6.6,5,7,4,6,Passive,Workload is manageable most weeks.,neutral
+249,63,2025-Q3,Sales,2.8,4.0,5,1,3,3,Detractor,Feeling burnt out and under-supported.,negative
+250,63,2025-Q4,Sales,2.8,3.9,4,4,1,5,Detractor,Unclear career growth path in my role.,negative
+251,63,2026-Q1,Sales,2.8,3.2,3,3,4,3,Detractor,Unclear career growth path in my role.,negative
+252,63,2026-Q2,Sales,2.8,4.5,4,5,5,3,Detractor,Unclear career growth path in my role.,negative
+253,64,2025-Q3,Finance,1.4,6.1,7,5,4,5,Passive,No strong opinion either way this quarter.,neutral
+254,64,2025-Q4,Finance,1.4,6.0,5,9,6,6,Detractor,"Things are okay, nothing stands out.",neutral
+255,64,2026-Q1,Finance,1.4,6.2,7,6,5,6,Passive,Workload is manageable most weeks.,neutral
+256,64,2026-Q2,Finance,1.4,6.4,6,6,5,6,Passive,Workload is manageable most weeks.,neutral
+257,65,2025-Q3,Sales,2.6,5.3,5,6,7,2,Detractor,Workload is manageable most weeks.,neutral
+258,65,2025-Q4,Sales,2.6,5.0,4,5,5,3,Detractor,Workload is manageable most weeks.,neutral
+259,65,2026-Q1,Sales,2.6,5.6,6,5,7,6,Detractor,"Things are okay, nothing stands out.",neutral
+260,65,2026-Q2,Sales,2.6,6.2,6,5,7,7,Passive,"Things are okay, nothing stands out.",neutral
+261,66,2025-Q3,Human Resources,9.5,7.1,7,6,7,4,Passive,Workload is manageable most weeks.,neutral
+262,66,2025-Q4,Human Resources,9.5,7.1,7,6,8,7,Passive,No strong opinion either way this quarter.,neutral
+263,66,2026-Q1,Human Resources,9.5,7.4,7,3,6,5,Passive,No strong opinion either way this quarter.,neutral
+264,66,2026-Q2,Human Resources,9.5,6.9,7,6,10,7,Passive,"Things are okay, nothing stands out.",neutral
+265,67,2025-Q3,Operations,4.7,6.5,9,7,7,6,Passive,No strong opinion either way this quarter.,neutral
+266,67,2025-Q4,Operations,4.7,6.5,8,5,4,6,Passive,No strong opinion either way this quarter.,neutral
+267,67,2026-Q1,Operations,4.7,6.5,6,7,8,6,Passive,"Things are okay, nothing stands out.",neutral
+268,67,2026-Q2,Operations,4.7,6.7,6,6,6,4,Passive,Workload is manageable most weeks.,neutral
+269,68,2025-Q3,R&D,1.8,7.8,8,7,8,10,Passive,Proud to work on meaningful projects.,positive
+270,68,2025-Q4,R&D,1.8,7.7,9,5,6,6,Passive,I feel supported by my manager.,positive
+271,68,2026-Q1,R&D,1.8,7.9,7,6,7,8,Passive,Proud to work on meaningful projects.,positive
+272,68,2026-Q2,R&D,1.8,7.4,8,5,8,6,Passive,No strong opinion either way this quarter.,neutral
+273,69,2025-Q3,Sales,1.9,4.5,4,5,7,5,Detractor,"Things are okay, nothing stands out.",neutral
+274,69,2025-Q4,Sales,1.9,4.3,3,6,4,4,Detractor,Not enough recognition for extra effort.,negative
+275,69,2026-Q1,Sales,1.9,3.9,4,1,3,1,Detractor,Communication from leadership could improve.,negative
+276,69,2026-Q2,Sales,1.9,4.4,7,4,5,4,Detractor,Unclear career growth path in my role.,negative
+277,70,2025-Q3,IT,3.0,7.9,7,9,9,9,Passive,Leadership communicates clearly and often.,positive
+278,70,2025-Q4,IT,3.0,7.6,8,9,7,9,Passive,Leadership communicates clearly and often.,positive
+279,70,2026-Q1,IT,3.0,7.9,8,10,8,10,Passive,Great team culture and collaboration.,positive
+280,70,2026-Q2,IT,3.0,7.7,9,8,6,8,Passive,Happy with the growth opportunities here.,positive
+281,71,2025-Q3,R&D,12.1,7.8,8,6,6,7,Passive,I feel supported by my manager.,positive
+282,71,2025-Q4,R&D,12.1,7.5,7,7,6,7,Passive,Workload is manageable most weeks.,neutral
+283,71,2026-Q1,R&D,12.1,6.8,6,8,6,6,Passive,No strong opinion either way this quarter.,neutral
+284,71,2026-Q2,R&D,12.1,7.4,8,7,7,6,Passive,No strong opinion either way this quarter.,neutral
+285,72,2025-Q3,IT,2.3,8.9,9,6,9,9,Promoter,I feel supported by my manager.,positive
+286,72,2025-Q4,IT,2.3,9.4,10,8,9,8,Promoter,I feel supported by my manager.,positive
+287,72,2026-Q1,IT,2.3,9.1,7,8,9,7,Promoter,Leadership communicates clearly and often.,positive
+288,72,2026-Q2,IT,2.3,8.8,8,8,8,6,Promoter,Happy with the growth opportunities here.,positive
+289,73,2025-Q3,Sales,7.4,4.8,4,5,7,4,Detractor,Workload is manageable most weeks.,neutral
+290,73,2025-Q4,Sales,7.4,4.9,5,7,3,5,Detractor,No strong opinion either way this quarter.,neutral
+291,73,2026-Q1,Sales,7.4,5.0,7,4,4,4,Detractor,No strong opinion either way this quarter.,neutral
+292,73,2026-Q2,Sales,7.4,5.2,6,4,7,3,Detractor,No strong opinion either way this quarter.,neutral
+293,74,2025-Q3,IT,0.3,5.7,5,5,4,7,Detractor,"Things are okay, nothing stands out.",neutral
+294,74,2025-Q4,IT,0.3,7.2,5,8,7,7,Passive,"Things are okay, nothing stands out.",neutral
+295,74,2026-Q1,IT,0.3,6.9,6,5,6,5,Passive,"Things are okay, nothing stands out.",neutral
+296,74,2026-Q2,IT,0.3,6.8,7,7,5,6,Passive,Workload is manageable most weeks.,neutral
+297,75,2025-Q3,IT,10.5,5.4,5,5,6,7,Detractor,Workload is manageable most weeks.,neutral
+298,75,2025-Q4,IT,10.5,6.3,7,6,8,7,Passive,"Things are okay, nothing stands out.",neutral
+299,75,2026-Q1,IT,10.5,5.6,6,5,4,7,Detractor,"Things are okay, nothing stands out.",neutral
+300,75,2026-Q2,IT,10.5,6.1,6,4,6,6,Passive,"Things are okay, nothing stands out.",neutral
+301,76,2025-Q3,Sales,10.2,4.7,4,4,6,3,Detractor,Workload is manageable most weeks.,neutral
+302,76,2025-Q4,Sales,10.2,5.4,6,5,4,6,Detractor,"Things are okay, nothing stands out.",neutral
+303,76,2026-Q1,Sales,10.2,5.0,6,5,7,3,Detractor,Workload is manageable most weeks.,neutral
+304,76,2026-Q2,Sales,10.2,4.8,5,4,3,4,Detractor,No strong opinion either way this quarter.,neutral
+305,77,2025-Q3,Operations,1.4,6.9,8,7,6,6,Passive,Workload is manageable most weeks.,neutral
+306,77,2025-Q4,Operations,1.4,8.2,7,7,9,9,Promoter,I feel supported by my manager.,positive
+307,77,2026-Q1,Operations,1.4,6.5,6,5,4,5,Passive,No strong opinion either way this quarter.,neutral
+308,77,2026-Q2,Operations,1.4,6.8,8,8,6,7,Passive,Workload is manageable most weeks.,neutral
+309,78,2025-Q3,Operations,0.9,7.8,8,5,8,8,Passive,Leadership communicates clearly and often.,positive
+310,78,2025-Q4,Operations,0.9,8.2,7,9,8,10,Promoter,I feel supported by my manager.,positive
+311,78,2026-Q1,Operations,0.9,8.4,9,10,9,7,Promoter,Proud to work on meaningful projects.,positive
+312,78,2026-Q2,Operations,0.9,8.4,8,9,6,8,Promoter,Leadership communicates clearly and often.,positive
+313,79,2025-Q3,Sales,1.6,7.0,6,6,4,7,Passive,No strong opinion either way this quarter.,neutral
+314,79,2025-Q4,Sales,1.6,6.6,7,4,8,5,Passive,Workload is manageable most weeks.,neutral
+315,79,2026-Q1,Sales,1.6,7.3,7,7,7,6,Passive,No strong opinion either way this quarter.,neutral
+316,79,2026-Q2,Sales,1.6,6.9,8,6,8,5,Passive,"Things are okay, nothing stands out.",neutral
+317,80,2025-Q3,Operations,4.4,6.2,6,7,7,2,Passive,No strong opinion either way this quarter.,neutral
+318,80,2025-Q4,Operations,4.4,6.3,5,4,5,7,Passive,No strong opinion either way this quarter.,neutral
+319,80,2026-Q1,Operations,4.4,7.4,9,8,8,6,Passive,Workload is manageable most weeks.,neutral
+320,80,2026-Q2,Operations,4.4,6.9,8,7,5,5,Passive,"Things are okay, nothing stands out.",neutral
+321,81,2025-Q3,R&D,3.5,6.8,7,6,6,8,Passive,No strong opinion either way this quarter.,neutral
+322,81,2025-Q4,R&D,3.5,6.8,7,6,6,8,Passive,"Things are okay, nothing stands out.",neutral
+323,81,2026-Q1,R&D,3.5,6.2,5,6,5,7,Passive,"Things are okay, nothing stands out.",neutral
+324,81,2026-Q2,R&D,3.5,6.3,6,6,7,6,Passive,Workload is manageable most weeks.,neutral
+325,82,2025-Q3,R&D,2.4,8.5,8,7,7,8,Promoter,Great team culture and collaboration.,positive
+326,82,2025-Q4,R&D,2.4,8.7,10,7,7,10,Promoter,Great team culture and collaboration.,positive
+327,82,2026-Q1,R&D,2.4,8.6,8,9,10,9,Promoter,Great team culture and collaboration.,positive
+328,82,2026-Q2,R&D,2.4,9.3,10,9,7,8,Promoter,Great team culture and collaboration.,positive
+329,83,2025-Q3,Sales,1.9,5.7,5,7,8,6,Detractor,"Things are okay, nothing stands out.",neutral
+330,83,2025-Q4,Sales,1.9,5.6,5,7,5,5,Detractor,No strong opinion either way this quarter.,neutral
+331,83,2026-Q1,Sales,1.9,5.4,5,6,7,7,Detractor,"Things are okay, nothing stands out.",neutral
+332,83,2026-Q2,Sales,1.9,5.8,6,6,5,5,Detractor,No strong opinion either way this quarter.,neutral
+333,84,2025-Q3,R&D,4.0,6.9,7,7,7,6,Passive,"Things are okay, nothing stands out.",neutral
+334,84,2025-Q4,R&D,4.0,6.4,5,6,9,4,Passive,"Things are okay, nothing stands out.",neutral
+335,84,2026-Q1,R&D,4.0,6.3,5,6,6,6,Passive,Workload is manageable most weeks.,neutral
+336,84,2026-Q2,R&D,4.0,7.0,8,7,8,6,Passive,No strong opinion either way this quarter.,neutral
+337,85,2025-Q3,Human Resources,2.0,6.4,5,7,7,5,Passive,"Things are okay, nothing stands out.",neutral
+338,85,2025-Q4,Human Resources,2.0,6.0,5,8,8,4,Passive,No strong opinion either way this quarter.,neutral
+339,85,2026-Q1,Human Resources,2.0,5.6,5,5,4,6,Detractor,Workload is manageable most weeks.,neutral
+340,85,2026-Q2,Human Resources,2.0,6.2,6,8,6,5,Passive,No strong opinion either way this quarter.,neutral
+341,86,2025-Q3,R&D,0.7,7.8,7,8,7,7,Passive,Proud to work on meaningful projects.,positive
+342,86,2025-Q4,R&D,0.7,7.1,8,4,6,7,Passive,No strong opinion either way this quarter.,neutral
+343,86,2026-Q1,R&D,0.7,7.5,7,7,10,8,Passive,Happy with the growth opportunities here.,positive
+344,86,2026-Q2,R&D,0.7,8.3,9,9,8,9,Promoter,I feel supported by my manager.,positive
+345,87,2025-Q3,Operations,0.9,6.0,5,4,7,6,Passive,Workload is manageable most weeks.,neutral
+346,87,2025-Q4,Operations,0.9,6.4,8,5,7,6,Passive,Workload is manageable most weeks.,neutral
+347,87,2026-Q1,Operations,0.9,6.4,7,4,7,3,Passive,"Things are okay, nothing stands out.",neutral
+348,87,2026-Q2,Operations,0.9,6.8,8,7,8,7,Passive,No strong opinion either way this quarter.,neutral
+349,88,2025-Q3,Operations,2.4,8.5,6,7,8,9,Promoter,Proud to work on meaningful projects.,positive
+350,88,2025-Q4,Operations,2.4,8.8,9,9,5,7,Promoter,Proud to work on meaningful projects.,positive
+351,88,2026-Q1,Operations,2.4,9.2,10,8,6,7,Promoter,Great team culture and collaboration.,positive
+352,88,2026-Q2,Operations,2.4,8.4,8,6,8,9,Promoter,Proud to work on meaningful projects.,positive
+353,89,2025-Q3,Human Resources,0.9,7.6,8,5,9,8,Passive,Happy with the growth opportunities here.,positive
+354,89,2025-Q4,Human Resources,0.9,7.3,7,8,8,6,Passive,No strong opinion either way this quarter.,neutral
+355,89,2026-Q1,Human Resources,0.9,6.3,9,5,7,6,Passive,"Things are okay, nothing stands out.",neutral
+356,89,2026-Q2,Human Resources,0.9,7.0,6,8,6,7,Passive,"Things are okay, nothing stands out.",neutral
+357,90,2025-Q3,Human Resources,2.1,7.0,7,6,7,5,Passive,Workload is manageable most weeks.,neutral
+358,90,2025-Q4,Human Resources,2.1,6.7,6,5,5,9,Passive,Workload is manageable most weeks.,neutral
+359,90,2026-Q1,Human Resources,2.1,7.8,8,9,8,5,Passive,Proud to work on meaningful projects.,positive
+360,90,2026-Q2,Human Resources,2.1,6.9,6,5,4,6,Passive,"Things are okay, nothing stands out.",neutral
+361,91,2025-Q3,IT,0.1,8.4,9,9,8,9,Promoter,Leadership communicates clearly and often.,positive
+362,91,2025-Q4,IT,0.1,6.8,6,6,4,5,Passive,"Things are okay, nothing stands out.",neutral
+363,91,2026-Q1,IT,0.1,7.5,9,7,9,7,Passive,Workload is manageable most weeks.,neutral
+364,91,2026-Q2,IT,0.1,7.4,8,6,6,7,Passive,Workload is manageable most weeks.,neutral
+365,92,2025-Q3,Finance,0.5,7.2,7,4,6,8,Passive,"Things are okay, nothing stands out.",neutral
+366,92,2025-Q4,Finance,0.5,8.1,8,8,8,8,Promoter,Great team culture and collaboration.,positive
+367,92,2026-Q1,Finance,0.5,8.0,8,8,9,8,Passive,I feel supported by my manager.,positive
+368,92,2026-Q2,Finance,0.5,8.3,8,9,9,10,Promoter,Leadership communicates clearly and often.,positive
+369,93,2025-Q3,Finance,7.5,8.8,6,10,10,9,Promoter,Great team culture and collaboration.,positive
+370,93,2025-Q4,Finance,7.5,8.6,7,9,8,10,Promoter,Happy with the growth opportunities here.,positive
+371,93,2026-Q1,Finance,7.5,8.7,8,7,8,8,Promoter,I feel supported by my manager.,positive
+372,93,2026-Q2,Finance,7.5,8.1,9,9,7,9,Promoter,I feel supported by my manager.,positive
+373,94,2025-Q3,Human Resources,0.1,5.5,5,5,7,6,Detractor,Workload is manageable most weeks.,neutral
+374,94,2025-Q4,Human Resources,0.1,5.4,4,5,4,5,Detractor,Workload is manageable most weeks.,neutral
+375,94,2026-Q1,Human Resources,0.1,6.9,7,6,6,8,Passive,Workload is manageable most weeks.,neutral
+376,94,2026-Q2,Human Resources,0.1,5.9,7,8,5,5,Detractor,No strong opinion either way this quarter.,neutral
+377,95,2025-Q3,Finance,3.2,7.0,8,6,7,6,Passive,"Things are okay, nothing stands out.",neutral
+378,95,2025-Q4,Finance,3.2,6.1,6,7,6,7,Passive,No strong opinion either way this quarter.,neutral
+379,95,2026-Q1,Finance,3.2,7.0,7,7,8,6,Passive,Workload is manageable most weeks.,neutral
+380,95,2026-Q2,Finance,3.2,6.4,7,8,6,5,Passive,No strong opinion either way this quarter.,neutral
+381,96,2025-Q3,R&D,9.4,10.0,10,10,10,10,Promoter,Proud to work on meaningful projects.,positive
+382,96,2025-Q4,R&D,9.4,10.0,9,9,10,9,Promoter,Proud to work on meaningful projects.,positive
+383,96,2026-Q1,R&D,9.4,10.0,10,10,9,10,Promoter,I feel supported by my manager.,positive
+384,96,2026-Q2,R&D,9.4,9.8,10,10,10,10,Promoter,Happy with the growth opportunities here.,positive
+385,97,2025-Q3,Operations,1.0,6.3,8,3,6,4,Passive,"Things are okay, nothing stands out.",neutral
+386,97,2025-Q4,Operations,1.0,6.5,7,4,7,7,Passive,No strong opinion either way this quarter.,neutral
+387,97,2026-Q1,Operations,1.0,6.5,5,8,8,4,Passive,"Things are okay, nothing stands out.",neutral
+388,97,2026-Q2,Operations,1.0,6.7,5,7,5,4,Passive,Workload is manageable most weeks.,neutral
+389,98,2025-Q3,Finance,4.0,7.0,7,8,7,5,Passive,"Things are okay, nothing stands out.",neutral
+390,98,2025-Q4,Finance,4.0,6.8,6,7,8,8,Passive,No strong opinion either way this quarter.,neutral
+391,98,2026-Q1,Finance,4.0,7.1,7,5,9,6,Passive,"Things are okay, nothing stands out.",neutral
+392,98,2026-Q2,Finance,4.0,7.7,9,6,7,9,Passive,Happy with the growth opportunities here.,positive
+393,99,2025-Q3,Finance,14.4,5.7,7,6,4,6,Detractor,Workload is manageable most weeks.,neutral
+394,99,2025-Q4,Finance,14.4,4.3,5,3,2,2,Detractor,Communication from leadership could improve.,negative
+395,99,2026-Q1,Finance,14.4,5.2,4,3,3,4,Detractor,"Things are okay, nothing stands out.",neutral
+396,99,2026-Q2,Finance,14.4,5.1,5,4,4,5,Detractor,"Things are okay, nothing stands out.",neutral
+397,100,2025-Q3,R&D,5.0,6.6,7,6,9,5,Passive,"Things are okay, nothing stands out.",neutral
+398,100,2025-Q4,R&D,5.0,6.5,7,8,8,5,Passive,Workload is manageable most weeks.,neutral
+399,100,2026-Q1,R&D,5.0,7.1,8,7,10,8,Passive,"Things are okay, nothing stands out.",neutral
+400,100,2026-Q2,R&D,5.0,7.1,6,4,8,6,Passive,"Things are okay, nothing stands out.",neutral
+401,101,2025-Q3,IT,0.9,6.8,8,6,7,6,Passive,Workload is manageable most weeks.,neutral
+402,101,2025-Q4,IT,0.9,6.3,7,5,7,4,Passive,No strong opinion either way this quarter.,neutral
+403,101,2026-Q1,IT,0.9,6.8,6,4,7,5,Passive,"Things are okay, nothing stands out.",neutral
+404,101,2026-Q2,IT,0.9,6.7,7,6,6,6,Passive,Workload is manageable most weeks.,neutral
+405,102,2025-Q3,Sales,0.8,6.1,7,3,6,5,Passive,"Things are okay, nothing stands out.",neutral
+406,102,2025-Q4,Sales,0.8,6.1,6,5,5,6,Passive,"Things are okay, nothing stands out.",neutral
+407,102,2026-Q1,Sales,0.8,6.4,6,6,6,6,Passive,No strong opinion either way this quarter.,neutral
+408,102,2026-Q2,Sales,0.8,6.4,6,5,6,9,Passive,"Things are okay, nothing stands out.",neutral
+409,103,2025-Q3,IT,2.3,8.5,8,7,9,8,Promoter,Proud to work on meaningful projects.,positive
+410,103,2025-Q4,IT,2.3,8.1,8,8,6,8,Promoter,Proud to work on meaningful projects.,positive
+411,103,2026-Q1,IT,2.3,8.3,8,10,8,7,Promoter,Happy with the growth opportunities here.,positive
+412,103,2026-Q2,IT,2.3,8.9,8,7,7,7,Promoter,Leadership communicates clearly and often.,positive
+413,104,2025-Q3,Sales,2.9,8.1,9,8,8,6,Promoter,Great team culture and collaboration.,positive
+414,104,2025-Q4,Sales,2.9,7.9,6,6,8,8,Passive,Leadership communicates clearly and often.,positive
+415,104,2026-Q1,Sales,2.9,9.5,9,8,9,9,Promoter,Proud to work on meaningful projects.,positive
+416,104,2026-Q2,Sales,2.9,8.4,9,8,9,8,Promoter,Leadership communicates clearly and often.,positive
+417,105,2025-Q3,R&D,8.6,8.1,10,9,9,9,Promoter,I feel supported by my manager.,positive
+418,105,2025-Q4,R&D,8.6,8.9,10,8,9,9,Promoter,I feel supported by my manager.,positive
+419,105,2026-Q1,R&D,8.6,7.7,8,8,5,6,Passive,Great team culture and collaboration.,positive
+420,105,2026-Q2,R&D,8.6,8.5,6,8,9,7,Promoter,Happy with the growth opportunities here.,positive
+421,106,2025-Q3,R&D,3.7,10.0,10,10,9,10,Promoter,Happy with the growth opportunities here.,positive
+422,106,2025-Q4,R&D,3.7,10.0,8,8,10,10,Promoter,Leadership communicates clearly and often.,positive
+423,106,2026-Q1,R&D,3.7,10.0,10,10,8,10,Promoter,Great team culture and collaboration.,positive
+424,106,2026-Q2,R&D,3.7,10.0,10,9,10,8,Promoter,Happy with the growth opportunities here.,positive
+425,107,2025-Q3,Operations,3.2,6.7,8,6,6,6,Passive,"Things are okay, nothing stands out.",neutral
+426,107,2025-Q4,Operations,3.2,7.2,6,6,6,6,Passive,No strong opinion either way this quarter.,neutral
+427,107,2026-Q1,Operations,3.2,6.8,6,7,6,5,Passive,Workload is manageable most weeks.,neutral
+428,107,2026-Q2,Operations,3.2,7.4,8,7,8,7,Passive,"Things are okay, nothing stands out.",neutral
+429,108,2025-Q3,Sales,1.4,4.3,5,3,3,5,Detractor,Workload has been overwhelming lately.,negative
+430,108,2025-Q4,Sales,1.4,3.7,5,3,3,3,Detractor,Feeling burnt out and under-supported.,negative
+431,108,2026-Q1,Sales,1.4,3.6,6,5,4,2,Detractor,Not enough recognition for extra effort.,negative
+432,108,2026-Q2,Sales,1.4,4.5,5,5,6,5,Detractor,Unclear career growth path in my role.,negative
+433,109,2025-Q3,R&D,1.0,6.6,6,7,7,6,Passive,Workload is manageable most weeks.,neutral
+434,109,2025-Q4,R&D,1.0,7.3,7,7,5,5,Passive,Workload is manageable most weeks.,neutral
+435,109,2026-Q1,R&D,1.0,6.3,6,6,6,5,Passive,Workload is manageable most weeks.,neutral
+436,109,2026-Q2,R&D,1.0,6.5,6,6,5,6,Passive,"Things are okay, nothing stands out.",neutral
+437,110,2025-Q3,Human Resources,2.3,7.6,7,7,9,7,Passive,Proud to work on meaningful projects.,positive
+438,110,2025-Q4,Human Resources,2.3,7.6,8,8,7,7,Passive,Happy with the growth opportunities here.,positive
+439,110,2026-Q1,Human Resources,2.3,7.3,8,8,5,7,Passive,No strong opinion either way this quarter.,neutral
+440,110,2026-Q2,Human Resources,2.3,7.6,5,10,6,7,Passive,I feel supported by my manager.,positive
+441,111,2025-Q3,Sales,5.0,6.5,7,3,7,8,Passive,Workload is manageable most weeks.,neutral
+442,111,2025-Q4,Sales,5.0,6.5,5,5,5,6,Passive,"Things are okay, nothing stands out.",neutral
+443,111,2026-Q1,Sales,5.0,8.1,8,9,10,7,Promoter,I feel supported by my manager.,positive
+444,111,2026-Q2,Sales,5.0,6.3,7,6,8,5,Passive,No strong opinion either way this quarter.,neutral
+445,112,2025-Q3,IT,1.8,9.1,9,9,7,10,Promoter,Proud to work on meaningful projects.,positive
+446,112,2025-Q4,IT,1.8,8.9,8,5,10,7,Promoter,I feel supported by my manager.,positive
+447,112,2026-Q1,IT,1.8,9.3,9,8,10,8,Promoter,Great team culture and collaboration.,positive
+448,112,2026-Q2,IT,1.8,9.0,10,8,10,9,Promoter,Leadership communicates clearly and often.,positive
+449,113,2025-Q3,Sales,1.3,7.3,9,7,6,5,Passive,Workload is manageable most weeks.,neutral
+450,113,2025-Q4,Sales,1.3,7.3,7,6,8,5,Passive,No strong opinion either way this quarter.,neutral
+451,113,2026-Q1,Sales,1.3,7.6,7,8,7,4,Passive,Proud to work on meaningful projects.,positive
+452,113,2026-Q2,Sales,1.3,7.8,8,7,8,7,Passive,I feel supported by my manager.,positive
+453,114,2025-Q3,Human Resources,2.1,8.2,8,9,8,9,Promoter,Happy with the growth opportunities here.,positive
+454,114,2025-Q4,Human Resources,2.1,7.7,9,7,9,6,Passive,Proud to work on meaningful projects.,positive
+455,114,2026-Q1,Human Resources,2.1,7.8,7,9,8,10,Passive,Leadership communicates clearly and often.,positive
+456,114,2026-Q2,Human Resources,2.1,8.2,9,7,7,7,Promoter,Great team culture and collaboration.,positive
+457,115,2025-Q3,R&D,0.3,8.2,6,9,8,7,Promoter,I feel supported by my manager.,positive
+458,115,2025-Q4,R&D,0.3,8.7,9,5,7,6,Promoter,Great team culture and collaboration.,positive
+459,115,2026-Q1,R&D,0.3,7.9,8,8,9,7,Passive,Proud to work on meaningful projects.,positive
+460,115,2026-Q2,R&D,0.3,8.1,8,8,9,6,Promoter,Proud to work on meaningful projects.,positive
+461,116,2025-Q3,Operations,1.6,5.8,6,8,5,6,Detractor,"Things are okay, nothing stands out.",neutral
+462,116,2025-Q4,Operations,1.6,5.9,6,5,6,5,Detractor,Workload is manageable most weeks.,neutral
+463,116,2026-Q1,Operations,1.6,6.0,6,7,5,7,Passive,"Things are okay, nothing stands out.",neutral
+464,116,2026-Q2,Operations,1.6,6.1,5,5,6,5,Passive,"Things are okay, nothing stands out.",neutral
+465,117,2025-Q3,Sales,0.1,7.6,8,7,8,7,Passive,I feel supported by my manager.,positive
+466,117,2025-Q4,Sales,0.1,8.8,8,9,7,8,Promoter,Leadership communicates clearly and often.,positive
+467,117,2026-Q1,Sales,0.1,8.3,9,10,8,8,Promoter,Happy with the growth opportunities here.,positive
+468,117,2026-Q2,Sales,0.1,8.0,8,8,8,7,Promoter,Leadership communicates clearly and often.,positive
+469,118,2025-Q3,Operations,4.6,5.6,4,6,5,3,Detractor,"Things are okay, nothing stands out.",neutral
+470,118,2025-Q4,Operations,4.6,5.6,6,6,7,6,Detractor,Workload is manageable most weeks.,neutral
+471,118,2026-Q1,Operations,4.6,6.4,6,5,6,4,Passive,"Things are okay, nothing stands out.",neutral
+472,118,2026-Q2,Operations,4.6,5.9,5,5,6,5,Detractor,No strong opinion either way this quarter.,neutral
+473,119,2025-Q3,R&D,1.2,7.1,7,7,10,6,Passive,No strong opinion either way this quarter.,neutral
+474,119,2025-Q4,R&D,1.2,7.5,6,7,6,7,Passive,I feel supported by my manager.,positive
+475,119,2026-Q1,R&D,1.2,6.9,7,8,8,4,Passive,Workload is manageable most weeks.,neutral
+476,119,2026-Q2,R&D,1.2,7.5,8,8,6,6,Passive,Workload is manageable most weeks.,neutral
+477,120,2025-Q3,R&D,0.9,3.6,1,4,2,4,Detractor,Unclear career growth path in my role.,negative
+478,120,2025-Q4,R&D,0.9,4.2,6,4,4,4,Detractor,Communication from leadership could improve.,negative
+479,120,2026-Q1,R&D,0.9,3.6,4,2,4,3,Detractor,Workload has been overwhelming lately.,negative
+480,120,2026-Q2,R&D,0.9,3.8,3,2,4,3,Detractor,Communication from leadership could improve.,negative
+481,121,2025-Q3,Operations,13.6,6.6,6,7,9,7,Passive,"Things are okay, nothing stands out.",neutral
+482,121,2025-Q4,Operations,13.6,6.6,7,5,6,6,Passive,Workload is manageable most weeks.,neutral
+483,121,2026-Q1,Operations,13.6,6.8,8,7,6,5,Passive,Workload is manageable most weeks.,neutral
+484,121,2026-Q2,Operations,13.6,6.8,7,6,6,7,Passive,"Things are okay, nothing stands out.",neutral
+485,122,2025-Q3,Finance,2.5,5.8,5,4,5,5,Detractor,No strong opinion either way this quarter.,neutral
+486,122,2025-Q4,Finance,2.5,5.9,5,6,4,3,Detractor,Workload is manageable most weeks.,neutral
+487,122,2026-Q1,Finance,2.5,5.8,5,6,7,5,Detractor,No strong opinion either way this quarter.,neutral
+488,122,2026-Q2,Finance,2.5,5.5,6,5,5,6,Detractor,No strong opinion either way this quarter.,neutral
+489,123,2025-Q3,Human Resources,7.9,7.1,8,5,7,8,Passive,No strong opinion either way this quarter.,neutral
+490,123,2025-Q4,Human Resources,7.9,6.1,5,5,4,5,Passive,No strong opinion either way this quarter.,neutral
+491,123,2026-Q1,Human Resources,7.9,6.9,6,5,6,6,Passive,No strong opinion either way this quarter.,neutral
+492,123,2026-Q2,Human Resources,7.9,6.2,6,5,6,7,Passive,Workload is manageable most weeks.,neutral
+493,124,2025-Q3,Human Resources,1.9,7.5,9,5,6,7,Passive,"Things are okay, nothing stands out.",neutral
+494,124,2025-Q4,Human Resources,1.9,7.1,8,6,8,6,Passive,No strong opinion either way this quarter.,neutral
+495,124,2026-Q1,Human Resources,1.9,6.7,7,7,4,7,Passive,"Things are okay, nothing stands out.",neutral
+496,124,2026-Q2,Human Resources,1.9,7.3,6,8,8,6,Passive,No strong opinion either way this quarter.,neutral
+497,125,2025-Q3,R&D,0.6,7.7,8,7,8,8,Passive,Great team culture and collaboration.,positive
+498,125,2025-Q4,R&D,0.6,7.5,7,6,8,5,Passive,Great team culture and collaboration.,positive
+499,125,2026-Q1,R&D,0.6,8.2,6,7,8,7,Promoter,Great team culture and collaboration.,positive
+500,125,2026-Q2,R&D,0.6,7.9,8,7,9,8,Passive,Leadership communicates clearly and often.,positive
+501,126,2025-Q3,Finance,7.8,5.5,4,6,3,6,Detractor,Workload is manageable most weeks.,neutral
+502,126,2025-Q4,Finance,7.8,6.0,7,6,6,6,Passive,No strong opinion either way this quarter.,neutral
+503,126,2026-Q1,Finance,7.8,5.4,5,6,5,5,Detractor,Workload is manageable most weeks.,neutral
+504,126,2026-Q2,Finance,7.8,6.0,8,4,5,6,Passive,Workload is manageable most weeks.,neutral
+505,127,2025-Q3,R&D,13.5,7.6,10,6,7,6,Passive,I feel supported by my manager.,positive
+506,127,2025-Q4,R&D,13.5,7.0,9,4,6,6,Passive,No strong opinion either way this quarter.,neutral
+507,127,2026-Q1,R&D,13.5,7.6,7,9,7,6,Passive,Proud to work on meaningful projects.,positive
+508,127,2026-Q2,R&D,13.5,7.2,6,7,8,6,Passive,Workload is manageable most weeks.,neutral
+509,128,2025-Q3,IT,4.1,7.2,8,7,7,6,Passive,"Things are okay, nothing stands out.",neutral
+510,128,2025-Q4,IT,4.1,7.1,6,8,6,6,Passive,No strong opinion either way this quarter.,neutral
+511,128,2026-Q1,IT,4.1,7.6,7,10,7,10,Passive,Happy with the growth opportunities here.,positive
+512,128,2026-Q2,IT,4.1,7.5,9,6,8,8,Passive,"Things are okay, nothing stands out.",neutral
+513,129,2025-Q3,Operations,0.8,6.9,7,5,8,7,Passive,Workload is manageable most weeks.,neutral
+514,129,2025-Q4,Operations,0.8,6.4,6,4,6,8,Passive,Workload is manageable most weeks.,neutral
+515,129,2026-Q1,Operations,0.8,6.3,7,5,8,6,Passive,Workload is manageable most weeks.,neutral
+516,129,2026-Q2,Operations,0.8,6.6,7,6,7,5,Passive,No strong opinion either way this quarter.,neutral
+517,130,2025-Q3,Finance,2.8,6.3,8,6,6,5,Passive,"Things are okay, nothing stands out.",neutral
+518,130,2025-Q4,Finance,2.8,6.7,5,6,5,4,Passive,Workload is manageable most weeks.,neutral
+519,130,2026-Q1,Finance,2.8,6.1,5,7,6,7,Passive,"Things are okay, nothing stands out.",neutral
+520,130,2026-Q2,Finance,2.8,6.4,8,6,5,5,Passive,"Things are okay, nothing stands out.",neutral
+521,131,2025-Q3,R&D,0.7,10.0,10,9,9,9,Promoter,Leadership communicates clearly and often.,positive
+522,131,2025-Q4,R&D,0.7,9.5,10,7,6,10,Promoter,Great team culture and collaboration.,positive
+523,131,2026-Q1,R&D,0.7,10.0,10,8,8,9,Promoter,Proud to work on meaningful projects.,positive
+524,131,2026-Q2,R&D,0.7,9.8,10,9,10,10,Promoter,Happy with the growth opportunities here.,positive
+525,132,2025-Q3,R&D,1.7,6.8,8,6,7,7,Passive,Workload is manageable most weeks.,neutral
+526,132,2025-Q4,R&D,1.7,7.5,6,7,7,8,Passive,Workload is manageable most weeks.,neutral
+527,132,2026-Q1,R&D,1.7,7.4,7,4,5,7,Passive,"Things are okay, nothing stands out.",neutral
+528,132,2026-Q2,R&D,1.7,6.7,6,7,6,7,Passive,"Things are okay, nothing stands out.",neutral
+529,133,2025-Q3,Operations,4.0,5.4,7,4,5,2,Detractor,Workload is manageable most weeks.,neutral
+530,133,2025-Q4,Operations,4.0,5.3,5,7,5,6,Detractor,Workload is manageable most weeks.,neutral
+531,133,2026-Q1,Operations,4.0,5.1,3,5,5,5,Detractor,No strong opinion either way this quarter.,neutral
+532,133,2026-Q2,Operations,4.0,5.1,4,5,5,4,Detractor,Workload is manageable most weeks.,neutral
+533,134,2025-Q3,Human Resources,1.0,5.5,5,4,5,7,Detractor,"Things are okay, nothing stands out.",neutral
+534,134,2025-Q4,Human Resources,1.0,6.4,6,7,8,5,Passive,No strong opinion either way this quarter.,neutral
+535,134,2026-Q1,Human Resources,1.0,5.6,6,4,6,7,Detractor,No strong opinion either way this quarter.,neutral
+536,134,2026-Q2,Human Resources,1.0,6.4,8,6,7,8,Passive,Workload is manageable most weeks.,neutral
+537,135,2025-Q3,Finance,7.1,7.5,9,8,9,6,Passive,Leadership communicates clearly and often.,positive
+538,135,2025-Q4,Finance,7.1,7.1,7,8,7,7,Passive,"Things are okay, nothing stands out.",neutral
+539,135,2026-Q1,Finance,7.1,7.7,9,7,7,7,Passive,Leadership communicates clearly and often.,positive
+540,135,2026-Q2,Finance,7.1,8.3,9,8,7,6,Promoter,I feel supported by my manager.,positive
+541,136,2025-Q3,Operations,17.2,5.9,4,5,4,5,Detractor,"Things are okay, nothing stands out.",neutral
+542,136,2025-Q4,Operations,17.2,6.1,6,6,5,6,Passive,"Things are okay, nothing stands out.",neutral
+543,136,2026-Q1,Operations,17.2,5.2,6,4,6,4,Detractor,"Things are okay, nothing stands out.",neutral
+544,136,2026-Q2,Operations,17.2,6.2,4,7,8,7,Passive,Workload is manageable most weeks.,neutral
+545,137,2025-Q3,R&D,0.9,6.6,6,7,6,6,Passive,No strong opinion either way this quarter.,neutral
+546,137,2025-Q4,R&D,0.9,7.4,8,7,7,7,Passive,"Things are okay, nothing stands out.",neutral
+547,137,2026-Q1,R&D,0.9,7.3,7,6,7,7,Passive,Workload is manageable most weeks.,neutral
+548,137,2026-Q2,R&D,0.9,7.6,8,7,7,7,Passive,Proud to work on meaningful projects.,positive
+549,138,2025-Q3,Sales,0.0,3.7,4,4,3,4,Detractor,Communication from leadership could improve.,negative
+550,138,2025-Q4,Sales,0.0,4.7,5,3,1,7,Detractor,Workload is manageable most weeks.,neutral
+551,138,2026-Q1,Sales,0.0,4.4,4,3,6,5,Detractor,Unclear career growth path in my role.,negative
+552,138,2026-Q2,Sales,0.0,5.4,4,7,4,8,Detractor,"Things are okay, nothing stands out.",neutral
+553,139,2025-Q3,IT,5.2,6.5,5,5,8,7,Passive,"Things are okay, nothing stands out.",neutral
+554,139,2025-Q4,IT,5.2,5.8,8,7,5,7,Detractor,"Things are okay, nothing stands out.",neutral
+555,139,2026-Q1,IT,5.2,6.0,6,5,8,6,Detractor,"Things are okay, nothing stands out.",neutral
+556,139,2026-Q2,IT,5.2,5.2,6,6,7,5,Detractor,"Things are okay, nothing stands out.",neutral
+557,140,2025-Q3,Finance,5.4,9.3,9,8,8,7,Promoter,Leadership communicates clearly and often.,positive
+558,140,2025-Q4,Finance,5.4,9.6,9,9,9,10,Promoter,Leadership communicates clearly and often.,positive
+559,140,2026-Q1,Finance,5.4,9.0,9,8,9,10,Promoter,Happy with the growth opportunities here.,positive
+560,140,2026-Q2,Finance,5.4,9.2,10,8,10,9,Promoter,Happy with the growth opportunities here.,positive
+561,141,2025-Q3,Operations,10.5,4.0,4,4,3,5,Detractor,Unclear career growth path in my role.,negative
+562,141,2025-Q4,Operations,10.5,4.1,3,5,6,4,Detractor,Unclear career growth path in my role.,negative
+563,141,2026-Q1,Operations,10.5,4.4,3,1,7,3,Detractor,Not enough recognition for extra effort.,negative
+564,141,2026-Q2,Operations,10.5,4.1,4,3,2,5,Detractor,Workload has been overwhelming lately.,negative
+565,142,2025-Q3,Human Resources,0.3,5.9,5,5,6,6,Detractor,Workload is manageable most weeks.,neutral
+566,142,2025-Q4,Human Resources,0.3,5.5,6,6,6,4,Detractor,Workload is manageable most weeks.,neutral
+567,142,2026-Q1,Human Resources,0.3,5.5,5,2,8,6,Detractor,"Things are okay, nothing stands out.",neutral
+568,142,2026-Q2,Human Resources,0.3,6.2,5,6,5,3,Passive,"Things are okay, nothing stands out.",neutral
+569,143,2025-Q3,IT,2.4,7.5,7,8,7,8,Passive,No strong opinion either way this quarter.,neutral
+570,143,2025-Q4,IT,2.4,7.8,8,7,7,7,Passive,Leadership communicates clearly and often.,positive
+571,143,2026-Q1,IT,2.4,7.5,8,6,10,9,Passive,Happy with the growth opportunities here.,positive
+572,143,2026-Q2,IT,2.4,7.8,9,5,8,7,Passive,Leadership communicates clearly and often.,positive
+573,144,2025-Q3,Human Resources,3.3,7.8,9,8,9,8,Passive,I feel supported by my manager.,positive
+574,144,2025-Q4,Human Resources,3.3,7.9,9,7,8,7,Passive,I feel supported by my manager.,positive
+575,144,2026-Q1,Human Resources,3.3,7.1,6,5,7,7,Passive,"Things are okay, nothing stands out.",neutral
+576,144,2026-Q2,Human Resources,3.3,7.6,8,6,8,6,Passive,Great team culture and collaboration.,positive
+577,145,2025-Q3,IT,3.6,8.4,7,9,9,8,Promoter,Great team culture and collaboration.,positive
+578,145,2025-Q4,IT,3.6,8.5,7,9,8,9,Promoter,Leadership communicates clearly and often.,positive
+579,145,2026-Q1,IT,3.6,8.3,9,7,9,7,Promoter,Great team culture and collaboration.,positive
+580,145,2026-Q2,IT,3.6,8.1,8,8,10,9,Promoter,I feel supported by my manager.,positive
+581,146,2025-Q3,IT,4.7,5.0,5,5,4,4,Detractor,Workload is manageable most weeks.,neutral
+582,146,2025-Q4,IT,4.7,5.4,4,5,4,6,Detractor,Workload is manageable most weeks.,neutral
+583,146,2026-Q1,IT,4.7,5.2,5,6,4,3,Detractor,"Things are okay, nothing stands out.",neutral
+584,146,2026-Q2,IT,4.7,5.6,7,4,2,7,Detractor,"Things are okay, nothing stands out.",neutral
+585,147,2025-Q3,IT,0.3,6.2,9,6,9,6,Passive,"Things are okay, nothing stands out.",neutral
+586,147,2025-Q4,IT,0.3,6.7,7,9,8,5,Passive,No strong opinion either way this quarter.,neutral
+587,147,2026-Q1,IT,0.3,6.7,6,8,5,4,Passive,No strong opinion either way this quarter.,neutral
+588,147,2026-Q2,IT,0.3,6.2,7,4,4,6,Passive,"Things are okay, nothing stands out.",neutral
+589,148,2025-Q3,IT,0.1,9.2,10,8,9,9,Promoter,I feel supported by my manager.,positive
+590,148,2025-Q4,IT,0.1,8.6,9,8,8,7,Promoter,Great team culture and collaboration.,positive
+591,148,2026-Q1,IT,0.1,8.8,9,8,6,9,Promoter,Great team culture and collaboration.,positive
+592,148,2026-Q2,IT,0.1,8.9,8,8,6,8,Promoter,Great team culture and collaboration.,positive
+593,149,2025-Q3,Human Resources,0.6,8.6,8,9,9,9,Promoter,I feel supported by my manager.,positive
+594,149,2025-Q4,Human Resources,0.6,9.2,9,10,6,10,Promoter,Happy with the growth opportunities here.,positive
+595,149,2026-Q1,Human Resources,0.6,9.5,10,9,9,8,Promoter,Proud to work on meaningful projects.,positive
+596,149,2026-Q2,Human Resources,0.6,8.8,9,8,7,9,Promoter,Leadership communicates clearly and often.,positive
+597,150,2025-Q3,IT,0.6,6.0,7,8,5,6,Detractor,Workload is manageable most weeks.,neutral
+598,150,2025-Q4,IT,0.6,6.4,6,7,7,5,Passive,Workload is manageable most weeks.,neutral
+599,150,2026-Q1,IT,0.6,5.4,6,4,6,3,Detractor,"Things are okay, nothing stands out.",neutral
+600,150,2026-Q2,IT,0.6,5.8,5,5,6,8,Detractor,"Things are okay, nothing stands out.",neutral
+601,151,2025-Q3,IT,0.3,7.7,8,6,7,8,Passive,Great team culture and collaboration.,positive
+602,151,2025-Q4,IT,0.3,7.1,7,7,7,6,Passive,Workload is manageable most weeks.,neutral
+603,151,2026-Q1,IT,0.3,7.6,6,8,7,7,Passive,I feel supported by my manager.,positive
+604,151,2026-Q2,IT,0.3,6.8,7,4,7,6,Passive,No strong opinion either way this quarter.,neutral
+605,152,2025-Q3,R&D,3.4,6.6,7,5,6,5,Passive,"Things are okay, nothing stands out.",neutral
+606,152,2025-Q4,R&D,3.4,6.7,7,5,9,8,Passive,No strong opinion either way this quarter.,neutral
+607,152,2026-Q1,R&D,3.4,7.4,9,6,7,7,Passive,No strong opinion either way this quarter.,neutral
+608,152,2026-Q2,R&D,3.4,7.7,7,8,7,7,Passive,Happy with the growth opportunities here.,positive
+609,153,2025-Q3,Sales,5.6,5.8,6,5,5,7,Detractor,"Things are okay, nothing stands out.",neutral
+610,153,2025-Q4,Sales,5.6,5.4,6,3,5,5,Detractor,Workload is manageable most weeks.,neutral
+611,153,2026-Q1,Sales,5.6,5.3,5,7,5,4,Detractor,No strong opinion either way this quarter.,neutral
+612,153,2026-Q2,Sales,5.6,5.7,5,4,6,5,Detractor,Workload is manageable most weeks.,neutral
+613,154,2025-Q3,Sales,0.5,7.0,8,6,6,6,Passive,Workload is manageable most weeks.,neutral
+614,154,2025-Q4,Sales,0.5,6.5,7,5,7,5,Passive,Workload is manageable most weeks.,neutral
+615,154,2026-Q1,Sales,0.5,7.1,8,7,7,4,Passive,"Things are okay, nothing stands out.",neutral
+616,154,2026-Q2,Sales,0.5,6.7,8,7,5,4,Passive,No strong opinion either way this quarter.,neutral
+617,155,2025-Q3,Sales,1.7,5.1,3,7,5,5,Detractor,"Things are okay, nothing stands out.",neutral
+618,155,2025-Q4,Sales,1.7,5.7,5,5,5,5,Detractor,No strong opinion either way this quarter.,neutral
+619,155,2026-Q1,Sales,1.7,5.3,5,5,4,3,Detractor,Workload is manageable most weeks.,neutral
+620,155,2026-Q2,Sales,1.7,5.7,6,4,5,5,Detractor,"Things are okay, nothing stands out.",neutral
+621,156,2025-Q3,R&D,5.5,8.6,8,7,7,10,Promoter,Happy with the growth opportunities here.,positive
+622,156,2025-Q4,R&D,5.5,8.1,8,8,6,6,Promoter,Great team culture and collaboration.,positive
+623,156,2026-Q1,R&D,5.5,8.7,8,9,10,6,Promoter,I feel supported by my manager.,positive
+624,156,2026-Q2,R&D,5.5,8.3,9,6,8,8,Promoter,Proud to work on meaningful projects.,positive
+625,157,2025-Q3,IT,16.4,8.4,7,6,9,6,Promoter,Leadership communicates clearly and often.,positive
+626,157,2025-Q4,IT,16.4,8.4,7,5,6,7,Promoter,I feel supported by my manager.,positive
+627,157,2026-Q1,IT,16.4,8.8,9,10,10,8,Promoter,Proud to work on meaningful projects.,positive
+628,157,2026-Q2,IT,16.4,9.6,10,9,10,8,Promoter,Great team culture and collaboration.,positive
+629,158,2025-Q3,Sales,0.8,6.5,4,6,6,5,Passive,No strong opinion either way this quarter.,neutral
+630,158,2025-Q4,Sales,0.8,7.0,5,7,8,7,Passive,Workload is manageable most weeks.,neutral
+631,158,2026-Q1,Sales,0.8,6.7,7,7,6,5,Passive,Workload is manageable most weeks.,neutral
+632,158,2026-Q2,Sales,0.8,7.1,9,7,7,6,Passive,No strong opinion either way this quarter.,neutral
+633,159,2025-Q3,IT,4.2,5.1,3,3,5,3,Detractor,"Things are okay, nothing stands out.",neutral
+634,159,2025-Q4,IT,4.2,5.4,6,5,6,5,Detractor,Workload is manageable most weeks.,neutral
+635,159,2026-Q1,IT,4.2,5.9,6,4,6,5,Detractor,No strong opinion either way this quarter.,neutral
+636,159,2026-Q2,IT,4.2,5.1,4,4,4,3,Detractor,Workload is manageable most weeks.,neutral
+637,160,2025-Q3,Finance,4.5,8.8,7,9,9,10,Promoter,Great team culture and collaboration.,positive
+638,160,2025-Q4,Finance,4.5,8.4,7,7,6,8,Promoter,Proud to work on meaningful projects.,positive
+639,160,2026-Q1,Finance,4.5,9.3,10,9,8,8,Promoter,Leadership communicates clearly and often.,positive
+640,160,2026-Q2,Finance,4.5,8.3,8,7,8,7,Promoter,Great team culture and collaboration.,positive
+641,161,2025-Q3,Human Resources,0.7,6.5,6,4,6,5,Passive,"Things are okay, nothing stands out.",neutral
+642,161,2025-Q4,Human Resources,0.7,6.2,8,5,4,5,Passive,Workload is manageable most weeks.,neutral
+643,161,2026-Q1,Human Resources,0.7,6.1,6,5,5,7,Passive,Workload is manageable most weeks.,neutral
+644,161,2026-Q2,Human Resources,0.7,6.9,7,5,4,8,Passive,No strong opinion either way this quarter.,neutral
+645,162,2025-Q3,Sales,5.4,7.5,5,9,9,6,Passive,No strong opinion either way this quarter.,neutral
+646,162,2025-Q4,Sales,5.4,7.9,7,9,8,7,Passive,Happy with the growth opportunities here.,positive
+647,162,2026-Q1,Sales,5.4,8.0,8,9,9,10,Promoter,Proud to work on meaningful projects.,positive
+648,162,2026-Q2,Sales,5.4,7.8,7,6,9,9,Passive,Leadership communicates clearly and often.,positive
+649,163,2025-Q3,Operations,4.3,7.3,8,10,8,8,Passive,"Things are okay, nothing stands out.",neutral
+650,163,2025-Q4,Operations,4.3,7.2,6,6,7,6,Passive,No strong opinion either way this quarter.,neutral
+651,163,2026-Q1,Operations,4.3,7.1,8,6,7,7,Passive,No strong opinion either way this quarter.,neutral
+652,163,2026-Q2,Operations,4.3,7.7,9,6,7,7,Passive,Proud to work on meaningful projects.,positive
+653,164,2025-Q3,Sales,4.5,8.4,10,10,10,8,Promoter,I feel supported by my manager.,positive
+654,164,2025-Q4,Sales,4.5,8.6,8,8,9,10,Promoter,I feel supported by my manager.,positive
+655,164,2026-Q1,Sales,4.5,8.1,7,6,8,8,Promoter,Happy with the growth opportunities here.,positive
+656,164,2026-Q2,Sales,4.5,8.7,6,10,9,8,Promoter,Happy with the growth opportunities here.,positive
+657,165,2025-Q3,IT,6.4,6.2,8,5,4,7,Passive,Workload is manageable most weeks.,neutral
+658,165,2025-Q4,IT,6.4,6.4,5,10,4,6,Passive,Workload is manageable most weeks.,neutral
+659,165,2026-Q1,IT,6.4,6.3,5,7,8,6,Passive,"Things are okay, nothing stands out.",neutral
+660,165,2026-Q2,IT,6.4,6.5,6,3,5,6,Passive,"Things are okay, nothing stands out.",neutral
+661,166,2025-Q3,R&D,0.2,7.8,9,7,8,6,Passive,Happy with the growth opportunities here.,positive
+662,166,2025-Q4,R&D,0.2,8.0,8,6,7,8,Promoter,Great team culture and collaboration.,positive
+663,166,2026-Q1,R&D,0.2,7.9,7,7,5,7,Passive,Happy with the growth opportunities here.,positive
+664,166,2026-Q2,R&D,0.2,8.7,8,9,7,8,Promoter,I feel supported by my manager.,positive
+665,167,2025-Q3,Finance,3.0,5.9,6,7,5,7,Detractor,"Things are okay, nothing stands out.",neutral
+666,167,2025-Q4,Finance,3.0,6.8,7,7,6,5,Passive,No strong opinion either way this quarter.,neutral
+667,167,2026-Q1,Finance,3.0,6.0,7,7,4,6,Detractor,"Things are okay, nothing stands out.",neutral
+668,167,2026-Q2,Finance,3.0,6.7,6,6,8,6,Passive,Workload is manageable most weeks.,neutral
+669,168,2025-Q3,Sales,0.9,7.8,8,8,5,8,Passive,I feel supported by my manager.,positive
+670,168,2025-Q4,Sales,0.9,7.7,8,8,8,8,Passive,I feel supported by my manager.,positive
+671,168,2026-Q1,Sales,0.9,7.2,6,9,8,6,Passive,Workload is manageable most weeks.,neutral
+672,168,2026-Q2,Sales,0.9,8.1,8,7,10,5,Promoter,I feel supported by my manager.,positive
+673,169,2025-Q3,Sales,4.1,7.2,9,7,9,8,Passive,"Things are okay, nothing stands out.",neutral
+674,169,2025-Q4,Sales,4.1,7.8,8,7,6,6,Passive,Great team culture and collaboration.,positive
+675,169,2026-Q1,Sales,4.1,7.0,6,6,5,7,Passive,"Things are okay, nothing stands out.",neutral
+676,169,2026-Q2,Sales,4.1,7.4,7,5,7,8,Passive,No strong opinion either way this quarter.,neutral
+677,170,2025-Q3,R&D,0.4,5.7,6,7,8,5,Detractor,Workload is manageable most weeks.,neutral
+678,170,2025-Q4,R&D,0.4,6.5,6,5,9,5,Passive,No strong opinion either way this quarter.,neutral
+679,170,2026-Q1,R&D,0.4,5.5,6,4,3,7,Detractor,Workload is manageable most weeks.,neutral
+680,170,2026-Q2,R&D,0.4,5.4,6,4,3,4,Detractor,Workload is manageable most weeks.,neutral
+681,171,2025-Q3,Human Resources,1.7,8.7,9,7,10,9,Promoter,I feel supported by my manager.,positive
+682,171,2025-Q4,Human Resources,1.7,8.7,9,8,9,9,Promoter,Happy with the growth opportunities here.,positive
+683,171,2026-Q1,Human Resources,1.7,8.0,9,8,9,8,Passive,Leadership communicates clearly and often.,positive
+684,171,2026-Q2,Human Resources,1.7,8.6,9,9,7,9,Promoter,Happy with the growth opportunities here.,positive
+685,172,2025-Q3,IT,4.4,5.0,8,5,4,4,Detractor,Workload is manageable most weeks.,neutral
+686,172,2025-Q4,IT,4.4,4.0,4,5,3,3,Detractor,Workload has been overwhelming lately.,negative
+687,172,2026-Q1,IT,4.4,4.8,6,6,5,7,Detractor,"Things are okay, nothing stands out.",neutral
+688,172,2026-Q2,IT,4.4,5.4,6,3,3,3,Detractor,Workload is manageable most weeks.,neutral
+689,173,2025-Q3,Operations,2.9,7.6,9,9,9,5,Passive,I feel supported by my manager.,positive
+690,173,2025-Q4,Operations,2.9,8.1,8,7,10,8,Promoter,Leadership communicates clearly and often.,positive
+691,173,2026-Q1,Operations,2.9,8.0,9,7,7,6,Promoter,Happy with the growth opportunities here.,positive
+692,173,2026-Q2,Operations,2.9,8.2,7,8,7,8,Promoter,I feel supported by my manager.,positive
+693,174,2025-Q3,Human Resources,13.1,7.2,8,7,8,9,Passive,No strong opinion either way this quarter.,neutral
+694,174,2025-Q4,Human Resources,13.1,7.8,8,7,7,6,Passive,Leadership communicates clearly and often.,positive
+695,174,2026-Q1,Human Resources,13.1,8.6,8,7,9,7,Promoter,I feel supported by my manager.,positive
+696,174,2026-Q2,Human Resources,13.1,7.7,7,7,7,5,Passive,Great team culture and collaboration.,positive
+697,175,2025-Q3,Operations,6.1,5.3,5,6,4,4,Detractor,"Things are okay, nothing stands out.",neutral
+698,175,2025-Q4,Operations,6.1,5.5,5,3,3,5,Detractor,No strong opinion either way this quarter.,neutral
+699,175,2026-Q1,Operations,6.1,6.3,7,7,7,7,Passive,No strong opinion either way this quarter.,neutral
+700,175,2026-Q2,Operations,6.1,5.6,6,5,4,3,Detractor,No strong opinion either way this quarter.,neutral
+701,176,2025-Q3,R&D,1.3,7.3,8,8,7,9,Passive,"Things are okay, nothing stands out.",neutral
+702,176,2025-Q4,R&D,1.3,6.7,7,5,9,6,Passive,No strong opinion either way this quarter.,neutral
+703,176,2026-Q1,R&D,1.3,7.2,7,5,6,5,Passive,Workload is manageable most weeks.,neutral
+704,176,2026-Q2,R&D,1.3,7.6,7,7,8,6,Passive,I feel supported by my manager.,positive
+705,177,2025-Q3,Sales,7.1,5.5,6,5,6,4,Detractor,"Things are okay, nothing stands out.",neutral
+706,177,2025-Q4,Sales,7.1,5.6,4,3,7,5,Detractor,No strong opinion either way this quarter.,neutral
+707,177,2026-Q1,Sales,7.1,4.6,4,4,5,3,Detractor,No strong opinion either way this quarter.,neutral
+708,177,2026-Q2,Sales,7.1,5.4,6,5,5,6,Detractor,No strong opinion either way this quarter.,neutral
+709,178,2025-Q3,IT,10.0,7.1,6,8,5,7,Passive,No strong opinion either way this quarter.,neutral
+710,178,2025-Q4,IT,10.0,7.2,8,6,6,7,Passive,No strong opinion either way this quarter.,neutral
+711,178,2026-Q1,IT,10.0,7.3,6,9,7,5,Passive,No strong opinion either way this quarter.,neutral
+712,178,2026-Q2,IT,10.0,6.6,6,6,10,7,Passive,No strong opinion either way this quarter.,neutral
+713,179,2025-Q3,Sales,3.0,8.2,9,9,9,7,Promoter,Happy with the growth opportunities here.,positive
+714,179,2025-Q4,Sales,3.0,9.0,9,9,10,9,Promoter,Happy with the growth opportunities here.,positive
+715,179,2026-Q1,Sales,3.0,8.9,9,9,8,8,Promoter,Great team culture and collaboration.,positive
+716,179,2026-Q2,Sales,3.0,8.9,8,6,8,8,Promoter,Great team culture and collaboration.,positive
+717,180,2025-Q3,R&D,0.4,8.8,8,8,7,7,Promoter,Proud to work on meaningful projects.,positive
+718,180,2025-Q4,R&D,0.4,10.0,10,10,10,10,Promoter,Proud to work on meaningful projects.,positive
+719,180,2026-Q1,R&D,0.4,10.0,10,10,7,8,Promoter,Happy with the growth opportunities here.,positive
+720,180,2026-Q2,R&D,0.4,9.6,9,10,10,9,Promoter,Happy with the growth opportunities here.,positive
+721,181,2025-Q3,Finance,0.5,6.2,7,4,9,7,Passive,"Things are okay, nothing stands out.",neutral
+722,181,2025-Q4,Finance,0.5,6.4,6,6,5,7,Passive,No strong opinion either way this quarter.,neutral
+723,181,2026-Q1,Finance,0.5,6.8,7,4,6,5,Passive,No strong opinion either way this quarter.,neutral
+724,181,2026-Q2,Finance,0.5,6.8,8,5,10,7,Passive,"Things are okay, nothing stands out.",neutral
+725,182,2025-Q3,Operations,0.2,8.6,8,10,9,7,Promoter,Happy with the growth opportunities here.,positive
+726,182,2025-Q4,Operations,0.2,8.9,9,10,8,10,Promoter,I feel supported by my manager.,positive
+727,182,2026-Q1,Operations,0.2,8.4,10,8,8,8,Promoter,Leadership communicates clearly and often.,positive
+728,182,2026-Q2,Operations,0.2,8.3,8,6,7,7,Promoter,Proud to work on meaningful projects.,positive
+729,183,2025-Q3,Sales,3.2,6.5,6,8,8,6,Passive,Workload is manageable most weeks.,neutral
+730,183,2025-Q4,Sales,3.2,7.1,7,5,7,8,Passive,"Things are okay, nothing stands out.",neutral
+731,183,2026-Q1,Sales,3.2,6.6,7,9,6,3,Passive,No strong opinion either way this quarter.,neutral
+732,183,2026-Q2,Sales,3.2,6.4,6,6,7,6,Passive,No strong opinion either way this quarter.,neutral
+733,184,2025-Q3,IT,2.4,7.2,8,8,7,6,Passive,"Things are okay, nothing stands out.",neutral
+734,184,2025-Q4,IT,2.4,7.5,8,7,10,8,Passive,Leadership communicates clearly and often.,positive
+735,184,2026-Q1,IT,2.4,7.7,9,8,6,6,Passive,Great team culture and collaboration.,positive
+736,184,2026-Q2,IT,2.4,8.0,9,7,6,8,Passive,Leadership communicates clearly and often.,positive
+737,185,2025-Q3,IT,4.6,8.7,10,7,7,7,Promoter,Proud to work on meaningful projects.,positive
+738,185,2025-Q4,IT,4.6,8.8,9,8,9,7,Promoter,Leadership communicates clearly and often.,positive
+739,185,2026-Q1,IT,4.6,8.8,9,7,9,9,Promoter,Proud to work on meaningful projects.,positive
+740,185,2026-Q2,IT,4.6,10.0,10,9,10,10,Promoter,Proud to work on meaningful projects.,positive
+741,186,2025-Q3,Human Resources,17.2,7.0,8,6,5,8,Passive,No strong opinion either way this quarter.,neutral
+742,186,2025-Q4,Human Resources,17.2,6.9,5,7,6,7,Passive,No strong opinion either way this quarter.,neutral
+743,186,2026-Q1,Human Resources,17.2,6.9,7,7,5,8,Passive,"Things are okay, nothing stands out.",neutral
+744,186,2026-Q2,Human Resources,17.2,6.6,7,5,8,6,Passive,No strong opinion either way this quarter.,neutral
+745,187,2025-Q3,Sales,4.0,5.8,6,6,5,5,Detractor,"Things are okay, nothing stands out.",neutral
+746,187,2025-Q4,Sales,4.0,5.5,8,6,4,5,Detractor,"Things are okay, nothing stands out.",neutral
+747,187,2026-Q1,Sales,4.0,5.9,5,5,7,5,Detractor,"Things are okay, nothing stands out.",neutral
+748,187,2026-Q2,Sales,4.0,5.2,3,4,4,6,Detractor,No strong opinion either way this quarter.,neutral
+749,188,2025-Q3,Sales,1.8,5.7,5,2,5,5,Detractor,No strong opinion either way this quarter.,neutral
+750,188,2025-Q4,Sales,1.8,6.2,8,8,5,6,Passive,"Things are okay, nothing stands out.",neutral
+751,188,2026-Q1,Sales,1.8,6.6,5,5,6,5,Passive,Workload is manageable most weeks.,neutral
+752,188,2026-Q2,Sales,1.8,6.2,5,5,7,6,Passive,Workload is manageable most weeks.,neutral
+753,189,2025-Q3,Human Resources,1.1,6.2,5,4,6,5,Passive,No strong opinion either way this quarter.,neutral
+754,189,2025-Q4,Human Resources,1.1,6.1,6,4,5,5,Passive,"Things are okay, nothing stands out.",neutral
+755,189,2026-Q1,Human Resources,1.1,6.5,8,4,6,6,Passive,Workload is manageable most weeks.,neutral
+756,189,2026-Q2,Human Resources,1.1,5.9,5,5,6,6,Detractor,No strong opinion either way this quarter.,neutral
+757,190,2025-Q3,Sales,0.5,5.6,6,6,6,4,Detractor,"Things are okay, nothing stands out.",neutral
+758,190,2025-Q4,Sales,0.5,6.2,6,6,5,5,Passive,Workload is manageable most weeks.,neutral
+759,190,2026-Q1,Sales,0.5,6.6,7,7,5,8,Passive,Workload is manageable most weeks.,neutral
+760,190,2026-Q2,Sales,0.5,6.4,6,5,5,4,Passive,"Things are okay, nothing stands out.",neutral
+761,191,2025-Q3,R&D,0.0,6.8,6,5,7,7,Passive,Workload is manageable most weeks.,neutral
+762,191,2025-Q4,R&D,0.0,6.6,7,6,6,7,Passive,Workload is manageable most weeks.,neutral
+763,191,2026-Q1,R&D,0.0,7.2,8,7,6,6,Passive,"Things are okay, nothing stands out.",neutral
+764,191,2026-Q2,R&D,0.0,8.1,6,10,9,7,Promoter,Happy with the growth opportunities here.,positive
+765,192,2025-Q3,Sales,2.4,7.6,8,6,6,6,Passive,Great team culture and collaboration.,positive
+766,192,2025-Q4,Sales,2.4,7.3,8,6,8,6,Passive,No strong opinion either way this quarter.,neutral
+767,192,2026-Q1,Sales,2.4,7.0,8,7,6,7,Passive,"Things are okay, nothing stands out.",neutral
+768,192,2026-Q2,Sales,2.4,7.7,8,6,7,7,Passive,Proud to work on meaningful projects.,positive
+769,193,2025-Q3,Sales,7.4,6.8,8,6,6,7,Passive,Workload is manageable most weeks.,neutral
+770,193,2025-Q4,Sales,7.4,7.8,9,6,8,7,Passive,Proud to work on meaningful projects.,positive
+771,193,2026-Q1,Sales,7.4,7.4,7,7,8,7,Passive,"Things are okay, nothing stands out.",neutral
+772,193,2026-Q2,Sales,7.4,7.6,8,8,7,7,Passive,Great team culture and collaboration.,positive
+773,194,2025-Q3,IT,8.1,6.5,7,6,7,7,Passive,Workload is manageable most weeks.,neutral
+774,194,2025-Q4,IT,8.1,5.9,7,6,4,5,Detractor,Workload is manageable most weeks.,neutral
+775,194,2026-Q1,IT,8.1,6.3,6,4,6,5,Passive,No strong opinion either way this quarter.,neutral
+776,194,2026-Q2,IT,8.1,6.4,7,5,6,6,Passive,No strong opinion either way this quarter.,neutral
+777,195,2025-Q3,Finance,4.4,5.9,6,6,6,5,Detractor,Workload is manageable most weeks.,neutral
+778,195,2025-Q4,Finance,4.4,6.1,5,5,9,6,Passive,No strong opinion either way this quarter.,neutral
+779,195,2026-Q1,Finance,4.4,6.4,7,7,7,6,Passive,"Things are okay, nothing stands out.",neutral
+780,195,2026-Q2,Finance,4.4,6.3,8,7,5,7,Passive,"Things are okay, nothing stands out.",neutral
+781,196,2025-Q3,Sales,0.7,7.7,8,6,9,5,Passive,Proud to work on meaningful projects.,positive
+782,196,2025-Q4,Sales,0.7,8.7,9,8,5,10,Promoter,Leadership communicates clearly and often.,positive
+783,196,2026-Q1,Sales,0.7,8.2,8,8,7,6,Promoter,Leadership communicates clearly and often.,positive
+784,196,2026-Q2,Sales,0.7,8.8,8,9,9,9,Promoter,Leadership communicates clearly and often.,positive
+785,197,2025-Q3,Sales,5.1,6.3,7,6,9,6,Passive,No strong opinion either way this quarter.,neutral
+786,197,2025-Q4,Sales,5.1,6.7,6,7,6,2,Passive,"Things are okay, nothing stands out.",neutral
+787,197,2026-Q1,Sales,5.1,7.0,7,6,9,6,Passive,No strong opinion either way this quarter.,neutral
+788,197,2026-Q2,Sales,5.1,7.1,7,6,7,8,Passive,Workload is manageable most weeks.,neutral
+789,198,2025-Q3,IT,7.1,4.4,5,5,6,3,Detractor,Feeling burnt out and under-supported.,negative
+790,198,2025-Q4,IT,7.1,4.3,5,4,4,4,Detractor,Not enough recognition for extra effort.,negative
+791,198,2026-Q1,IT,7.1,4.0,5,4,4,2,Detractor,Communication from leadership could improve.,negative
+792,198,2026-Q2,IT,7.1,4.9,4,3,4,5,Detractor,Workload is manageable most weeks.,neutral
+793,199,2025-Q3,IT,1.2,8.2,9,7,6,10,Promoter,Happy with the growth opportunities here.,positive
+794,199,2025-Q4,IT,1.2,7.0,7,7,8,10,Passive,"Things are okay, nothing stands out.",neutral
+795,199,2026-Q1,IT,1.2,8.1,7,8,9,7,Promoter,Great team culture and collaboration.,positive
+796,199,2026-Q2,IT,1.2,8.1,8,8,9,7,Promoter,Leadership communicates clearly and often.,positive
+797,200,2025-Q3,IT,0.3,7.1,6,5,7,8,Passive,Workload is manageable most weeks.,neutral
+798,200,2025-Q4,IT,0.3,8.0,8,8,8,6,Passive,Great team culture and collaboration.,positive
+799,200,2026-Q1,IT,0.3,6.9,9,6,5,9,Passive,No strong opinion either way this quarter.,neutral
+800,200,2026-Q2,IT,0.3,7.0,7,4,8,8,Passive,Workload is manageable most weeks.,neutral
+801,201,2025-Q3,Human Resources,7.6,10.0,8,10,10,10,Promoter,Leadership communicates clearly and often.,positive
+802,201,2025-Q4,Human Resources,7.6,9.4,8,10,10,9,Promoter,Happy with the growth opportunities here.,positive
+803,201,2026-Q1,Human Resources,7.6,9.1,9,10,9,7,Promoter,Leadership communicates clearly and often.,positive
+804,201,2026-Q2,Human Resources,7.6,9.1,10,10,8,8,Promoter,I feel supported by my manager.,positive
+805,202,2025-Q3,Operations,0.7,8.4,10,9,9,8,Promoter,I feel supported by my manager.,positive
+806,202,2025-Q4,Operations,0.7,7.8,7,10,8,6,Passive,I feel supported by my manager.,positive
+807,202,2026-Q1,Operations,0.7,7.6,7,7,8,7,Passive,Happy with the growth opportunities here.,positive
+808,202,2026-Q2,Operations,0.7,7.5,6,5,8,6,Passive,Great team culture and collaboration.,positive
+809,203,2025-Q3,R&D,1.1,5.7,6,6,4,4,Detractor,"Things are okay, nothing stands out.",neutral
+810,203,2025-Q4,R&D,1.1,5.8,5,5,4,6,Detractor,"Things are okay, nothing stands out.",neutral
+811,203,2026-Q1,R&D,1.1,6.0,6,5,6,6,Detractor,"Things are okay, nothing stands out.",neutral
+812,203,2026-Q2,R&D,1.1,6.6,7,5,4,6,Passive,"Things are okay, nothing stands out.",neutral
+813,204,2025-Q3,Human Resources,5.2,5.2,5,5,6,6,Detractor,Workload is manageable most weeks.,neutral
+814,204,2025-Q4,Human Resources,5.2,5.4,4,7,5,4,Detractor,"Things are okay, nothing stands out.",neutral
+815,204,2026-Q1,Human Resources,5.2,5.3,5,7,6,5,Detractor,"Things are okay, nothing stands out.",neutral
+816,204,2026-Q2,Human Resources,5.2,5.3,7,5,6,4,Detractor,No strong opinion either way this quarter.,neutral
+817,205,2025-Q3,IT,7.6,4.9,3,4,4,5,Detractor,No strong opinion either way this quarter.,neutral
+818,205,2025-Q4,IT,7.6,5.7,6,6,3,4,Detractor,Workload is manageable most weeks.,neutral
+819,205,2026-Q1,IT,7.6,5.8,8,5,5,7,Detractor,"Things are okay, nothing stands out.",neutral
+820,205,2026-Q2,IT,7.6,4.9,5,4,5,4,Detractor,No strong opinion either way this quarter.,neutral
+821,206,2025-Q3,IT,2.0,7.2,6,8,7,8,Passive,Workload is manageable most weeks.,neutral
+822,206,2025-Q4,IT,2.0,6.8,7,6,7,4,Passive,Workload is manageable most weeks.,neutral
+823,206,2026-Q1,IT,2.0,7.3,10,6,7,6,Passive,No strong opinion either way this quarter.,neutral
+824,206,2026-Q2,IT,2.0,7.8,9,6,6,6,Passive,Happy with the growth opportunities here.,positive
+825,207,2025-Q3,R&D,6.3,4.9,6,7,5,6,Detractor,No strong opinion either way this quarter.,neutral
+826,207,2025-Q4,R&D,6.3,4.3,5,5,4,4,Detractor,Unclear career growth path in my role.,negative
+827,207,2026-Q1,R&D,6.3,5.5,6,6,5,6,Detractor,Workload is manageable most weeks.,neutral
+828,207,2026-Q2,R&D,6.3,5.2,6,3,4,5,Detractor,"Things are okay, nothing stands out.",neutral
+829,208,2025-Q3,Sales,1.8,9.3,9,8,9,8,Promoter,Proud to work on meaningful projects.,positive
+830,208,2025-Q4,Sales,1.8,9.3,9,9,9,10,Promoter,Great team culture and collaboration.,positive
+831,208,2026-Q1,Sales,1.8,8.9,8,7,9,8,Promoter,Leadership communicates clearly and often.,positive
+832,208,2026-Q2,Sales,1.8,9.3,9,10,10,7,Promoter,Leadership communicates clearly and often.,positive
+833,209,2025-Q3,Human Resources,2.2,9.5,9,9,10,10,Promoter,Proud to work on meaningful projects.,positive
+834,209,2025-Q4,Human Resources,2.2,10.0,10,10,9,10,Promoter,Leadership communicates clearly and often.,positive
+835,209,2026-Q1,Human Resources,2.2,10.0,10,9,10,9,Promoter,Proud to work on meaningful projects.,positive
+836,209,2026-Q2,Human Resources,2.2,9.7,10,6,10,10,Promoter,Happy with the growth opportunities here.,positive
+837,210,2025-Q3,Operations,0.3,6.8,6,7,7,7,Passive,No strong opinion either way this quarter.,neutral
+838,210,2025-Q4,Operations,0.3,5.4,5,5,7,6,Detractor,No strong opinion either way this quarter.,neutral
+839,210,2026-Q1,Operations,0.3,6.4,5,5,7,6,Passive,"Things are okay, nothing stands out.",neutral
+840,210,2026-Q2,Operations,0.3,7.0,5,6,7,6,Passive,No strong opinion either way this quarter.,neutral
+841,211,2025-Q3,Operations,9.2,6.7,7,7,6,4,Passive,No strong opinion either way this quarter.,neutral
+842,211,2025-Q4,Operations,9.2,6.5,7,6,5,5,Passive,"Things are okay, nothing stands out.",neutral
+843,211,2026-Q1,Operations,9.2,6.7,6,8,4,7,Passive,Workload is manageable most weeks.,neutral
+844,211,2026-Q2,Operations,9.2,7.2,7,7,7,6,Passive,No strong opinion either way this quarter.,neutral
+845,212,2025-Q3,Sales,0.4,4.6,6,5,6,6,Detractor,No strong opinion either way this quarter.,neutral
+846,212,2025-Q4,Sales,0.4,5.7,6,5,4,5,Detractor,"Things are okay, nothing stands out.",neutral
+847,212,2026-Q1,Sales,0.4,5.3,5,4,5,5,Detractor,Workload is manageable most weeks.,neutral
+848,212,2026-Q2,Sales,0.4,5.5,6,6,6,6,Detractor,"Things are okay, nothing stands out.",neutral
+849,213,2025-Q3,Sales,6.7,5.0,4,5,3,6,Detractor,"Things are okay, nothing stands out.",neutral
+850,213,2025-Q4,Sales,6.7,5.0,6,4,4,5,Detractor,Workload is manageable most weeks.,neutral
+851,213,2026-Q1,Sales,6.7,5.4,6,2,7,5,Detractor,No strong opinion either way this quarter.,neutral
+852,213,2026-Q2,Sales,6.7,4.9,4,4,4,4,Detractor,Workload is manageable most weeks.,neutral
+853,214,2025-Q3,IT,0.5,6.8,6,10,6,6,Passive,Workload is manageable most weeks.,neutral
+854,214,2025-Q4,IT,0.5,7.3,7,8,6,6,Passive,No strong opinion either way this quarter.,neutral
+855,214,2026-Q1,IT,0.5,7.5,8,7,8,7,Passive,Leadership communicates clearly and often.,positive
+856,214,2026-Q2,IT,0.5,7.0,6,6,8,4,Passive,No strong opinion either way this quarter.,neutral
+857,215,2025-Q3,Sales,1.1,5.6,6,4,7,7,Detractor,Workload is manageable most weeks.,neutral
+858,215,2025-Q4,Sales,1.1,5.4,5,6,5,1,Detractor,No strong opinion either way this quarter.,neutral
+859,215,2026-Q1,Sales,1.1,6.3,7,5,7,7,Passive,No strong opinion either way this quarter.,neutral
+860,215,2026-Q2,Sales,1.1,5.4,5,4,4,2,Detractor,"Things are okay, nothing stands out.",neutral
+861,216,2025-Q3,Sales,1.1,5.7,5,5,6,3,Detractor,No strong opinion either way this quarter.,neutral
+862,216,2025-Q4,Sales,1.1,5.5,8,7,4,5,Detractor,"Things are okay, nothing stands out.",neutral
+863,216,2026-Q1,Sales,1.1,6.0,4,6,8,6,Detractor,"Things are okay, nothing stands out.",neutral
+864,216,2026-Q2,Sales,1.1,5.9,6,5,6,5,Detractor,"Things are okay, nothing stands out.",neutral
+865,217,2025-Q3,Finance,3.1,6.0,7,5,4,6,Detractor,No strong opinion either way this quarter.,neutral
+866,217,2025-Q4,Finance,3.1,6.8,6,6,7,7,Passive,No strong opinion either way this quarter.,neutral
+867,217,2026-Q1,Finance,3.1,6.5,6,5,6,6,Passive,Workload is manageable most weeks.,neutral
+868,217,2026-Q2,Finance,3.1,7.3,7,7,9,7,Passive,No strong opinion either way this quarter.,neutral
+869,218,2025-Q3,Sales,12.6,5.2,6,3,5,5,Detractor,Workload is manageable most weeks.,neutral
+870,218,2025-Q4,Sales,12.6,5.4,5,3,6,5,Detractor,Workload is manageable most weeks.,neutral
+871,218,2026-Q1,Sales,12.6,5.7,5,4,6,4,Detractor,"Things are okay, nothing stands out.",neutral
+872,218,2026-Q2,Sales,12.6,5.7,6,4,5,5,Detractor,No strong opinion either way this quarter.,neutral
+873,219,2025-Q3,Sales,2.4,7.6,8,6,7,8,Passive,I feel supported by my manager.,positive
+874,219,2025-Q4,Sales,2.4,8.2,7,9,9,7,Promoter,Great team culture and collaboration.,positive
+875,219,2026-Q1,Sales,2.4,7.4,8,6,7,7,Passive,No strong opinion either way this quarter.,neutral
+876,219,2026-Q2,Sales,2.4,7.4,6,6,8,6,Passive,Workload is manageable most weeks.,neutral
+877,220,2025-Q3,Sales,1.5,7.9,8,10,8,9,Passive,Proud to work on meaningful projects.,positive
+878,220,2025-Q4,Sales,1.5,7.7,7,6,7,6,Passive,Happy with the growth opportunities here.,positive
+879,220,2026-Q1,Sales,1.5,7.5,7,8,9,7,Passive,No strong opinion either way this quarter.,neutral
+880,220,2026-Q2,Sales,1.5,7.6,9,7,9,6,Passive,Happy with the growth opportunities here.,positive
+881,221,2025-Q3,R&D,4.7,8.2,9,7,10,7,Promoter,I feel supported by my manager.,positive
+882,221,2025-Q4,R&D,4.7,8.5,9,8,5,8,Promoter,Great team culture and collaboration.,positive
+883,221,2026-Q1,R&D,4.7,6.9,7,7,7,7,Passive,No strong opinion either way this quarter.,neutral
+884,221,2026-Q2,R&D,4.7,7.9,7,8,9,7,Passive,Proud to work on meaningful projects.,positive
+885,222,2025-Q3,R&D,3.6,5.2,5,4,5,7,Detractor,"Things are okay, nothing stands out.",neutral
+886,222,2025-Q4,R&D,3.6,4.5,4,5,4,3,Detractor,Workload is manageable most weeks.,neutral
+887,222,2026-Q1,R&D,3.6,5.5,7,7,3,6,Detractor,No strong opinion either way this quarter.,neutral
+888,222,2026-Q2,R&D,3.6,5.9,4,6,7,6,Detractor,"Things are okay, nothing stands out.",neutral
+889,223,2025-Q3,Sales,3.5,7.0,8,7,8,6,Passive,No strong opinion either way this quarter.,neutral
+890,223,2025-Q4,Sales,3.5,8.1,7,6,6,9,Promoter,Happy with the growth opportunities here.,positive
+891,223,2026-Q1,Sales,3.5,7.8,7,8,7,8,Passive,I feel supported by my manager.,positive
+892,223,2026-Q2,Sales,3.5,8.2,8,9,7,9,Promoter,Great team culture and collaboration.,positive
+893,224,2025-Q3,R&D,2.5,7.2,8,6,6,5,Passive,No strong opinion either way this quarter.,neutral
+894,224,2025-Q4,R&D,2.5,7.3,9,7,8,6,Passive,"Things are okay, nothing stands out.",neutral
+895,224,2026-Q1,R&D,2.5,7.5,8,6,7,8,Passive,No strong opinion either way this quarter.,neutral
+896,224,2026-Q2,R&D,2.5,7.3,7,6,6,7,Passive,"Things are okay, nothing stands out.",neutral
+897,225,2025-Q3,Finance,1.8,9.4,8,8,8,10,Promoter,Leadership communicates clearly and often.,positive
+898,225,2025-Q4,Finance,1.8,9.1,10,9,10,10,Promoter,I feel supported by my manager.,positive
+899,225,2026-Q1,Finance,1.8,9.0,9,7,7,8,Promoter,Happy with the growth opportunities here.,positive
+900,225,2026-Q2,Finance,1.8,9.2,8,9,9,7,Promoter,Proud to work on meaningful projects.,positive
+901,226,2025-Q3,Operations,0.0,7.4,6,6,6,8,Passive,Workload is manageable most weeks.,neutral
+902,226,2025-Q4,Operations,0.0,7.7,9,8,6,6,Passive,Leadership communicates clearly and often.,positive
+903,226,2026-Q1,Operations,0.0,7.7,7,9,9,9,Passive,Proud to work on meaningful projects.,positive
+904,226,2026-Q2,Operations,0.0,8.0,10,8,9,7,Passive,I feel supported by my manager.,positive
+905,227,2025-Q3,Sales,3.5,7.5,9,8,8,6,Passive,Proud to work on meaningful projects.,positive
+906,227,2025-Q4,Sales,3.5,6.4,8,7,5,6,Passive,No strong opinion either way this quarter.,neutral
+907,227,2026-Q1,Sales,3.5,7.2,8,7,10,6,Passive,Workload is manageable most weeks.,neutral
+908,227,2026-Q2,Sales,3.5,7.0,7,4,9,5,Passive,No strong opinion either way this quarter.,neutral
+909,228,2025-Q3,Human Resources,1.0,8.2,8,7,8,7,Promoter,I feel supported by my manager.,positive
+910,228,2025-Q4,Human Resources,1.0,8.4,9,10,10,10,Promoter,Happy with the growth opportunities here.,positive
+911,228,2026-Q1,Human Resources,1.0,8.5,9,7,9,8,Promoter,Leadership communicates clearly and often.,positive
+912,228,2026-Q2,Human Resources,1.0,8.3,8,10,8,8,Promoter,Happy with the growth opportunities here.,positive
+913,229,2025-Q3,R&D,4.7,4.9,7,7,5,3,Detractor,Workload is manageable most weeks.,neutral
+914,229,2025-Q4,R&D,4.7,5.5,5,5,7,5,Detractor,No strong opinion either way this quarter.,neutral
+915,229,2026-Q1,R&D,4.7,5.2,5,5,7,5,Detractor,Workload is manageable most weeks.,neutral
+916,229,2026-Q2,R&D,4.7,4.9,4,5,5,4,Detractor,No strong opinion either way this quarter.,neutral
+917,230,2025-Q3,Finance,0.9,7.8,8,8,8,6,Passive,Happy with the growth opportunities here.,positive
+918,230,2025-Q4,Finance,0.9,8.1,9,8,8,7,Promoter,Proud to work on meaningful projects.,positive
+919,230,2026-Q1,Finance,0.9,7.1,8,9,9,7,Passive,"Things are okay, nothing stands out.",neutral
+920,230,2026-Q2,Finance,0.9,7.8,10,6,9,7,Passive,Proud to work on meaningful projects.,positive
+921,231,2025-Q3,Operations,1.8,6.1,8,6,4,4,Passive,Workload is manageable most weeks.,neutral
+922,231,2025-Q4,Operations,1.8,6.0,5,7,6,4,Passive,"Things are okay, nothing stands out.",neutral
+923,231,2026-Q1,Operations,1.8,5.7,5,6,7,3,Detractor,Workload is manageable most weeks.,neutral
+924,231,2026-Q2,Operations,1.8,5.4,5,6,4,6,Detractor,No strong opinion either way this quarter.,neutral
+925,232,2025-Q3,Sales,7.4,9.3,9,8,10,8,Promoter,Great team culture and collaboration.,positive
+926,232,2025-Q4,Sales,7.4,9.8,10,8,10,8,Promoter,I feel supported by my manager.,positive
+927,232,2026-Q1,Sales,7.4,9.0,8,7,8,8,Promoter,I feel supported by my manager.,positive
+928,232,2026-Q2,Sales,7.4,9.4,9,9,7,9,Promoter,Leadership communicates clearly and often.,positive
+929,233,2025-Q3,IT,1.3,5.7,5,5,3,5,Detractor,Workload is manageable most weeks.,neutral
+930,233,2025-Q4,IT,1.3,6.4,6,7,7,5,Passive,Workload is manageable most weeks.,neutral
+931,233,2026-Q1,IT,1.3,6.7,7,7,5,7,Passive,No strong opinion either way this quarter.,neutral
+932,233,2026-Q2,IT,1.3,6.7,7,7,7,6,Passive,Workload is manageable most weeks.,neutral
+933,234,2025-Q3,IT,0.1,8.1,10,7,9,6,Promoter,Leadership communicates clearly and often.,positive
+934,234,2025-Q4,IT,0.1,7.8,7,8,8,9,Passive,Proud to work on meaningful projects.,positive
+935,234,2026-Q1,IT,0.1,8.6,9,7,10,8,Promoter,Proud to work on meaningful projects.,positive
+936,234,2026-Q2,IT,0.1,8.0,7,8,8,9,Promoter,Happy with the growth opportunities here.,positive
+937,235,2025-Q3,Finance,8.1,7.9,8,9,8,7,Passive,I feel supported by my manager.,positive
+938,235,2025-Q4,Finance,8.1,7.6,7,6,9,8,Passive,Great team culture and collaboration.,positive
+939,235,2026-Q1,Finance,8.1,7.2,6,7,6,10,Passive,"Things are okay, nothing stands out.",neutral
+940,235,2026-Q2,Finance,8.1,7.8,8,4,7,7,Passive,Leadership communicates clearly and often.,positive
+941,236,2025-Q3,Human Resources,2.8,7.1,8,4,8,8,Passive,No strong opinion either way this quarter.,neutral
+942,236,2025-Q4,Human Resources,2.8,7.7,7,4,8,8,Passive,I feel supported by my manager.,positive
+943,236,2026-Q1,Human Resources,2.8,7.6,10,6,9,8,Passive,Great team culture and collaboration.,positive
+944,236,2026-Q2,Human Resources,2.8,7.4,8,7,9,5,Passive,No strong opinion either way this quarter.,neutral
+945,237,2025-Q3,Sales,9.1,7.2,7,5,6,3,Passive,"Things are okay, nothing stands out.",neutral
+946,237,2025-Q4,Sales,9.1,6.2,6,6,6,6,Passive,No strong opinion either way this quarter.,neutral
+947,237,2026-Q1,Sales,9.1,7.7,7,7,9,6,Passive,Proud to work on meaningful projects.,positive
+948,237,2026-Q2,Sales,9.1,6.8,8,7,6,6,Passive,"Things are okay, nothing stands out.",neutral
+949,238,2025-Q3,Human Resources,3.7,6.8,6,9,6,6,Passive,Workload is manageable most weeks.,neutral
+950,238,2025-Q4,Human Resources,3.7,7.3,8,9,7,6,Passive,Workload is manageable most weeks.,neutral
+951,238,2026-Q1,Human Resources,3.7,7.7,7,7,8,9,Passive,Great team culture and collaboration.,positive
+952,238,2026-Q2,Human Resources,3.7,6.9,5,8,7,7,Passive,Workload is manageable most weeks.,neutral
+953,239,2025-Q3,Sales,2.6,4.1,4,6,3,3,Detractor,Feeling burnt out and under-supported.,negative
+954,239,2025-Q4,Sales,2.6,5.4,5,4,7,5,Detractor,"Things are okay, nothing stands out.",neutral
+955,239,2026-Q1,Sales,2.6,5.7,7,6,5,4,Detractor,No strong opinion either way this quarter.,neutral
+956,239,2026-Q2,Sales,2.6,4.9,4,7,5,6,Detractor,"Things are okay, nothing stands out.",neutral
+957,240,2025-Q3,IT,3.5,6.0,7,7,5,5,Detractor,"Things are okay, nothing stands out.",neutral
+958,240,2025-Q4,IT,3.5,6.7,7,7,8,6,Passive,"Things are okay, nothing stands out.",neutral
+959,240,2026-Q1,IT,3.5,5.9,7,6,6,4,Detractor,No strong opinion either way this quarter.,neutral
+960,240,2026-Q2,IT,3.5,6.2,6,7,7,4,Passive,"Things are okay, nothing stands out.",neutral
+961,241,2025-Q3,Finance,4.8,6.9,6,5,5,7,Passive,Workload is manageable most weeks.,neutral
+962,241,2025-Q4,Finance,4.8,6.7,6,8,6,7,Passive,"Things are okay, nothing stands out.",neutral
+963,241,2026-Q1,Finance,4.8,6.9,7,5,5,7,Passive,Workload is manageable most weeks.,neutral
+964,241,2026-Q2,Finance,4.8,6.8,6,8,6,7,Passive,Workload is manageable most weeks.,neutral
+965,242,2025-Q3,R&D,3.7,7.8,9,10,8,10,Passive,I feel supported by my manager.,positive
+966,242,2025-Q4,R&D,3.7,7.8,9,9,7,7,Passive,Happy with the growth opportunities here.,positive
+967,242,2026-Q1,R&D,3.7,7.1,8,5,6,7,Passive,No strong opinion either way this quarter.,neutral
+968,242,2026-Q2,R&D,3.7,7.4,9,6,6,6,Passive,Workload is manageable most weeks.,neutral
+969,243,2025-Q3,Human Resources,1.8,9.7,10,9,7,8,Promoter,Happy with the growth opportunities here.,positive
+970,243,2025-Q4,Human Resources,1.8,9.7,9,10,10,7,Promoter,Leadership communicates clearly and often.,positive
+971,243,2026-Q1,Human Resources,1.8,9.3,8,8,8,9,Promoter,Leadership communicates clearly and often.,positive
+972,243,2026-Q2,Human Resources,1.8,10.0,8,8,10,10,Promoter,I feel supported by my manager.,positive
+973,244,2025-Q3,Sales,6.8,7.8,8,8,7,8,Passive,I feel supported by my manager.,positive
+974,244,2025-Q4,Sales,6.8,7.6,9,8,6,6,Passive,Proud to work on meaningful projects.,positive
+975,244,2026-Q1,Sales,6.8,7.8,8,8,8,6,Passive,Happy with the growth opportunities here.,positive
+976,244,2026-Q2,Sales,6.8,8.0,10,8,9,8,Passive,Leadership communicates clearly and often.,positive
+977,245,2025-Q3,R&D,7.3,5.0,6,4,7,3,Detractor,No strong opinion either way this quarter.,neutral
+978,245,2025-Q4,R&D,7.3,4.9,4,3,4,4,Detractor,"Things are okay, nothing stands out.",neutral
+979,245,2026-Q1,R&D,7.3,5.1,5,5,3,5,Detractor,No strong opinion either way this quarter.,neutral
+980,245,2026-Q2,R&D,7.3,5.2,3,5,5,4,Detractor,"Things are okay, nothing stands out.",neutral
+981,246,2025-Q3,R&D,5.7,9.0,8,10,9,9,Promoter,Leadership communicates clearly and often.,positive
+982,246,2025-Q4,R&D,5.7,8.3,8,7,8,8,Promoter,Great team culture and collaboration.,positive
+983,246,2026-Q1,R&D,5.7,8.6,9,7,7,8,Promoter,Leadership communicates clearly and often.,positive
+984,246,2026-Q2,R&D,5.7,7.8,7,6,5,5,Passive,Proud to work on meaningful projects.,positive
+985,247,2025-Q3,Human Resources,0.6,7.6,6,7,8,8,Passive,Happy with the growth opportunities here.,positive
+986,247,2025-Q4,Human Resources,0.6,8.0,9,7,7,8,Passive,Proud to work on meaningful projects.,positive
+987,247,2026-Q1,Human Resources,0.6,7.9,7,7,9,8,Passive,Happy with the growth opportunities here.,positive
+988,247,2026-Q2,Human Resources,0.6,8.6,9,10,7,7,Promoter,Proud to work on meaningful projects.,positive
+989,248,2025-Q3,Finance,0.3,6.3,5,4,7,6,Passive,Workload is manageable most weeks.,neutral
+990,248,2025-Q4,Finance,0.3,6.8,9,9,7,8,Passive,No strong opinion either way this quarter.,neutral
+991,248,2026-Q1,Finance,0.3,7.0,7,7,8,7,Passive,Workload is manageable most weeks.,neutral
+992,248,2026-Q2,Finance,0.3,6.4,7,8,8,6,Passive,No strong opinion either way this quarter.,neutral
+993,249,2025-Q3,Sales,1.4,6.4,7,8,6,5,Passive,No strong opinion either way this quarter.,neutral
+994,249,2025-Q4,Sales,1.4,6.4,5,7,7,6,Passive,No strong opinion either way this quarter.,neutral
+995,249,2026-Q1,Sales,1.4,6.9,8,7,9,6,Passive,No strong opinion either way this quarter.,neutral
+996,249,2026-Q2,Sales,1.4,6.9,8,5,8,7,Passive,Workload is manageable most weeks.,neutral
+997,250,2025-Q3,Operations,0.3,5.6,7,5,8,7,Detractor,Workload is manageable most weeks.,neutral
+998,250,2025-Q4,Operations,0.3,5.4,5,7,5,3,Detractor,"Things are okay, nothing stands out.",neutral
+999,250,2026-Q1,Operations,0.3,4.8,7,4,4,4,Detractor,"Things are okay, nothing stands out.",neutral
+1000,250,2026-Q2,Operations,0.3,5.4,3,4,6,3,Detractor,No strong opinion either way this quarter.,neutral
+1001,251,2025-Q3,IT,6.9,7.1,7,6,9,6,Passive,Workload is manageable most weeks.,neutral
+1002,251,2025-Q4,IT,6.9,6.4,5,7,6,5,Passive,Workload is manageable most weeks.,neutral
+1003,251,2026-Q1,IT,6.9,6.7,7,6,9,5,Passive,"Things are okay, nothing stands out.",neutral
+1004,251,2026-Q2,IT,6.9,7.6,9,6,7,8,Passive,I feel supported by my manager.,positive
+1005,252,2025-Q3,Sales,7.4,4.8,5,6,4,4,Detractor,"Things are okay, nothing stands out.",neutral
+1006,252,2025-Q4,Sales,7.4,4.5,6,4,5,3,Detractor,"Things are okay, nothing stands out.",neutral
+1007,252,2026-Q1,Sales,7.4,4.7,3,5,4,3,Detractor,Workload is manageable most weeks.,neutral
+1008,252,2026-Q2,Sales,7.4,4.9,5,5,6,3,Detractor,"Things are okay, nothing stands out.",neutral
+1009,253,2025-Q3,R&D,1.8,7.2,5,6,6,6,Passive,"Things are okay, nothing stands out.",neutral
+1010,253,2025-Q4,R&D,1.8,7.4,8,8,7,7,Passive,"Things are okay, nothing stands out.",neutral
+1011,253,2026-Q1,R&D,1.8,7.9,9,6,9,7,Passive,I feel supported by my manager.,positive
+1012,253,2026-Q2,R&D,1.8,7.4,8,6,9,4,Passive,Workload is manageable most weeks.,neutral
+1013,254,2025-Q3,Finance,14.8,7.6,8,5,7,9,Passive,Happy with the growth opportunities here.,positive
+1014,254,2025-Q4,Finance,14.8,8.2,8,7,7,9,Promoter,Proud to work on meaningful projects.,positive
+1015,254,2026-Q1,Finance,14.8,7.3,8,9,7,7,Passive,Workload is manageable most weeks.,neutral
+1016,254,2026-Q2,Finance,14.8,7.8,9,8,10,7,Passive,Leadership communicates clearly and often.,positive
+1017,255,2025-Q3,Finance,1.7,7.3,7,8,9,6,Passive,Workload is manageable most weeks.,neutral
+1018,255,2025-Q4,Finance,1.7,7.6,7,7,9,7,Passive,Proud to work on meaningful projects.,positive
+1019,255,2026-Q1,Finance,1.7,7.7,6,7,9,10,Passive,Proud to work on meaningful projects.,positive
+1020,255,2026-Q2,Finance,1.7,7.2,7,3,5,5,Passive,Workload is manageable most weeks.,neutral
+1021,256,2025-Q3,Operations,18.1,6.3,6,6,4,7,Passive,Workload is manageable most weeks.,neutral
+1022,256,2025-Q4,Operations,18.1,7.2,7,7,9,6,Passive,Workload is manageable most weeks.,neutral
+1023,256,2026-Q1,Operations,18.1,6.1,5,8,6,5,Passive,Workload is manageable most weeks.,neutral
+1024,256,2026-Q2,Operations,18.1,6.4,5,5,7,6,Passive,"Things are okay, nothing stands out.",neutral
+1025,257,2025-Q3,IT,4.5,6.0,6,5,7,5,Passive,Workload is manageable most weeks.,neutral
+1026,257,2025-Q4,IT,4.5,5.5,6,6,6,6,Detractor,Workload is manageable most weeks.,neutral
+1027,257,2026-Q1,IT,4.5,5.3,4,5,3,5,Detractor,"Things are okay, nothing stands out.",neutral
+1028,257,2026-Q2,IT,4.5,6.4,7,6,5,4,Passive,No strong opinion either way this quarter.,neutral
+1029,258,2025-Q3,Sales,0.9,4.0,4,3,6,5,Detractor,Workload has been overwhelming lately.,negative
+1030,258,2025-Q4,Sales,0.9,4.3,4,2,3,3,Detractor,Communication from leadership could improve.,negative
+1031,258,2026-Q1,Sales,0.9,4.6,5,4,6,5,Detractor,"Things are okay, nothing stands out.",neutral
+1032,258,2026-Q2,Sales,0.9,4.1,5,4,6,4,Detractor,Communication from leadership could improve.,negative
+1033,259,2025-Q3,R&D,1.8,7.0,6,5,6,7,Passive,"Things are okay, nothing stands out.",neutral
+1034,259,2025-Q4,R&D,1.8,7.0,7,4,5,7,Passive,No strong opinion either way this quarter.,neutral
+1035,259,2026-Q1,R&D,1.8,7.3,7,7,7,5,Passive,No strong opinion either way this quarter.,neutral
+1036,259,2026-Q2,R&D,1.8,7.6,7,8,7,6,Passive,Happy with the growth opportunities here.,positive
+1037,260,2025-Q3,Operations,0.3,7.1,7,8,9,7,Passive,"Things are okay, nothing stands out.",neutral
+1038,260,2025-Q4,Operations,0.3,7.4,9,6,6,6,Passive,No strong opinion either way this quarter.,neutral
+1039,260,2026-Q1,Operations,0.3,7.2,7,6,7,5,Passive,No strong opinion either way this quarter.,neutral
+1040,260,2026-Q2,Operations,0.3,7.5,6,7,9,7,Passive,Great team culture and collaboration.,positive
+1041,261,2025-Q3,Sales,2.3,8.3,8,7,10,7,Promoter,I feel supported by my manager.,positive
+1042,261,2025-Q4,Sales,2.3,7.7,8,6,9,7,Passive,Proud to work on meaningful projects.,positive
+1043,261,2026-Q1,Sales,2.3,8.1,9,8,6,7,Promoter,Great team culture and collaboration.,positive
+1044,261,2026-Q2,Sales,2.3,8.7,8,10,10,8,Promoter,Great team culture and collaboration.,positive
+1045,262,2025-Q3,Human Resources,3.7,8.7,8,8,10,8,Promoter,I feel supported by my manager.,positive
+1046,262,2025-Q4,Human Resources,3.7,8.8,8,10,8,9,Promoter,Happy with the growth opportunities here.,positive
+1047,262,2026-Q1,Human Resources,3.7,9.0,10,8,7,9,Promoter,I feel supported by my manager.,positive
+1048,262,2026-Q2,Human Resources,3.7,7.9,9,7,9,6,Passive,Great team culture and collaboration.,positive
+1049,263,2025-Q3,R&D,6.7,7.8,8,7,7,6,Passive,Great team culture and collaboration.,positive
+1050,263,2025-Q4,R&D,6.7,8.2,8,10,7,8,Promoter,Leadership communicates clearly and often.,positive
+1051,263,2026-Q1,R&D,6.7,8.8,8,9,9,7,Promoter,Proud to work on meaningful projects.,positive
+1052,263,2026-Q2,R&D,6.7,7.4,8,8,7,7,Passive,No strong opinion either way this quarter.,neutral
+1053,264,2025-Q3,Human Resources,2.3,6.4,7,5,7,6,Passive,Workload is manageable most weeks.,neutral
+1054,264,2025-Q4,Human Resources,2.3,6.3,6,6,6,3,Passive,Workload is manageable most weeks.,neutral
+1055,264,2026-Q1,Human Resources,2.3,6.6,8,9,6,7,Passive,"Things are okay, nothing stands out.",neutral
+1056,264,2026-Q2,Human Resources,2.3,6.5,5,5,7,7,Passive,"Things are okay, nothing stands out.",neutral
+1057,265,2025-Q3,Human Resources,4.1,6.2,7,5,5,5,Passive,No strong opinion either way this quarter.,neutral
+1058,265,2025-Q4,Human Resources,4.1,5.9,7,5,4,5,Detractor,"Things are okay, nothing stands out.",neutral
+1059,265,2026-Q1,Human Resources,4.1,6.2,8,6,6,8,Passive,Workload is manageable most weeks.,neutral
+1060,265,2026-Q2,Human Resources,4.1,5.9,6,6,2,6,Detractor,"Things are okay, nothing stands out.",neutral
+1061,266,2025-Q3,Sales,12.8,5.5,5,4,7,2,Detractor,"Things are okay, nothing stands out.",neutral
+1062,266,2025-Q4,Sales,12.8,6.8,7,6,9,8,Passive,Workload is manageable most weeks.,neutral
+1063,266,2026-Q1,Sales,12.8,5.9,7,5,5,6,Detractor,No strong opinion either way this quarter.,neutral
+1064,266,2026-Q2,Sales,12.8,6.2,7,3,7,8,Passive,Workload is manageable most weeks.,neutral
+1065,267,2025-Q3,R&D,5.0,9.1,10,10,5,8,Promoter,Proud to work on meaningful projects.,positive
+1066,267,2025-Q4,R&D,5.0,9.2,8,7,8,10,Promoter,Happy with the growth opportunities here.,positive
+1067,267,2026-Q1,R&D,5.0,8.9,10,10,8,8,Promoter,Happy with the growth opportunities here.,positive
+1068,267,2026-Q2,R&D,5.0,9.4,9,7,10,8,Promoter,Great team culture and collaboration.,positive
+1069,268,2025-Q3,IT,0.9,6.9,7,6,6,7,Passive,"Things are okay, nothing stands out.",neutral
+1070,268,2025-Q4,IT,0.9,7.0,8,6,4,8,Passive,No strong opinion either way this quarter.,neutral
+1071,268,2026-Q1,IT,0.9,6.3,6,7,7,5,Passive,"Things are okay, nothing stands out.",neutral
+1072,268,2026-Q2,IT,0.9,6.5,7,4,7,5,Passive,Workload is manageable most weeks.,neutral
+1073,269,2025-Q3,IT,8.9,9.3,8,6,10,9,Promoter,Leadership communicates clearly and often.,positive
+1074,269,2025-Q4,IT,8.9,9.5,8,6,10,8,Promoter,I feel supported by my manager.,positive
+1075,269,2026-Q1,IT,8.9,9.4,10,8,10,9,Promoter,Leadership communicates clearly and often.,positive
+1076,269,2026-Q2,IT,8.9,8.4,7,8,7,7,Promoter,Proud to work on meaningful projects.,positive
+1077,270,2025-Q3,Finance,0.2,6.8,7,7,8,7,Passive,Workload is manageable most weeks.,neutral
+1078,270,2025-Q4,Finance,0.2,6.8,6,6,8,7,Passive,"Things are okay, nothing stands out.",neutral
+1079,270,2026-Q1,Finance,0.2,6.4,4,8,6,7,Passive,"Things are okay, nothing stands out.",neutral
+1080,270,2026-Q2,Finance,0.2,6.1,6,4,7,3,Passive,No strong opinion either way this quarter.,neutral
+1081,271,2025-Q3,IT,1.5,9.5,10,9,10,9,Promoter,I feel supported by my manager.,positive
+1082,271,2025-Q4,IT,1.5,9.0,9,10,8,7,Promoter,Happy with the growth opportunities here.,positive
+1083,271,2026-Q1,IT,1.5,9.0,10,7,9,9,Promoter,I feel supported by my manager.,positive
+1084,271,2026-Q2,IT,1.5,9.4,9,7,8,9,Promoter,I feel supported by my manager.,positive
+1085,272,2025-Q3,R&D,3.5,7.3,8,8,7,6,Passive,No strong opinion either way this quarter.,neutral
+1086,272,2025-Q4,R&D,3.5,6.5,4,7,7,4,Passive,"Things are okay, nothing stands out.",neutral
+1087,272,2026-Q1,R&D,3.5,8.0,9,7,7,8,Passive,Proud to work on meaningful projects.,positive
+1088,272,2026-Q2,R&D,3.5,8.3,9,7,8,7,Promoter,Proud to work on meaningful projects.,positive
+1089,273,2025-Q3,IT,0.6,6.1,8,8,5,5,Passive,Workload is manageable most weeks.,neutral
+1090,273,2025-Q4,IT,0.6,6.6,9,6,8,7,Passive,Workload is manageable most weeks.,neutral
+1091,273,2026-Q1,IT,0.6,6.9,7,7,5,6,Passive,Workload is manageable most weeks.,neutral
+1092,273,2026-Q2,IT,0.6,6.8,6,8,7,7,Passive,Workload is manageable most weeks.,neutral
+1093,274,2025-Q3,Finance,0.2,6.9,8,7,7,7,Passive,"Things are okay, nothing stands out.",neutral
+1094,274,2025-Q4,Finance,0.2,6.9,7,7,6,8,Passive,No strong opinion either way this quarter.,neutral
+1095,274,2026-Q1,Finance,0.2,6.9,6,6,7,6,Passive,Workload is manageable most weeks.,neutral
+1096,274,2026-Q2,Finance,0.2,6.8,7,5,7,7,Passive,Workload is manageable most weeks.,neutral
+1097,275,2025-Q3,R&D,12.9,9.4,9,8,9,9,Promoter,Great team culture and collaboration.,positive
+1098,275,2025-Q4,R&D,12.9,9.0,10,8,8,9,Promoter,I feel supported by my manager.,positive
+1099,275,2026-Q1,R&D,12.9,9.2,8,9,9,8,Promoter,Great team culture and collaboration.,positive
+1100,275,2026-Q2,R&D,12.9,9.4,10,10,10,10,Promoter,Leadership communicates clearly and often.,positive
+1101,276,2025-Q3,Operations,1.3,8.6,8,10,8,8,Promoter,Great team culture and collaboration.,positive
+1102,276,2025-Q4,Operations,1.3,8.0,7,8,7,6,Passive,I feel supported by my manager.,positive
+1103,276,2026-Q1,Operations,1.3,8.3,9,9,10,10,Promoter,Proud to work on meaningful projects.,positive
+1104,276,2026-Q2,Operations,1.3,7.5,7,8,7,8,Passive,I feel supported by my manager.,positive
+1105,277,2025-Q3,Sales,1.5,9.3,10,8,10,10,Promoter,Leadership communicates clearly and often.,positive
+1106,277,2025-Q4,Sales,1.5,8.2,8,9,9,8,Promoter,Great team culture and collaboration.,positive
+1107,277,2026-Q1,Sales,1.5,9.3,10,8,9,10,Promoter,I feel supported by my manager.,positive
+1108,277,2026-Q2,Sales,1.5,9.1,9,10,10,10,Promoter,Proud to work on meaningful projects.,positive
+1109,278,2025-Q3,Sales,0.5,7.0,5,7,6,6,Passive,No strong opinion either way this quarter.,neutral
+1110,278,2025-Q4,Sales,0.5,6.8,8,8,7,8,Passive,"Things are okay, nothing stands out.",neutral
+1111,278,2026-Q1,Sales,0.5,7.3,6,7,7,7,Passive,No strong opinion either way this quarter.,neutral
+1112,278,2026-Q2,Sales,0.5,7.7,8,8,9,9,Passive,Great team culture and collaboration.,positive
+1113,279,2025-Q3,Human Resources,2.1,7.6,7,7,7,7,Passive,Happy with the growth opportunities here.,positive
+1114,279,2025-Q4,Human Resources,2.1,7.5,9,7,7,8,Passive,Proud to work on meaningful projects.,positive
+1115,279,2026-Q1,Human Resources,2.1,7.4,8,7,7,5,Passive,No strong opinion either way this quarter.,neutral
+1116,279,2026-Q2,Human Resources,2.1,8.0,8,8,8,6,Passive,Proud to work on meaningful projects.,positive
+1117,280,2025-Q3,Sales,5.4,9.1,8,9,10,7,Promoter,Great team culture and collaboration.,positive
+1118,280,2025-Q4,Sales,5.4,8.3,8,9,9,9,Promoter,I feel supported by my manager.,positive
+1119,280,2026-Q1,Sales,5.4,9.1,9,9,9,7,Promoter,Proud to work on meaningful projects.,positive
+1120,280,2026-Q2,Sales,5.4,9.2,10,7,10,7,Promoter,Proud to work on meaningful projects.,positive
+1121,281,2025-Q3,IT,0.6,7.0,7,8,8,7,Passive,No strong opinion either way this quarter.,neutral
+1122,281,2025-Q4,IT,0.6,6.6,6,3,6,4,Passive,Workload is manageable most weeks.,neutral
+1123,281,2026-Q1,IT,0.6,7.7,7,7,9,7,Passive,Leadership communicates clearly and often.,positive
+1124,281,2026-Q2,IT,0.6,7.5,9,7,8,5,Passive,Happy with the growth opportunities here.,positive
+1125,282,2025-Q3,R&D,0.6,6.4,8,6,6,7,Passive,No strong opinion either way this quarter.,neutral
+1126,282,2025-Q4,R&D,0.6,7.0,9,7,8,6,Passive,No strong opinion either way this quarter.,neutral
+1127,282,2026-Q1,R&D,0.6,7.0,7,8,7,9,Passive,Workload is manageable most weeks.,neutral
+1128,282,2026-Q2,R&D,0.6,6.5,6,6,5,4,Passive,Workload is manageable most weeks.,neutral
+1129,283,2025-Q3,Sales,20.0,7.9,8,9,7,7,Passive,I feel supported by my manager.,positive
+1130,283,2025-Q4,Sales,20.0,7.6,7,6,7,7,Passive,Proud to work on meaningful projects.,positive
+1131,283,2026-Q1,Sales,20.0,8.1,9,7,6,8,Promoter,Proud to work on meaningful projects.,positive
+1132,283,2026-Q2,Sales,20.0,7.6,7,8,6,7,Passive,I feel supported by my manager.,positive
+1133,284,2025-Q3,Operations,0.1,5.6,7,2,7,7,Detractor,Workload is manageable most weeks.,neutral
+1134,284,2025-Q4,Operations,0.1,6.0,7,4,5,8,Passive,No strong opinion either way this quarter.,neutral
+1135,284,2026-Q1,Operations,0.1,6.0,4,7,6,6,Detractor,No strong opinion either way this quarter.,neutral
+1136,284,2026-Q2,Operations,0.1,6.5,6,7,7,8,Passive,No strong opinion either way this quarter.,neutral
+1137,285,2025-Q3,R&D,2.8,8.4,7,9,6,7,Promoter,Leadership communicates clearly and often.,positive
+1138,285,2025-Q4,R&D,2.8,8.3,9,8,9,7,Promoter,I feel supported by my manager.,positive
+1139,285,2026-Q1,R&D,2.8,7.3,7,7,6,6,Passive,"Things are okay, nothing stands out.",neutral
+1140,285,2026-Q2,R&D,2.8,7.4,8,8,6,7,Passive,No strong opinion either way this quarter.,neutral
+1141,286,2025-Q3,Sales,1.8,6.8,8,6,8,7,Passive,Workload is manageable most weeks.,neutral
+1142,286,2025-Q4,Sales,1.8,7.2,6,8,7,8,Passive,Workload is manageable most weeks.,neutral
+1143,286,2026-Q1,Sales,1.8,6.9,9,6,7,5,Passive,"Things are okay, nothing stands out.",neutral
+1144,286,2026-Q2,Sales,1.8,7.2,7,6,9,5,Passive,Workload is manageable most weeks.,neutral
+1145,287,2025-Q3,R&D,6.8,7.7,8,9,7,6,Passive,Great team culture and collaboration.,positive
+1146,287,2025-Q4,R&D,6.8,8.5,8,9,9,8,Promoter,Proud to work on meaningful projects.,positive
+1147,287,2026-Q1,R&D,6.8,8.5,10,7,6,7,Promoter,Proud to work on meaningful projects.,positive
+1148,287,2026-Q2,R&D,6.8,8.2,8,8,7,5,Promoter,I feel supported by my manager.,positive
+1149,288,2025-Q3,R&D,5.1,6.2,6,6,6,6,Passive,Workload is manageable most weeks.,neutral
+1150,288,2025-Q4,R&D,5.1,6.4,4,6,5,5,Passive,Workload is manageable most weeks.,neutral
+1151,288,2026-Q1,R&D,5.1,7.1,6,8,8,7,Passive,"Things are okay, nothing stands out.",neutral
+1152,288,2026-Q2,R&D,5.1,7.3,8,8,10,8,Passive,"Things are okay, nothing stands out.",neutral
+1153,289,2025-Q3,R&D,3.9,7.0,7,7,5,6,Passive,Workload is manageable most weeks.,neutral
+1154,289,2025-Q4,R&D,3.9,7.2,7,9,6,6,Passive,"Things are okay, nothing stands out.",neutral
+1155,289,2026-Q1,R&D,3.9,7.1,8,9,7,6,Passive,No strong opinion either way this quarter.,neutral
+1156,289,2026-Q2,R&D,3.9,7.1,6,6,6,6,Passive,No strong opinion either way this quarter.,neutral
+1157,290,2025-Q3,Finance,0.0,5.9,8,7,4,4,Detractor,No strong opinion either way this quarter.,neutral
+1158,290,2025-Q4,Finance,0.0,6.5,7,6,7,6,Passive,No strong opinion either way this quarter.,neutral
+1159,290,2026-Q1,Finance,0.0,6.2,9,6,7,5,Passive,"Things are okay, nothing stands out.",neutral
+1160,290,2026-Q2,Finance,0.0,6.6,7,7,5,6,Passive,No strong opinion either way this quarter.,neutral
+1161,291,2025-Q3,Operations,9.6,8.4,9,8,7,9,Promoter,I feel supported by my manager.,positive
+1162,291,2025-Q4,Operations,9.6,8.0,8,8,9,7,Passive,Great team culture and collaboration.,positive
+1163,291,2026-Q1,Operations,9.6,7.9,7,7,10,7,Passive,Proud to work on meaningful projects.,positive
+1164,291,2026-Q2,Operations,9.6,8.1,9,7,9,6,Promoter,I feel supported by my manager.,positive
+1165,292,2025-Q3,IT,0.8,9.5,10,8,10,8,Promoter,Happy with the growth opportunities here.,positive
+1166,292,2025-Q4,IT,0.8,9.6,10,10,10,10,Promoter,Leadership communicates clearly and often.,positive
+1167,292,2026-Q1,IT,0.8,10.0,9,9,9,10,Promoter,Proud to work on meaningful projects.,positive
+1168,292,2026-Q2,IT,0.8,9.5,9,10,8,9,Promoter,I feel supported by my manager.,positive
+1169,293,2025-Q3,Finance,0.7,7.0,7,3,7,8,Passive,"Things are okay, nothing stands out.",neutral
+1170,293,2025-Q4,Finance,0.7,6.4,7,5,5,7,Passive,Workload is manageable most weeks.,neutral
+1171,293,2026-Q1,Finance,0.7,7.3,9,5,7,7,Passive,No strong opinion either way this quarter.,neutral
+1172,293,2026-Q2,Finance,0.7,6.7,7,6,7,7,Passive,"Things are okay, nothing stands out.",neutral
+1173,294,2025-Q3,R&D,1.5,6.3,6,7,5,8,Passive,"Things are okay, nothing stands out.",neutral
+1174,294,2025-Q4,R&D,1.5,6.2,5,7,5,5,Passive,"Things are okay, nothing stands out.",neutral
+1175,294,2026-Q1,R&D,1.5,6.1,6,6,7,5,Passive,No strong opinion either way this quarter.,neutral
+1176,294,2026-Q2,R&D,1.5,6.9,6,5,7,6,Passive,"Things are okay, nothing stands out.",neutral
+1177,295,2025-Q3,Operations,2.3,6.8,7,8,7,4,Passive,Workload is manageable most weeks.,neutral
+1178,295,2025-Q4,Operations,2.3,6.5,5,5,6,5,Passive,"Things are okay, nothing stands out.",neutral
+1179,295,2026-Q1,Operations,2.3,7.2,7,6,9,7,Passive,Workload is manageable most weeks.,neutral
+1180,295,2026-Q2,Operations,2.3,7.5,7,5,8,9,Passive,No strong opinion either way this quarter.,neutral
+1181,296,2025-Q3,Human Resources,0.0,8.9,9,10,7,9,Promoter,I feel supported by my manager.,positive
+1182,296,2025-Q4,Human Resources,0.0,8.5,7,8,9,5,Promoter,Proud to work on meaningful projects.,positive
+1183,296,2026-Q1,Human Resources,0.0,8.2,9,7,9,7,Promoter,Proud to work on meaningful projects.,positive
+1184,296,2026-Q2,Human Resources,0.0,9.2,8,8,10,7,Promoter,I feel supported by my manager.,positive
+1185,297,2025-Q3,R&D,3.3,5.0,7,5,4,7,Detractor,No strong opinion either way this quarter.,neutral
+1186,297,2025-Q4,R&D,3.3,4.7,5,6,6,4,Detractor,Workload is manageable most weeks.,neutral
+1187,297,2026-Q1,R&D,3.3,5.3,7,6,5,3,Detractor,Workload is manageable most weeks.,neutral
+1188,297,2026-Q2,R&D,3.3,4.9,5,5,6,3,Detractor,No strong opinion either way this quarter.,neutral
+1189,298,2025-Q3,R&D,0.5,6.6,6,9,6,6,Passive,No strong opinion either way this quarter.,neutral
+1190,298,2025-Q4,R&D,0.5,5.9,6,7,5,5,Detractor,Workload is manageable most weeks.,neutral
+1191,298,2026-Q1,R&D,0.5,5.8,5,5,5,5,Detractor,Workload is manageable most weeks.,neutral
+1192,298,2026-Q2,R&D,0.5,6.1,4,6,6,4,Passive,"Things are okay, nothing stands out.",neutral
+1193,299,2025-Q3,IT,1.5,6.1,6,5,6,7,Passive,Workload is manageable most weeks.,neutral
+1194,299,2025-Q4,IT,1.5,6.3,7,6,5,5,Passive,"Things are okay, nothing stands out.",neutral
+1195,299,2026-Q1,IT,1.5,6.8,8,4,7,5,Passive,"Things are okay, nothing stands out.",neutral
+1196,299,2026-Q2,IT,1.5,6.0,5,7,5,6,Detractor,No strong opinion either way this quarter.,neutral
+1197,300,2025-Q3,Sales,0.6,7.0,8,7,6,6,Passive,Workload is manageable most weeks.,neutral
+1198,300,2025-Q4,Sales,0.6,7.4,8,6,7,6,Passive,"Things are okay, nothing stands out.",neutral
+1199,300,2026-Q1,Sales,0.6,6.8,5,6,7,6,Passive,"Things are okay, nothing stands out.",neutral
+1200,300,2026-Q2,Sales,0.6,7.1,8,5,6,8,Passive,"Things are okay, nothing stands out.",neutral
+1201,301,2025-Q3,Sales,1.2,7.0,5,6,9,6,Passive,No strong opinion either way this quarter.,neutral
+1202,301,2025-Q4,Sales,1.2,6.7,7,7,7,6,Passive,"Things are okay, nothing stands out.",neutral
+1203,301,2026-Q1,Sales,1.2,7.2,9,7,6,8,Passive,No strong opinion either way this quarter.,neutral
+1204,301,2026-Q2,Sales,1.2,6.8,4,6,6,8,Passive,"Things are okay, nothing stands out.",neutral
+1205,302,2025-Q3,Operations,0.1,8.1,8,7,9,9,Promoter,I feel supported by my manager.,positive
+1206,302,2025-Q4,Operations,0.1,7.1,9,7,5,7,Passive,Workload is manageable most weeks.,neutral
+1207,302,2026-Q1,Operations,0.1,7.1,8,6,7,7,Passive,No strong opinion either way this quarter.,neutral
+1208,302,2026-Q2,Operations,0.1,7.1,7,6,6,7,Passive,No strong opinion either way this quarter.,neutral
+1209,303,2025-Q3,R&D,2.6,7.8,8,9,8,9,Passive,Leadership communicates clearly and often.,positive
+1210,303,2025-Q4,R&D,2.6,6.9,7,6,7,6,Passive,"Things are okay, nothing stands out.",neutral
+1211,303,2026-Q1,R&D,2.6,7.7,7,9,8,7,Passive,Leadership communicates clearly and often.,positive
+1212,303,2026-Q2,R&D,2.6,6.3,6,6,7,6,Passive,"Things are okay, nothing stands out.",neutral
+1213,304,2025-Q3,Finance,16.1,7.7,7,7,8,8,Passive,Leadership communicates clearly and often.,positive
+1214,304,2025-Q4,Finance,16.1,7.5,9,7,7,5,Passive,Happy with the growth opportunities here.,positive
+1215,304,2026-Q1,Finance,16.1,7.6,8,8,7,6,Passive,Leadership communicates clearly and often.,positive
+1216,304,2026-Q2,Finance,16.1,7.8,7,7,6,8,Passive,Leadership communicates clearly and often.,positive
+1217,305,2025-Q3,IT,3.1,8.1,8,7,6,7,Promoter,I feel supported by my manager.,positive
+1218,305,2025-Q4,IT,3.1,8.1,9,8,9,5,Promoter,Proud to work on meaningful projects.,positive
+1219,305,2026-Q1,IT,3.1,8.2,8,7,8,7,Promoter,I feel supported by my manager.,positive
+1220,305,2026-Q2,IT,3.1,8.3,10,8,7,8,Promoter,Proud to work on meaningful projects.,positive
+1221,306,2025-Q3,Human Resources,5.4,7.0,9,7,8,6,Passive,Workload is manageable most weeks.,neutral
+1222,306,2025-Q4,Human Resources,5.4,7.8,6,6,8,7,Passive,I feel supported by my manager.,positive
+1223,306,2026-Q1,Human Resources,5.4,8.0,9,4,7,7,Passive,Leadership communicates clearly and often.,positive
+1224,306,2026-Q2,Human Resources,5.4,7.7,8,6,8,9,Passive,Happy with the growth opportunities here.,positive
+1225,307,2025-Q3,Sales,0.9,6.2,7,5,2,5,Passive,"Things are okay, nothing stands out.",neutral
+1226,307,2025-Q4,Sales,0.9,5.7,4,6,5,4,Detractor,No strong opinion either way this quarter.,neutral
+1227,307,2026-Q1,Sales,0.9,6.4,8,5,6,6,Passive,"Things are okay, nothing stands out.",neutral
+1228,307,2026-Q2,Sales,0.9,6.6,8,6,4,7,Passive,Workload is manageable most weeks.,neutral
+1229,308,2025-Q3,Finance,0.1,9.1,10,9,9,9,Promoter,I feel supported by my manager.,positive
+1230,308,2025-Q4,Finance,0.1,8.7,9,10,8,8,Promoter,Great team culture and collaboration.,positive
+1231,308,2026-Q1,Finance,0.1,9.7,10,9,9,9,Promoter,Leadership communicates clearly and often.,positive
+1232,308,2026-Q2,Finance,0.1,9.4,10,8,6,9,Promoter,Great team culture and collaboration.,positive
+1233,309,2025-Q3,Operations,8.5,7.1,6,6,6,6,Passive,"Things are okay, nothing stands out.",neutral
+1234,309,2025-Q4,Operations,8.5,7.1,6,6,4,7,Passive,Workload is manageable most weeks.,neutral
+1235,309,2026-Q1,Operations,8.5,7.1,8,7,8,4,Passive,Workload is manageable most weeks.,neutral
+1236,309,2026-Q2,Operations,8.5,7.7,9,9,6,6,Passive,Happy with the growth opportunities here.,positive
+1237,310,2025-Q3,Sales,2.5,7.0,9,6,7,8,Passive,"Things are okay, nothing stands out.",neutral
+1238,310,2025-Q4,Sales,2.5,8.0,9,9,6,10,Promoter,Leadership communicates clearly and often.,positive
+1239,310,2026-Q1,Sales,2.5,7.6,7,6,7,6,Passive,Proud to work on meaningful projects.,positive
+1240,310,2026-Q2,Sales,2.5,8.1,7,8,5,6,Promoter,Leadership communicates clearly and often.,positive
+1241,311,2025-Q3,IT,1.2,6.3,6,6,4,5,Passive,Workload is manageable most weeks.,neutral
+1242,311,2025-Q4,IT,1.2,5.8,6,8,6,6,Detractor,No strong opinion either way this quarter.,neutral
+1243,311,2026-Q1,IT,1.2,5.1,5,5,4,5,Detractor,Workload is manageable most weeks.,neutral
+1244,311,2026-Q2,IT,1.2,6.5,6,7,9,8,Passive,No strong opinion either way this quarter.,neutral
+1245,312,2025-Q3,IT,1.7,8.0,10,7,8,6,Promoter,Happy with the growth opportunities here.,positive
+1246,312,2025-Q4,IT,1.7,8.1,8,6,7,7,Promoter,I feel supported by my manager.,positive
+1247,312,2026-Q1,IT,1.7,8.0,9,8,7,9,Promoter,Proud to work on meaningful projects.,positive
+1248,312,2026-Q2,IT,1.7,8.2,6,8,10,8,Promoter,Leadership communicates clearly and often.,positive
+1249,313,2025-Q3,Finance,13.2,9.2,10,9,9,10,Promoter,Proud to work on meaningful projects.,positive
+1250,313,2025-Q4,Finance,13.2,8.7,10,9,8,8,Promoter,Happy with the growth opportunities here.,positive
+1251,313,2026-Q1,Finance,13.2,9.7,9,7,9,8,Promoter,Leadership communicates clearly and often.,positive
+1252,313,2026-Q2,Finance,13.2,9.0,8,9,10,6,Promoter,Proud to work on meaningful projects.,positive
+1253,314,2025-Q3,Sales,2.7,8.2,9,8,9,9,Promoter,I feel supported by my manager.,positive
+1254,314,2025-Q4,Sales,2.7,8.5,9,8,8,5,Promoter,I feel supported by my manager.,positive
+1255,314,2026-Q1,Sales,2.7,7.7,9,9,9,7,Passive,Great team culture and collaboration.,positive
+1256,314,2026-Q2,Sales,2.7,7.9,8,9,7,8,Passive,Leadership communicates clearly and often.,positive
+1257,315,2025-Q3,IT,1.2,7.6,8,7,9,5,Passive,I feel supported by my manager.,positive
+1258,315,2025-Q4,IT,1.2,7.0,7,8,9,6,Passive,"Things are okay, nothing stands out.",neutral
+1259,315,2026-Q1,IT,1.2,7.0,6,6,8,6,Passive,"Things are okay, nothing stands out.",neutral
+1260,315,2026-Q2,IT,1.2,7.2,9,9,6,7,Passive,No strong opinion either way this quarter.,neutral
+1261,316,2025-Q3,R&D,1.7,6.9,8,7,5,7,Passive,No strong opinion either way this quarter.,neutral
+1262,316,2025-Q4,R&D,1.7,7.3,8,6,7,6,Passive,Workload is manageable most weeks.,neutral
+1263,316,2026-Q1,R&D,1.7,7.0,7,7,5,7,Passive,Workload is manageable most weeks.,neutral
+1264,316,2026-Q2,R&D,1.7,6.6,6,7,6,7,Passive,"Things are okay, nothing stands out.",neutral
+1265,317,2025-Q3,Sales,3.1,6.8,7,8,7,6,Passive,"Things are okay, nothing stands out.",neutral
+1266,317,2025-Q4,Sales,3.1,7.5,6,7,8,8,Passive,Leadership communicates clearly and often.,positive
+1267,317,2026-Q1,Sales,3.1,8.0,8,8,7,8,Promoter,Happy with the growth opportunities here.,positive
+1268,317,2026-Q2,Sales,3.1,7.8,8,8,7,7,Passive,Leadership communicates clearly and often.,positive
+1269,318,2025-Q3,IT,1.0,6.2,7,6,5,5,Passive,"Things are okay, nothing stands out.",neutral
+1270,318,2025-Q4,IT,1.0,6.3,6,6,6,5,Passive,"Things are okay, nothing stands out.",neutral
+1271,318,2026-Q1,IT,1.0,6.1,6,5,5,7,Passive,"Things are okay, nothing stands out.",neutral
+1272,318,2026-Q2,IT,1.0,6.7,7,7,8,6,Passive,"Things are okay, nothing stands out.",neutral
+1273,319,2025-Q3,Sales,1.1,7.6,7,9,7,9,Passive,Happy with the growth opportunities here.,positive
+1274,319,2025-Q4,Sales,1.1,8.3,8,8,8,10,Promoter,Leadership communicates clearly and often.,positive
+1275,319,2026-Q1,Sales,1.1,8.1,10,7,10,8,Promoter,Leadership communicates clearly and often.,positive
+1276,319,2026-Q2,Sales,1.1,9.1,8,7,8,8,Promoter,I feel supported by my manager.,positive
+1277,320,2025-Q3,Sales,0.3,7.1,7,6,9,6,Passive,Workload is manageable most weeks.,neutral
+1278,320,2025-Q4,Sales,0.3,6.9,4,7,7,6,Passive,"Things are okay, nothing stands out.",neutral
+1279,320,2026-Q1,Sales,0.3,7.5,9,7,8,7,Passive,Happy with the growth opportunities here.,positive
+1280,320,2026-Q2,Sales,0.3,7.8,7,7,7,7,Passive,Leadership communicates clearly and often.,positive
+1281,321,2025-Q3,Operations,2.5,6.2,7,6,7,5,Passive,Workload is manageable most weeks.,neutral
+1282,321,2025-Q4,Operations,2.5,7.1,7,8,6,6,Passive,No strong opinion either way this quarter.,neutral
+1283,321,2026-Q1,Operations,2.5,6.6,6,6,9,8,Passive,No strong opinion either way this quarter.,neutral
+1284,321,2026-Q2,Operations,2.5,6.2,7,6,5,6,Passive,No strong opinion either way this quarter.,neutral
+1285,322,2025-Q3,Sales,2.9,8.5,9,8,9,7,Promoter,Great team culture and collaboration.,positive
+1286,322,2025-Q4,Sales,2.9,8.9,9,8,8,8,Promoter,Proud to work on meaningful projects.,positive
+1287,322,2026-Q1,Sales,2.9,8.1,9,9,8,6,Promoter,Leadership communicates clearly and often.,positive
+1288,322,2026-Q2,Sales,2.9,8.2,8,7,8,8,Promoter,Happy with the growth opportunities here.,positive
+1289,323,2025-Q3,Sales,2.4,6.7,5,6,7,4,Passive,"Things are okay, nothing stands out.",neutral
+1290,323,2025-Q4,Sales,2.4,6.8,5,7,5,7,Passive,Workload is manageable most weeks.,neutral
+1291,323,2026-Q1,Sales,2.4,6.8,6,4,5,7,Passive,"Things are okay, nothing stands out.",neutral
+1292,323,2026-Q2,Sales,2.4,7.0,7,6,6,4,Passive,"Things are okay, nothing stands out.",neutral
+1293,324,2025-Q3,Human Resources,1.5,6.3,5,5,6,5,Passive,No strong opinion either way this quarter.,neutral
+1294,324,2025-Q4,Human Resources,1.5,7.7,7,7,8,5,Passive,Great team culture and collaboration.,positive
+1295,324,2026-Q1,Human Resources,1.5,7.4,7,6,8,8,Passive,No strong opinion either way this quarter.,neutral
+1296,324,2026-Q2,Human Resources,1.5,7.0,6,9,7,8,Passive,"Things are okay, nothing stands out.",neutral
+1297,325,2025-Q3,Sales,0.6,9.2,9,8,10,8,Promoter,Happy with the growth opportunities here.,positive
+1298,325,2025-Q4,Sales,0.6,8.7,10,8,8,8,Promoter,Great team culture and collaboration.,positive
+1299,325,2026-Q1,Sales,0.6,7.8,8,8,9,7,Passive,Leadership communicates clearly and often.,positive
+1300,325,2026-Q2,Sales,0.6,8.9,8,8,10,9,Promoter,Happy with the growth opportunities here.,positive
+1301,326,2025-Q3,Sales,1.0,8.9,9,10,9,10,Promoter,Proud to work on meaningful projects.,positive
+1302,326,2025-Q4,Sales,1.0,8.6,9,9,9,10,Promoter,Great team culture and collaboration.,positive
+1303,326,2026-Q1,Sales,1.0,8.7,8,10,7,6,Promoter,Leadership communicates clearly and often.,positive
+1304,326,2026-Q2,Sales,1.0,8.4,8,7,8,7,Promoter,Leadership communicates clearly and often.,positive
+1305,327,2025-Q3,Sales,2.4,6.3,7,6,6,5,Passive,Workload is manageable most weeks.,neutral
+1306,327,2025-Q4,Sales,2.4,6.6,7,6,6,6,Passive,No strong opinion either way this quarter.,neutral
+1307,327,2026-Q1,Sales,2.4,6.1,5,7,3,6,Passive,Workload is manageable most weeks.,neutral
+1308,327,2026-Q2,Sales,2.4,6.8,6,6,8,7,Passive,"Things are okay, nothing stands out.",neutral
+1309,328,2025-Q3,Operations,0.5,4.6,3,4,4,5,Detractor,Workload is manageable most weeks.,neutral
+1310,328,2025-Q4,Operations,0.5,4.5,4,3,6,5,Detractor,No strong opinion either way this quarter.,neutral
+1311,328,2026-Q1,Operations,0.5,4.3,2,2,5,4,Detractor,Feeling burnt out and under-supported.,negative
+1312,328,2026-Q2,Operations,0.5,5.6,8,5,6,7,Detractor,"Things are okay, nothing stands out.",neutral
+1313,329,2025-Q3,Sales,7.1,4.6,3,4,3,5,Detractor,Workload is manageable most weeks.,neutral
+1314,329,2025-Q4,Sales,7.1,5.1,6,3,7,3,Detractor,Workload is manageable most weeks.,neutral
+1315,329,2026-Q1,Sales,7.1,5.0,5,6,6,3,Detractor,No strong opinion either way this quarter.,neutral
+1316,329,2026-Q2,Sales,7.1,4.9,3,7,4,7,Detractor,No strong opinion either way this quarter.,neutral
+1317,330,2025-Q3,Human Resources,10.6,6.5,6,6,6,5,Passive,Workload is manageable most weeks.,neutral
+1318,330,2025-Q4,Human Resources,10.6,5.9,6,4,7,7,Detractor,Workload is manageable most weeks.,neutral
+1319,330,2026-Q1,Human Resources,10.6,6.3,6,4,7,6,Passive,No strong opinion either way this quarter.,neutral
+1320,330,2026-Q2,Human Resources,10.6,5.5,5,6,7,6,Detractor,Workload is manageable most weeks.,neutral
+1321,331,2025-Q3,Finance,0.6,8.8,8,9,10,8,Promoter,Proud to work on meaningful projects.,positive
+1322,331,2025-Q4,Finance,0.6,8.5,6,7,10,7,Promoter,Great team culture and collaboration.,positive
+1323,331,2026-Q1,Finance,0.6,9.1,8,10,8,8,Promoter,Great team culture and collaboration.,positive
+1324,331,2026-Q2,Finance,0.6,9.3,9,8,8,7,Promoter,I feel supported by my manager.,positive
+1325,332,2025-Q3,Sales,4.6,7.8,8,6,8,8,Passive,Great team culture and collaboration.,positive
+1326,332,2025-Q4,Sales,4.6,7.6,7,9,8,7,Passive,Proud to work on meaningful projects.,positive
+1327,332,2026-Q1,Sales,4.6,7.7,10,6,8,6,Passive,Great team culture and collaboration.,positive
+1328,332,2026-Q2,Sales,4.6,7.7,6,7,8,7,Passive,I feel supported by my manager.,positive
+1329,333,2025-Q3,Sales,0.4,8.3,7,6,8,8,Promoter,I feel supported by my manager.,positive
+1330,333,2025-Q4,Sales,0.4,8.2,6,9,10,5,Promoter,Happy with the growth opportunities here.,positive
+1331,333,2026-Q1,Sales,0.4,7.8,8,8,6,6,Passive,Leadership communicates clearly and often.,positive
+1332,333,2026-Q2,Sales,0.4,8.3,8,6,8,7,Promoter,Great team culture and collaboration.,positive
+1333,334,2025-Q3,R&D,0.3,6.3,4,6,8,4,Passive,"Things are okay, nothing stands out.",neutral
+1334,334,2025-Q4,R&D,0.3,7.1,7,6,6,7,Passive,Workload is manageable most weeks.,neutral
+1335,334,2026-Q1,R&D,0.3,6.3,7,5,8,7,Passive,No strong opinion either way this quarter.,neutral
+1336,334,2026-Q2,R&D,0.3,6.7,7,7,9,8,Passive,"Things are okay, nothing stands out.",neutral
+1337,335,2025-Q3,Sales,12.5,7.2,9,6,6,6,Passive,Workload is manageable most weeks.,neutral
+1338,335,2025-Q4,Sales,12.5,6.6,6,7,8,8,Passive,Workload is manageable most weeks.,neutral
+1339,335,2026-Q1,Sales,12.5,7.8,8,8,7,7,Passive,Proud to work on meaningful projects.,positive
+1340,335,2026-Q2,Sales,12.5,7.1,7,7,7,8,Passive,Workload is manageable most weeks.,neutral
+1341,336,2025-Q3,R&D,8.4,5.9,5,4,6,6,Detractor,Workload is manageable most weeks.,neutral
+1342,336,2025-Q4,R&D,8.4,7.2,6,8,8,5,Passive,Workload is manageable most weeks.,neutral
+1343,336,2026-Q1,R&D,8.4,7.0,8,8,9,7,Passive,Workload is manageable most weeks.,neutral
+1344,336,2026-Q2,R&D,8.4,6.6,7,4,7,5,Passive,"Things are okay, nothing stands out.",neutral
+1345,337,2025-Q3,R&D,5.7,5.3,5,5,3,7,Detractor,Workload is manageable most weeks.,neutral
+1346,337,2025-Q4,R&D,5.7,6.1,5,7,5,4,Passive,Workload is manageable most weeks.,neutral
+1347,337,2026-Q1,R&D,5.7,5.9,6,4,8,5,Detractor,Workload is manageable most weeks.,neutral
+1348,337,2026-Q2,R&D,5.7,6.9,7,7,8,8,Passive,No strong opinion either way this quarter.,neutral
+1349,338,2025-Q3,Sales,9.9,5.8,6,4,6,6,Detractor,No strong opinion either way this quarter.,neutral
+1350,338,2025-Q4,Sales,9.9,5.9,6,5,5,6,Detractor,"Things are okay, nothing stands out.",neutral
+1351,338,2026-Q1,Sales,9.9,5.7,6,5,5,4,Detractor,"Things are okay, nothing stands out.",neutral
+1352,338,2026-Q2,Sales,9.9,6.1,7,5,6,7,Passive,Workload is manageable most weeks.,neutral
+1353,339,2025-Q3,Finance,1.1,4.8,4,3,3,5,Detractor,No strong opinion either way this quarter.,neutral
+1354,339,2025-Q4,Finance,1.1,5.1,5,3,4,3,Detractor,Workload is manageable most weeks.,neutral
+1355,339,2026-Q1,Finance,1.1,4.9,5,4,4,3,Detractor,Workload is manageable most weeks.,neutral
+1356,339,2026-Q2,Finance,1.1,4.8,5,6,3,4,Detractor,No strong opinion either way this quarter.,neutral
+1357,340,2025-Q3,IT,0.0,5.4,5,5,5,5,Detractor,No strong opinion either way this quarter.,neutral
+1358,340,2025-Q4,IT,0.0,5.6,7,5,2,3,Detractor,Workload is manageable most weeks.,neutral
+1359,340,2026-Q1,IT,0.0,5.8,7,8,5,5,Detractor,Workload is manageable most weeks.,neutral
+1360,340,2026-Q2,IT,0.0,5.8,6,5,3,4,Detractor,"Things are okay, nothing stands out.",neutral
+1361,341,2025-Q3,Sales,2.6,7.4,9,8,7,6,Passive,Workload is manageable most weeks.,neutral
+1362,341,2025-Q4,Sales,2.6,7.7,9,8,7,7,Passive,I feel supported by my manager.,positive
+1363,341,2026-Q1,Sales,2.6,6.8,5,7,6,6,Passive,Workload is manageable most weeks.,neutral
+1364,341,2026-Q2,Sales,2.6,7.7,7,8,7,6,Passive,Great team culture and collaboration.,positive
+1365,342,2025-Q3,IT,4.0,5.4,5,4,4,4,Detractor,"Things are okay, nothing stands out.",neutral
+1366,342,2025-Q4,IT,4.0,5.1,5,4,5,5,Detractor,Workload is manageable most weeks.,neutral
+1367,342,2026-Q1,IT,4.0,4.6,5,5,6,3,Detractor,Workload is manageable most weeks.,neutral
+1368,342,2026-Q2,IT,4.0,5.1,6,3,4,6,Detractor,No strong opinion either way this quarter.,neutral
+1369,343,2025-Q3,Sales,0.7,9.5,10,10,10,8,Promoter,Happy with the growth opportunities here.,positive
+1370,343,2025-Q4,Sales,0.7,8.0,5,8,6,8,Passive,Happy with the growth opportunities here.,positive
+1371,343,2026-Q1,Sales,0.7,9.6,9,9,10,10,Promoter,Proud to work on meaningful projects.,positive
+1372,343,2026-Q2,Sales,0.7,9.9,10,8,10,10,Promoter,Leadership communicates clearly and often.,positive
+1373,344,2025-Q3,Sales,1.3,6.9,9,6,9,6,Passive,Workload is manageable most weeks.,neutral
+1374,344,2025-Q4,Sales,1.3,6.4,7,8,6,4,Passive,Workload is manageable most weeks.,neutral
+1375,344,2026-Q1,Sales,1.3,6.9,6,6,7,6,Passive,No strong opinion either way this quarter.,neutral
+1376,344,2026-Q2,Sales,1.3,7.2,6,7,8,6,Passive,"Things are okay, nothing stands out.",neutral
+1377,345,2025-Q3,Sales,1.0,8.5,8,7,7,7,Promoter,Leadership communicates clearly and often.,positive
+1378,345,2025-Q4,Sales,1.0,8.7,9,7,8,10,Promoter,I feel supported by my manager.,positive
+1379,345,2026-Q1,Sales,1.0,8.5,8,7,7,8,Promoter,Great team culture and collaboration.,positive
+1380,345,2026-Q2,Sales,1.0,8.5,9,9,9,7,Promoter,Great team culture and collaboration.,positive
+1381,346,2025-Q3,IT,1.1,7.6,7,7,6,7,Passive,Great team culture and collaboration.,positive
+1382,346,2025-Q4,IT,1.1,7.9,7,7,9,9,Passive,Leadership communicates clearly and often.,positive
+1383,346,2026-Q1,IT,1.1,7.5,8,6,6,8,Passive,Workload is manageable most weeks.,neutral
+1384,346,2026-Q2,IT,1.1,7.8,9,6,9,8,Passive,I feel supported by my manager.,positive
+1385,347,2025-Q3,R&D,1.6,5.2,7,5,4,4,Detractor,No strong opinion either way this quarter.,neutral
+1386,347,2025-Q4,R&D,1.6,6.2,6,6,6,8,Passive,"Things are okay, nothing stands out.",neutral
+1387,347,2026-Q1,R&D,1.6,6.5,6,7,7,8,Passive,Workload is manageable most weeks.,neutral
+1388,347,2026-Q2,R&D,1.6,5.4,5,7,8,5,Detractor,"Things are okay, nothing stands out.",neutral
+1389,348,2025-Q3,Operations,2.0,6.0,6,5,5,3,Passive,Workload is manageable most weeks.,neutral
+1390,348,2025-Q4,Operations,2.0,6.1,7,7,7,6,Passive,Workload is manageable most weeks.,neutral
+1391,348,2026-Q1,Operations,2.0,6.0,7,4,6,5,Detractor,No strong opinion either way this quarter.,neutral
+1392,348,2026-Q2,Operations,2.0,6.4,6,5,6,7,Passive,Workload is manageable most weeks.,neutral
+1393,349,2025-Q3,Sales,1.5,6.3,5,4,4,8,Passive,Workload is manageable most weeks.,neutral
+1394,349,2025-Q4,Sales,1.5,6.0,7,6,6,6,Detractor,"Things are okay, nothing stands out.",neutral
+1395,349,2026-Q1,Sales,1.5,6.6,6,8,6,7,Passive,No strong opinion either way this quarter.,neutral
+1396,349,2026-Q2,Sales,1.5,6.5,6,7,8,5,Passive,"Things are okay, nothing stands out.",neutral
+1397,350,2025-Q3,Operations,1.5,8.9,7,7,9,7,Promoter,Proud to work on meaningful projects.,positive
+1398,350,2025-Q4,Operations,1.5,9.7,9,10,9,10,Promoter,Leadership communicates clearly and often.,positive
+1399,350,2026-Q1,Operations,1.5,9.1,8,8,10,10,Promoter,Great team culture and collaboration.,positive
+1400,350,2026-Q2,Operations,1.5,10.0,10,9,10,10,Promoter,I feel supported by my manager.,positive
+1401,351,2025-Q3,IT,6.9,6.9,5,6,7,7,Passive,No strong opinion either way this quarter.,neutral
+1402,351,2025-Q4,IT,6.9,7.3,7,6,6,6,Passive,"Things are okay, nothing stands out.",neutral
+1403,351,2026-Q1,IT,6.9,7.2,7,9,6,7,Passive,No strong opinion either way this quarter.,neutral
+1404,351,2026-Q2,IT,6.9,7.5,6,6,7,7,Passive,No strong opinion either way this quarter.,neutral
+1405,352,2025-Q3,R&D,8.2,7.6,8,6,8,7,Passive,Leadership communicates clearly and often.,positive
+1406,352,2025-Q4,R&D,8.2,7.6,10,7,7,5,Passive,Proud to work on meaningful projects.,positive
+1407,352,2026-Q1,R&D,8.2,8.0,9,7,7,8,Promoter,Great team culture and collaboration.,positive
+1408,352,2026-Q2,R&D,8.2,8.4,10,8,9,10,Promoter,I feel supported by my manager.,positive
+1409,353,2025-Q3,IT,2.5,4.9,4,3,5,4,Detractor,No strong opinion either way this quarter.,neutral
+1410,353,2025-Q4,IT,2.5,4.8,5,5,5,3,Detractor,No strong opinion either way this quarter.,neutral
+1411,353,2026-Q1,IT,2.5,4.2,3,4,3,5,Detractor,Workload has been overwhelming lately.,negative
+1412,353,2026-Q2,IT,2.5,4.6,4,2,6,4,Detractor,No strong opinion either way this quarter.,neutral
+1413,354,2025-Q3,IT,3.6,8.2,8,7,8,7,Promoter,I feel supported by my manager.,positive
+1414,354,2025-Q4,IT,3.6,7.8,9,8,9,9,Passive,Leadership communicates clearly and often.,positive
+1415,354,2026-Q1,IT,3.6,8.3,10,8,9,7,Promoter,Great team culture and collaboration.,positive
+1416,354,2026-Q2,IT,3.6,7.8,7,7,7,10,Passive,I feel supported by my manager.,positive
+1417,355,2025-Q3,Sales,5.5,8.7,9,10,9,9,Promoter,I feel supported by my manager.,positive
+1418,355,2025-Q4,Sales,5.5,8.9,10,8,10,9,Promoter,Proud to work on meaningful projects.,positive
+1419,355,2026-Q1,Sales,5.5,9.3,9,10,9,10,Promoter,Great team culture and collaboration.,positive
+1420,355,2026-Q2,Sales,5.5,9.1,10,9,10,10,Promoter,Leadership communicates clearly and often.,positive
+1421,356,2025-Q3,IT,2.3,8.6,9,8,9,9,Promoter,Leadership communicates clearly and often.,positive
+1422,356,2025-Q4,IT,2.3,8.7,7,7,9,8,Promoter,Great team culture and collaboration.,positive
+1423,356,2026-Q1,IT,2.3,8.6,9,9,6,9,Promoter,Great team culture and collaboration.,positive
+1424,356,2026-Q2,IT,2.3,8.6,10,10,9,7,Promoter,Happy with the growth opportunities here.,positive
+1425,357,2025-Q3,Finance,6.0,7.9,8,7,8,7,Passive,Happy with the growth opportunities here.,positive
+1426,357,2025-Q4,Finance,6.0,6.9,6,7,9,6,Passive,No strong opinion either way this quarter.,neutral
+1427,357,2026-Q1,Finance,6.0,7.4,7,5,7,7,Passive,"Things are okay, nothing stands out.",neutral
+1428,357,2026-Q2,Finance,6.0,7.4,7,7,7,7,Passive,No strong opinion either way this quarter.,neutral
+1429,358,2025-Q3,Operations,0.1,7.8,8,7,10,3,Passive,Great team culture and collaboration.,positive
+1430,358,2025-Q4,Operations,0.1,7.2,7,9,7,5,Passive,No strong opinion either way this quarter.,neutral
+1431,358,2026-Q1,Operations,0.1,7.1,7,8,8,7,Passive,Workload is manageable most weeks.,neutral
+1432,358,2026-Q2,Operations,0.1,8.2,8,7,6,8,Promoter,I feel supported by my manager.,positive
+1433,359,2025-Q3,Sales,4.5,6.8,6,5,5,6,Passive,No strong opinion either way this quarter.,neutral
+1434,359,2025-Q4,Sales,4.5,7.1,8,8,6,8,Passive,"Things are okay, nothing stands out.",neutral
+1435,359,2026-Q1,Sales,4.5,7.4,7,7,7,6,Passive,"Things are okay, nothing stands out.",neutral
+1436,359,2026-Q2,Sales,4.5,6.2,6,7,7,5,Passive,Workload is manageable most weeks.,neutral
+1437,360,2025-Q3,IT,6.3,6.0,6,6,7,6,Passive,No strong opinion either way this quarter.,neutral
+1438,360,2025-Q4,IT,6.3,6.9,9,7,6,7,Passive,"Things are okay, nothing stands out.",neutral
+1439,360,2026-Q1,IT,6.3,7.9,8,7,8,7,Passive,Happy with the growth opportunities here.,positive
+1440,360,2026-Q2,IT,6.3,6.6,7,6,6,5,Passive,Workload is manageable most weeks.,neutral
+1441,361,2025-Q3,IT,0.3,7.1,6,8,7,7,Passive,Workload is manageable most weeks.,neutral
+1442,361,2025-Q4,IT,0.3,7.5,8,5,6,7,Passive,Workload is manageable most weeks.,neutral
+1443,361,2026-Q1,IT,0.3,7.0,7,6,6,6,Passive,"Things are okay, nothing stands out.",neutral
+1444,361,2026-Q2,IT,0.3,7.4,8,7,8,6,Passive,No strong opinion either way this quarter.,neutral
+1445,362,2025-Q3,Human Resources,4.0,8.3,7,7,6,8,Promoter,Great team culture and collaboration.,positive
+1446,362,2025-Q4,Human Resources,4.0,8.8,9,8,7,10,Promoter,Great team culture and collaboration.,positive
+1447,362,2026-Q1,Human Resources,4.0,9.1,10,9,10,8,Promoter,Great team culture and collaboration.,positive
+1448,362,2026-Q2,Human Resources,4.0,9.7,9,10,8,8,Promoter,Leadership communicates clearly and often.,positive
+1449,363,2025-Q3,Finance,2.2,10.0,10,10,9,8,Promoter,Great team culture and collaboration.,positive
+1450,363,2025-Q4,Finance,2.2,10.0,10,8,10,10,Promoter,Leadership communicates clearly and often.,positive
+1451,363,2026-Q1,Finance,2.2,10.0,10,10,10,8,Promoter,Great team culture and collaboration.,positive
+1452,363,2026-Q2,Finance,2.2,10.0,10,10,8,7,Promoter,Proud to work on meaningful projects.,positive
+1453,364,2025-Q3,Finance,5.7,4.9,5,4,4,6,Detractor,Workload is manageable most weeks.,neutral
+1454,364,2025-Q4,Finance,5.7,4.4,5,3,4,5,Detractor,Not enough recognition for extra effort.,negative
+1455,364,2026-Q1,Finance,5.7,5.3,6,4,4,3,Detractor,No strong opinion either way this quarter.,neutral
+1456,364,2026-Q2,Finance,5.7,5.1,4,4,4,4,Detractor,No strong opinion either way this quarter.,neutral
+1457,365,2025-Q3,Sales,0.3,10.0,9,9,10,10,Promoter,Leadership communicates clearly and often.,positive
+1458,365,2025-Q4,Sales,0.3,9.8,9,10,9,8,Promoter,Proud to work on meaningful projects.,positive
+1459,365,2026-Q1,Sales,0.3,10.0,8,9,8,10,Promoter,Great team culture and collaboration.,positive
+1460,365,2026-Q2,Sales,0.3,10.0,9,10,10,9,Promoter,Leadership communicates clearly and often.,positive
+1461,366,2025-Q3,R&D,1.2,5.5,6,6,8,6,Detractor,No strong opinion either way this quarter.,neutral
+1462,366,2025-Q4,R&D,1.2,5.9,6,6,4,7,Detractor,"Things are okay, nothing stands out.",neutral
+1463,366,2026-Q1,R&D,1.2,5.6,5,4,5,4,Detractor,"Things are okay, nothing stands out.",neutral
+1464,366,2026-Q2,R&D,1.2,5.7,7,4,6,6,Detractor,No strong opinion either way this quarter.,neutral
+1465,367,2025-Q3,Finance,1.3,6.6,7,6,7,8,Passive,Workload is manageable most weeks.,neutral
+1466,367,2025-Q4,Finance,1.3,6.4,5,8,4,7,Passive,Workload is manageable most weeks.,neutral
+1467,367,2026-Q1,Finance,1.3,6.4,6,5,7,8,Passive,No strong opinion either way this quarter.,neutral
+1468,367,2026-Q2,Finance,1.3,6.3,6,7,4,7,Passive,Workload is manageable most weeks.,neutral
+1469,368,2025-Q3,Finance,0.2,4.9,7,5,2,4,Detractor,"Things are okay, nothing stands out.",neutral
+1470,368,2025-Q4,Finance,0.2,5.3,6,4,6,4,Detractor,Workload is manageable most weeks.,neutral
+1471,368,2026-Q1,Finance,0.2,5.7,5,5,7,5,Detractor,No strong opinion either way this quarter.,neutral
+1472,368,2026-Q2,Finance,0.2,6.1,6,4,5,6,Passive,"Things are okay, nothing stands out.",neutral
+1473,369,2025-Q3,Sales,0.4,5.6,5,7,6,5,Detractor,"Things are okay, nothing stands out.",neutral
+1474,369,2025-Q4,Sales,0.4,6.1,8,8,4,5,Passive,No strong opinion either way this quarter.,neutral
+1475,369,2026-Q1,Sales,0.4,5.7,7,6,5,5,Detractor,Workload is manageable most weeks.,neutral
+1476,369,2026-Q2,Sales,0.4,5.5,5,5,6,5,Detractor,Workload is manageable most weeks.,neutral
+1477,370,2025-Q3,IT,1.6,7.5,8,9,9,7,Passive,Great team culture and collaboration.,positive
+1478,370,2025-Q4,IT,1.6,7.7,7,7,8,8,Passive,Proud to work on meaningful projects.,positive
+1479,370,2026-Q1,IT,1.6,6.7,6,8,7,8,Passive,"Things are okay, nothing stands out.",neutral
+1480,370,2026-Q2,IT,1.6,7.9,10,6,7,9,Passive,Proud to work on meaningful projects.,positive
+1481,371,2025-Q3,Sales,2.9,4.6,5,4,5,4,Detractor,"Things are okay, nothing stands out.",neutral
+1482,371,2025-Q4,Sales,2.9,4.3,5,2,3,5,Detractor,Workload has been overwhelming lately.,negative
+1483,371,2026-Q1,Sales,2.9,4.9,5,8,3,3,Detractor,Workload is manageable most weeks.,neutral
+1484,371,2026-Q2,Sales,2.9,5.0,5,4,5,3,Detractor,Workload is manageable most weeks.,neutral
+1485,372,2025-Q3,Finance,2.2,5.3,7,4,5,5,Detractor,Workload is manageable most weeks.,neutral
+1486,372,2025-Q4,Finance,2.2,6.1,5,6,7,5,Passive,"Things are okay, nothing stands out.",neutral
+1487,372,2026-Q1,Finance,2.2,5.6,6,4,7,2,Detractor,No strong opinion either way this quarter.,neutral
+1488,372,2026-Q2,Finance,2.2,6.3,5,8,5,7,Passive,No strong opinion either way this quarter.,neutral
+1489,373,2025-Q3,IT,0.9,5.8,7,6,6,4,Detractor,Workload is manageable most weeks.,neutral
+1490,373,2025-Q4,IT,0.9,5.7,6,5,5,5,Detractor,No strong opinion either way this quarter.,neutral
+1491,373,2026-Q1,IT,0.9,5.1,5,6,6,4,Detractor,Workload is manageable most weeks.,neutral
+1492,373,2026-Q2,IT,0.9,5.9,6,4,7,5,Detractor,No strong opinion either way this quarter.,neutral
+1493,374,2025-Q3,Sales,5.9,8.7,8,10,7,7,Promoter,Happy with the growth opportunities here.,positive
+1494,374,2025-Q4,Sales,5.9,9.2,9,7,9,5,Promoter,Great team culture and collaboration.,positive
+1495,374,2026-Q1,Sales,5.9,9.2,10,9,7,9,Promoter,Proud to work on meaningful projects.,positive
+1496,374,2026-Q2,Sales,5.9,9.8,10,10,10,10,Promoter,Great team culture and collaboration.,positive
+1497,375,2025-Q3,R&D,0.7,6.2,6,6,5,6,Passive,No strong opinion either way this quarter.,neutral
+1498,375,2025-Q4,R&D,0.7,6.2,5,6,7,5,Passive,No strong opinion either way this quarter.,neutral
+1499,375,2026-Q1,R&D,0.7,6.3,6,6,6,4,Passive,Workload is manageable most weeks.,neutral
+1500,375,2026-Q2,R&D,0.7,6.9,10,7,7,7,Passive,No strong opinion either way this quarter.,neutral
+1501,376,2025-Q3,Operations,1.4,4.7,4,3,5,3,Detractor,No strong opinion either way this quarter.,neutral
+1502,376,2025-Q4,Operations,1.4,5.3,5,4,4,4,Detractor,No strong opinion either way this quarter.,neutral
+1503,376,2026-Q1,Operations,1.4,5.7,5,5,5,5,Detractor,No strong opinion either way this quarter.,neutral
+1504,376,2026-Q2,Operations,1.4,5.5,6,5,4,5,Detractor,No strong opinion either way this quarter.,neutral
+1505,377,2025-Q3,Sales,0.4,5.8,5,4,5,5,Detractor,No strong opinion either way this quarter.,neutral
+1506,377,2025-Q4,Sales,0.4,6.1,7,4,3,8,Passive,"Things are okay, nothing stands out.",neutral
+1507,377,2026-Q1,Sales,0.4,6.1,6,8,8,6,Passive,Workload is manageable most weeks.,neutral
+1508,377,2026-Q2,Sales,0.4,6.7,8,7,6,7,Passive,Workload is manageable most weeks.,neutral
+1509,378,2025-Q3,R&D,0.1,5.1,5,6,3,4,Detractor,"Things are okay, nothing stands out.",neutral
+1510,378,2025-Q4,R&D,0.1,5.3,5,4,8,5,Detractor,Workload is manageable most weeks.,neutral
+1511,378,2026-Q1,R&D,0.1,5.9,6,4,4,4,Detractor,No strong opinion either way this quarter.,neutral
+1512,378,2026-Q2,R&D,0.1,5.9,5,8,4,5,Detractor,No strong opinion either way this quarter.,neutral
+1513,379,2025-Q3,R&D,0.1,6.7,7,7,7,5,Passive,Workload is manageable most weeks.,neutral
+1514,379,2025-Q4,R&D,0.1,7.3,7,6,7,7,Passive,No strong opinion either way this quarter.,neutral
+1515,379,2026-Q1,R&D,0.1,7.2,7,6,6,7,Passive,No strong opinion either way this quarter.,neutral
+1516,379,2026-Q2,R&D,0.1,7.7,7,7,7,7,Passive,I feel supported by my manager.,positive
+1517,380,2025-Q3,Human Resources,1.5,7.3,9,8,9,7,Passive,"Things are okay, nothing stands out.",neutral
+1518,380,2025-Q4,Human Resources,1.5,6.6,9,5,5,8,Passive,Workload is manageable most weeks.,neutral
+1519,380,2026-Q1,Human Resources,1.5,7.8,9,8,7,5,Passive,Great team culture and collaboration.,positive
+1520,380,2026-Q2,Human Resources,1.5,7.4,6,9,5,7,Passive,"Things are okay, nothing stands out.",neutral
+1521,381,2025-Q3,Finance,3.1,7.0,6,6,4,5,Passive,No strong opinion either way this quarter.,neutral
+1522,381,2025-Q4,Finance,3.1,7.1,6,5,5,4,Passive,"Things are okay, nothing stands out.",neutral
+1523,381,2026-Q1,Finance,3.1,7.2,7,8,8,7,Passive,Workload is manageable most weeks.,neutral
+1524,381,2026-Q2,Finance,3.1,7.5,9,5,8,5,Passive,"Things are okay, nothing stands out.",neutral
+1525,382,2025-Q3,Sales,2.4,9.2,8,8,10,8,Promoter,Leadership communicates clearly and often.,positive
+1526,382,2025-Q4,Sales,2.4,8.2,8,10,7,9,Promoter,Proud to work on meaningful projects.,positive
+1527,382,2026-Q1,Sales,2.4,8.3,9,6,9,9,Promoter,Proud to work on meaningful projects.,positive
+1528,382,2026-Q2,Sales,2.4,8.7,9,9,8,8,Promoter,I feel supported by my manager.,positive
+1529,383,2025-Q3,Sales,3.2,7.1,9,6,7,7,Passive,"Things are okay, nothing stands out.",neutral
+1530,383,2025-Q4,Sales,3.2,6.2,6,6,6,6,Passive,"Things are okay, nothing stands out.",neutral
+1531,383,2026-Q1,Sales,3.2,7.4,8,5,7,9,Passive,"Things are okay, nothing stands out.",neutral
+1532,383,2026-Q2,Sales,3.2,6.9,7,5,8,4,Passive,No strong opinion either way this quarter.,neutral
+1533,384,2025-Q3,Sales,5.8,6.5,7,6,6,5,Passive,"Things are okay, nothing stands out.",neutral
+1534,384,2025-Q4,Sales,5.8,6.7,9,5,5,6,Passive,No strong opinion either way this quarter.,neutral
+1535,384,2026-Q1,Sales,5.8,6.4,5,5,7,6,Passive,Workload is manageable most weeks.,neutral
+1536,384,2026-Q2,Sales,5.8,6.4,4,7,7,6,Passive,"Things are okay, nothing stands out.",neutral
+1537,385,2025-Q3,Finance,7.1,7.5,5,7,6,5,Passive,Workload is manageable most weeks.,neutral
+1538,385,2025-Q4,Finance,7.1,8.4,6,7,8,9,Promoter,Great team culture and collaboration.,positive
+1539,385,2026-Q1,Finance,7.1,8.8,10,7,10,8,Promoter,I feel supported by my manager.,positive
+1540,385,2026-Q2,Finance,7.1,8.7,7,9,9,9,Promoter,Happy with the growth opportunities here.,positive
+1541,386,2025-Q3,Operations,7.1,5.9,6,6,6,4,Detractor,"Things are okay, nothing stands out.",neutral
+1542,386,2025-Q4,Operations,7.1,5.0,4,4,6,3,Detractor,"Things are okay, nothing stands out.",neutral
+1543,386,2026-Q1,Operations,7.1,6.8,9,9,5,7,Passive,"Things are okay, nothing stands out.",neutral
+1544,386,2026-Q2,Operations,7.1,5.5,7,4,7,6,Detractor,No strong opinion either way this quarter.,neutral
+1545,387,2025-Q3,Operations,4.3,6.3,6,5,5,6,Passive,No strong opinion either way this quarter.,neutral
+1546,387,2025-Q4,Operations,4.3,6.7,7,4,7,6,Passive,No strong opinion either way this quarter.,neutral
+1547,387,2026-Q1,Operations,4.3,6.5,8,6,6,6,Passive,No strong opinion either way this quarter.,neutral
+1548,387,2026-Q2,Operations,4.3,6.6,7,6,5,7,Passive,No strong opinion either way this quarter.,neutral
+1549,388,2025-Q3,Sales,0.2,5.2,4,7,7,6,Detractor,No strong opinion either way this quarter.,neutral
+1550,388,2025-Q4,Sales,0.2,5.5,5,3,7,6,Detractor,Workload is manageable most weeks.,neutral
+1551,388,2026-Q1,Sales,0.2,5.2,6,6,4,4,Detractor,"Things are okay, nothing stands out.",neutral
+1552,388,2026-Q2,Sales,0.2,5.3,4,6,5,5,Detractor,No strong opinion either way this quarter.,neutral
+1553,389,2025-Q3,Operations,2.4,4.5,6,4,4,6,Detractor,Not enough recognition for extra effort.,negative
+1554,389,2025-Q4,Operations,2.4,5.2,5,5,5,4,Detractor,"Things are okay, nothing stands out.",neutral
+1555,389,2026-Q1,Operations,2.4,5.5,6,7,5,4,Detractor,Workload is manageable most weeks.,neutral
+1556,389,2026-Q2,Operations,2.4,5.6,5,5,2,6,Detractor,Workload is manageable most weeks.,neutral
+1557,390,2025-Q3,Finance,2.0,7.8,10,6,7,6,Passive,Happy with the growth opportunities here.,positive
+1558,390,2025-Q4,Finance,2.0,7.5,8,5,5,8,Passive,Leadership communicates clearly and often.,positive
+1559,390,2026-Q1,Finance,2.0,7.4,7,6,9,6,Passive,"Things are okay, nothing stands out.",neutral
+1560,390,2026-Q2,Finance,2.0,7.6,8,9,6,7,Passive,Great team culture and collaboration.,positive
+1561,391,2025-Q3,Operations,1.8,6.3,8,6,7,5,Passive,"Things are okay, nothing stands out.",neutral
+1562,391,2025-Q4,Operations,1.8,6.7,6,7,6,9,Passive,No strong opinion either way this quarter.,neutral
+1563,391,2026-Q1,Operations,1.8,7.1,6,4,6,6,Passive,"Things are okay, nothing stands out.",neutral
+1564,391,2026-Q2,Operations,1.8,6.1,6,5,4,7,Passive,No strong opinion either way this quarter.,neutral
+1565,392,2025-Q3,Sales,7.1,9.5,10,9,10,10,Promoter,Happy with the growth opportunities here.,positive
+1566,392,2025-Q4,Sales,7.1,9.1,9,8,7,8,Promoter,I feel supported by my manager.,positive
+1567,392,2026-Q1,Sales,7.1,9.3,9,8,9,8,Promoter,Happy with the growth opportunities here.,positive
+1568,392,2026-Q2,Sales,7.1,9.2,9,7,10,8,Promoter,Great team culture and collaboration.,positive
+1569,393,2025-Q3,R&D,7.2,6.1,7,5,7,5,Passive,No strong opinion either way this quarter.,neutral
+1570,393,2025-Q4,R&D,7.2,6.3,8,5,4,5,Passive,Workload is manageable most weeks.,neutral
+1571,393,2026-Q1,R&D,7.2,6.2,7,6,8,6,Passive,Workload is manageable most weeks.,neutral
+1572,393,2026-Q2,R&D,7.2,6.3,7,6,6,6,Passive,"Things are okay, nothing stands out.",neutral
+1573,394,2025-Q3,IT,2.1,9.0,7,8,8,9,Promoter,Proud to work on meaningful projects.,positive
+1574,394,2025-Q4,IT,2.1,8.6,9,7,8,9,Promoter,Happy with the growth opportunities here.,positive
+1575,394,2026-Q1,IT,2.1,8.8,10,7,10,7,Promoter,Happy with the growth opportunities here.,positive
+1576,394,2026-Q2,IT,2.1,9.7,10,10,8,9,Promoter,Leadership communicates clearly and often.,positive
+1577,395,2025-Q3,Operations,2.5,6.1,4,6,6,5,Passive,"Things are okay, nothing stands out.",neutral
+1578,395,2025-Q4,Operations,2.5,5.6,4,6,7,5,Detractor,"Things are okay, nothing stands out.",neutral
+1579,395,2026-Q1,Operations,2.5,6.4,5,6,5,7,Passive,"Things are okay, nothing stands out.",neutral
+1580,395,2026-Q2,Operations,2.5,7.3,6,8,6,7,Passive,"Things are okay, nothing stands out.",neutral
+1581,396,2025-Q3,Finance,0.7,6.2,8,6,6,6,Passive,No strong opinion either way this quarter.,neutral
+1582,396,2025-Q4,Finance,0.7,6.4,7,7,6,7,Passive,No strong opinion either way this quarter.,neutral
+1583,396,2026-Q1,Finance,0.7,5.8,7,7,5,5,Detractor,Workload is manageable most weeks.,neutral
+1584,396,2026-Q2,Finance,0.7,6.3,4,7,5,5,Passive,"Things are okay, nothing stands out.",neutral
+1585,397,2025-Q3,R&D,6.0,6.5,6,7,5,8,Passive,Workload is manageable most weeks.,neutral
+1586,397,2025-Q4,R&D,6.0,6.3,6,8,5,4,Passive,No strong opinion either way this quarter.,neutral
+1587,397,2026-Q1,R&D,6.0,6.5,7,6,7,6,Passive,Workload is manageable most weeks.,neutral
+1588,397,2026-Q2,R&D,6.0,5.6,6,4,2,5,Detractor,"Things are okay, nothing stands out.",neutral
+1589,398,2025-Q3,IT,7.0,6.6,6,6,6,6,Passive,Workload is manageable most weeks.,neutral
+1590,398,2025-Q4,IT,7.0,6.6,7,6,5,5,Passive,"Things are okay, nothing stands out.",neutral
+1591,398,2026-Q1,IT,7.0,7.3,7,8,6,6,Passive,No strong opinion either way this quarter.,neutral
+1592,398,2026-Q2,IT,7.0,6.7,6,8,5,5,Passive,"Things are okay, nothing stands out.",neutral
+1593,399,2025-Q3,Sales,5.4,6.2,7,7,5,6,Passive,No strong opinion either way this quarter.,neutral
+1594,399,2025-Q4,Sales,5.4,6.8,6,6,6,8,Passive,No strong opinion either way this quarter.,neutral
+1595,399,2026-Q1,Sales,5.4,5.4,3,4,6,4,Detractor,"Things are okay, nothing stands out.",neutral
+1596,399,2026-Q2,Sales,5.4,6.4,7,6,6,6,Passive,"Things are okay, nothing stands out.",neutral
+1597,400,2025-Q3,Finance,8.7,6.0,7,5,7,6,Passive,No strong opinion either way this quarter.,neutral
+1598,400,2025-Q4,Finance,8.7,6.0,7,7,5,5,Passive,Workload is manageable most weeks.,neutral
+1599,400,2026-Q1,Finance,8.7,4.8,7,4,7,4,Detractor,Workload is manageable most weeks.,neutral
+1600,400,2026-Q2,Finance,8.7,6.4,6,5,6,5,Passive,"Things are okay, nothing stands out.",neutral
+1601,401,2025-Q3,Finance,6.0,3.4,4,4,3,2,Detractor,Not enough recognition for extra effort.,negative
+1602,401,2025-Q4,Finance,6.0,2.8,2,1,1,4,Detractor,Communication from leadership could improve.,negative
+1603,401,2026-Q1,Finance,6.0,3.9,3,2,4,4,Detractor,Feeling burnt out and under-supported.,negative
+1604,401,2026-Q2,Finance,6.0,3.6,4,3,4,4,Detractor,Workload has been overwhelming lately.,negative
+1605,402,2025-Q3,Sales,2.6,8.7,9,10,6,8,Promoter,Great team culture and collaboration.,positive
+1606,402,2025-Q4,Sales,2.6,10.0,9,10,9,10,Promoter,Proud to work on meaningful projects.,positive
+1607,402,2026-Q1,Sales,2.6,9.6,10,9,10,9,Promoter,I feel supported by my manager.,positive
+1608,402,2026-Q2,Sales,2.6,10.0,10,8,8,9,Promoter,Happy with the growth opportunities here.,positive
+1609,403,2025-Q3,Human Resources,2.3,9.3,8,9,9,9,Promoter,I feel supported by my manager.,positive
+1610,403,2025-Q4,Human Resources,2.3,9.7,9,10,10,9,Promoter,Proud to work on meaningful projects.,positive
+1611,403,2026-Q1,Human Resources,2.3,9.9,9,10,8,9,Promoter,Leadership communicates clearly and often.,positive
+1612,403,2026-Q2,Human Resources,2.3,10.0,10,8,9,10,Promoter,Proud to work on meaningful projects.,positive
+1613,404,2025-Q3,IT,0.0,5.9,6,4,7,6,Detractor,No strong opinion either way this quarter.,neutral
+1614,404,2025-Q4,IT,0.0,5.8,4,5,4,6,Detractor,"Things are okay, nothing stands out.",neutral
+1615,404,2026-Q1,IT,0.0,6.4,6,7,5,6,Passive,Workload is manageable most weeks.,neutral
+1616,404,2026-Q2,IT,0.0,7.2,5,5,6,6,Passive,"Things are okay, nothing stands out.",neutral
+1617,405,2025-Q3,Finance,5.7,6.5,6,7,7,6,Passive,"Things are okay, nothing stands out.",neutral
+1618,405,2025-Q4,Finance,5.7,6.0,6,4,7,6,Passive,No strong opinion either way this quarter.,neutral
+1619,405,2026-Q1,Finance,5.7,6.1,7,6,4,4,Passive,"Things are okay, nothing stands out.",neutral
+1620,405,2026-Q2,Finance,5.7,6.6,5,6,6,6,Passive,No strong opinion either way this quarter.,neutral
+1621,406,2025-Q3,IT,1.6,7.8,8,8,5,5,Passive,Great team culture and collaboration.,positive
+1622,406,2025-Q4,IT,1.6,7.0,5,9,5,6,Passive,Workload is manageable most weeks.,neutral
+1623,406,2026-Q1,IT,1.6,7.5,7,8,7,5,Passive,I feel supported by my manager.,positive
+1624,406,2026-Q2,IT,1.6,8.3,8,8,4,8,Promoter,Proud to work on meaningful projects.,positive
+1625,407,2025-Q3,IT,6.5,6.1,7,4,5,5,Passive,Workload is manageable most weeks.,neutral
+1626,407,2025-Q4,IT,6.5,6.8,7,7,8,7,Passive,"Things are okay, nothing stands out.",neutral
+1627,407,2026-Q1,IT,6.5,6.1,6,5,3,7,Passive,No strong opinion either way this quarter.,neutral
+1628,407,2026-Q2,IT,6.5,6.8,6,5,5,6,Passive,"Things are okay, nothing stands out.",neutral
+1629,408,2025-Q3,R&D,4.0,7.3,7,6,6,7,Passive,"Things are okay, nothing stands out.",neutral
+1630,408,2025-Q4,R&D,4.0,7.7,9,7,6,8,Passive,Leadership communicates clearly and often.,positive
+1631,408,2026-Q1,R&D,4.0,7.0,10,9,8,7,Passive,Workload is manageable most weeks.,neutral
+1632,408,2026-Q2,R&D,4.0,7.2,7,5,6,5,Passive,No strong opinion either way this quarter.,neutral
+1633,409,2025-Q3,Finance,2.2,8.1,8,8,8,9,Promoter,Great team culture and collaboration.,positive
+1634,409,2025-Q4,Finance,2.2,7.5,8,7,5,8,Passive,Proud to work on meaningful projects.,positive
+1635,409,2026-Q1,Finance,2.2,7.9,8,7,9,7,Passive,Proud to work on meaningful projects.,positive
+1636,409,2026-Q2,Finance,2.2,8.2,8,8,8,7,Promoter,Proud to work on meaningful projects.,positive
+1637,410,2025-Q3,R&D,3.1,8.3,9,7,9,9,Promoter,Leadership communicates clearly and often.,positive
+1638,410,2025-Q4,R&D,3.1,8.2,10,6,7,8,Promoter,Proud to work on meaningful projects.,positive
+1639,410,2026-Q1,R&D,3.1,8.7,8,9,10,9,Promoter,Great team culture and collaboration.,positive
+1640,410,2026-Q2,R&D,3.1,7.6,7,7,6,8,Passive,Happy with the growth opportunities here.,positive
+1641,411,2025-Q3,Finance,1.7,4.7,4,3,5,4,Detractor,"Things are okay, nothing stands out.",neutral
+1642,411,2025-Q4,Finance,1.7,5.4,7,6,3,3,Detractor,No strong opinion either way this quarter.,neutral
+1643,411,2026-Q1,Finance,1.7,5.1,7,6,6,6,Detractor,No strong opinion either way this quarter.,neutral
+1644,411,2026-Q2,Finance,1.7,5.3,6,4,8,3,Detractor,"Things are okay, nothing stands out.",neutral
+1645,412,2025-Q3,Sales,3.6,6.5,6,5,7,7,Passive,Workload is manageable most weeks.,neutral
+1646,412,2025-Q4,Sales,3.6,7.4,10,7,8,8,Passive,Workload is manageable most weeks.,neutral
+1647,412,2026-Q1,Sales,3.6,6.8,8,4,8,6,Passive,"Things are okay, nothing stands out.",neutral
+1648,412,2026-Q2,Sales,3.6,7.0,7,9,7,6,Passive,Workload is manageable most weeks.,neutral
+1649,413,2025-Q3,IT,4.8,5.6,5,4,4,4,Detractor,Workload is manageable most weeks.,neutral
+1650,413,2025-Q4,IT,4.8,5.7,7,5,7,5,Detractor,Workload is manageable most weeks.,neutral
+1651,413,2026-Q1,IT,4.8,5.6,5,7,2,6,Detractor,No strong opinion either way this quarter.,neutral
+1652,413,2026-Q2,IT,4.8,5.1,4,5,4,5,Detractor,Workload is manageable most weeks.,neutral
+1653,414,2025-Q3,R&D,3.5,7.5,9,7,7,9,Passive,Happy with the growth opportunities here.,positive
+1654,414,2025-Q4,R&D,3.5,7.1,8,7,7,6,Passive,Workload is manageable most weeks.,neutral
+1655,414,2026-Q1,R&D,3.5,7.6,6,6,5,4,Passive,Proud to work on meaningful projects.,positive
+1656,414,2026-Q2,R&D,3.5,7.6,7,8,6,6,Passive,Happy with the growth opportunities here.,positive
+1657,415,2025-Q3,IT,1.8,7.2,7,6,6,6,Passive,No strong opinion either way this quarter.,neutral
+1658,415,2025-Q4,IT,1.8,7.1,8,8,8,9,Passive,Workload is manageable most weeks.,neutral
+1659,415,2026-Q1,IT,1.8,7.9,9,8,8,7,Passive,Proud to work on meaningful projects.,positive
+1660,415,2026-Q2,IT,1.8,7.1,7,6,7,6,Passive,Workload is manageable most weeks.,neutral
+1661,416,2025-Q3,IT,2.7,5.5,4,3,6,5,Detractor,No strong opinion either way this quarter.,neutral
+1662,416,2025-Q4,IT,2.7,5.2,6,6,5,6,Detractor,No strong opinion either way this quarter.,neutral
+1663,416,2026-Q1,IT,2.7,5.0,5,5,5,2,Detractor,No strong opinion either way this quarter.,neutral
+1664,416,2026-Q2,IT,2.7,4.7,7,4,5,5,Detractor,Workload is manageable most weeks.,neutral
+1665,417,2025-Q3,Sales,0.7,7.9,7,9,7,7,Passive,Proud to work on meaningful projects.,positive
+1666,417,2025-Q4,Sales,0.7,8.3,9,8,8,6,Promoter,Leadership communicates clearly and often.,positive
+1667,417,2026-Q1,Sales,0.7,7.9,8,7,5,8,Passive,Leadership communicates clearly and often.,positive
+1668,417,2026-Q2,Sales,0.7,8.7,9,8,8,8,Promoter,Great team culture and collaboration.,positive
+1669,418,2025-Q3,Finance,3.7,6.5,6,6,4,5,Passive,"Things are okay, nothing stands out.",neutral
+1670,418,2025-Q4,Finance,3.7,7.4,8,7,8,7,Passive,"Things are okay, nothing stands out.",neutral
+1671,418,2026-Q1,Finance,3.7,6.4,6,6,5,6,Passive,"Things are okay, nothing stands out.",neutral
+1672,418,2026-Q2,Finance,3.7,6.6,5,5,5,7,Passive,"Things are okay, nothing stands out.",neutral
+1673,419,2025-Q3,Sales,0.3,4.7,5,3,3,4,Detractor,No strong opinion either way this quarter.,neutral
+1674,419,2025-Q4,Sales,0.3,4.8,3,4,3,3,Detractor,No strong opinion either way this quarter.,neutral
+1675,419,2026-Q1,Sales,0.3,5.2,6,5,4,4,Detractor,"Things are okay, nothing stands out.",neutral
+1676,419,2026-Q2,Sales,0.3,5.2,6,4,6,4,Detractor,No strong opinion either way this quarter.,neutral
+1677,420,2025-Q3,Human Resources,3.1,9.7,8,10,9,8,Promoter,Proud to work on meaningful projects.,positive
+1678,420,2025-Q4,Human Resources,3.1,10.0,10,10,10,9,Promoter,Proud to work on meaningful projects.,positive
+1679,420,2026-Q1,Human Resources,3.1,10.0,10,9,10,10,Promoter,Proud to work on meaningful projects.,positive
+1680,420,2026-Q2,Human Resources,3.1,9.6,10,9,8,9,Promoter,Happy with the growth opportunities here.,positive
+1681,421,2025-Q3,IT,0.1,6.5,6,6,7,7,Passive,No strong opinion either way this quarter.,neutral
+1682,421,2025-Q4,IT,0.1,7.2,8,8,4,7,Passive,Workload is manageable most weeks.,neutral
+1683,421,2026-Q1,IT,0.1,6.5,4,7,6,6,Passive,"Things are okay, nothing stands out.",neutral
+1684,421,2026-Q2,IT,0.1,6.7,7,2,6,8,Passive,Workload is manageable most weeks.,neutral
+1685,422,2025-Q3,Operations,0.6,6.7,8,6,5,7,Passive,No strong opinion either way this quarter.,neutral
+1686,422,2025-Q4,Operations,0.6,6.5,6,4,5,5,Passive,"Things are okay, nothing stands out.",neutral
+1687,422,2026-Q1,Operations,0.6,6.8,5,3,5,6,Passive,Workload is manageable most weeks.,neutral
+1688,422,2026-Q2,Operations,0.6,6.3,6,6,5,9,Passive,No strong opinion either way this quarter.,neutral
+1689,423,2025-Q3,R&D,4.6,5.2,6,4,6,5,Detractor,No strong opinion either way this quarter.,neutral
+1690,423,2025-Q4,R&D,4.6,4.7,4,3,5,4,Detractor,"Things are okay, nothing stands out.",neutral
+1691,423,2026-Q1,R&D,4.6,4.7,4,5,4,5,Detractor,No strong opinion either way this quarter.,neutral
+1692,423,2026-Q2,R&D,4.6,4.7,4,5,6,6,Detractor,No strong opinion either way this quarter.,neutral
+1693,424,2025-Q3,Sales,4.9,5.3,6,6,5,5,Detractor,"Things are okay, nothing stands out.",neutral
+1694,424,2025-Q4,Sales,4.9,5.2,5,6,3,5,Detractor,Workload is manageable most weeks.,neutral
+1695,424,2026-Q1,Sales,4.9,6.0,7,6,5,5,Detractor,"Things are okay, nothing stands out.",neutral
+1696,424,2026-Q2,Sales,4.9,5.0,4,6,5,4,Detractor,No strong opinion either way this quarter.,neutral
+1697,425,2025-Q3,R&D,3.4,6.5,5,4,6,6,Passive,"Things are okay, nothing stands out.",neutral
+1698,425,2025-Q4,R&D,3.4,7.1,9,4,7,6,Passive,Workload is manageable most weeks.,neutral
+1699,425,2026-Q1,R&D,3.4,6.4,7,5,7,5,Passive,No strong opinion either way this quarter.,neutral
+1700,425,2026-Q2,R&D,3.4,7.3,7,7,9,4,Passive,Workload is manageable most weeks.,neutral
+1701,426,2025-Q3,IT,5.3,7.2,8,6,8,9,Passive,No strong opinion either way this quarter.,neutral
+1702,426,2025-Q4,IT,5.3,7.7,6,7,7,6,Passive,Proud to work on meaningful projects.,positive
+1703,426,2026-Q1,IT,5.3,7.4,6,6,7,9,Passive,No strong opinion either way this quarter.,neutral
+1704,426,2026-Q2,IT,5.3,7.0,7,7,6,6,Passive,"Things are okay, nothing stands out.",neutral
+1705,427,2025-Q3,Operations,0.6,8.0,6,9,5,7,Promoter,Happy with the growth opportunities here.,positive
+1706,427,2025-Q4,Operations,0.6,6.9,7,5,5,7,Passive,Workload is manageable most weeks.,neutral
+1707,427,2026-Q1,Operations,0.6,7.8,7,7,7,7,Passive,Proud to work on meaningful projects.,positive
+1708,427,2026-Q2,Operations,0.6,7.7,7,7,9,9,Passive,Leadership communicates clearly and often.,positive
+1709,428,2025-Q3,Sales,0.0,7.9,7,8,8,6,Passive,I feel supported by my manager.,positive
+1710,428,2025-Q4,Sales,0.0,7.9,9,7,7,7,Passive,Great team culture and collaboration.,positive
+1711,428,2026-Q1,Sales,0.0,8.0,8,7,9,6,Passive,Happy with the growth opportunities here.,positive
+1712,428,2026-Q2,Sales,0.0,7.0,5,7,6,7,Passive,Workload is manageable most weeks.,neutral
+1713,429,2025-Q3,Sales,0.4,5.2,6,5,9,5,Detractor,No strong opinion either way this quarter.,neutral
+1714,429,2025-Q4,Sales,0.4,5.0,5,7,7,4,Detractor,"Things are okay, nothing stands out.",neutral
+1715,429,2026-Q1,Sales,0.4,5.9,8,6,4,7,Detractor,Workload is manageable most weeks.,neutral
+1716,429,2026-Q2,Sales,0.4,6.2,8,6,6,4,Passive,No strong opinion either way this quarter.,neutral
+1717,430,2025-Q3,Sales,0.1,5.8,5,6,4,5,Detractor,"Things are okay, nothing stands out.",neutral
+1718,430,2025-Q4,Sales,0.1,5.6,8,6,3,5,Detractor,Workload is manageable most weeks.,neutral
+1719,430,2026-Q1,Sales,0.1,5.6,6,5,5,4,Detractor,Workload is manageable most weeks.,neutral
+1720,430,2026-Q2,Sales,0.1,5.2,5,7,5,4,Detractor,Workload is manageable most weeks.,neutral
+1721,431,2025-Q3,R&D,6.4,6.4,6,5,6,3,Passive,No strong opinion either way this quarter.,neutral
+1722,431,2025-Q4,R&D,6.4,6.0,5,6,5,3,Detractor,"Things are okay, nothing stands out.",neutral
+1723,431,2026-Q1,R&D,6.4,6.4,6,6,8,5,Passive,No strong opinion either way this quarter.,neutral
+1724,431,2026-Q2,R&D,6.4,6.6,7,7,6,6,Passive,Workload is manageable most weeks.,neutral
+1725,432,2025-Q3,Sales,0.9,7.8,8,8,7,8,Passive,I feel supported by my manager.,positive
+1726,432,2025-Q4,Sales,0.9,7.9,7,6,7,7,Passive,Proud to work on meaningful projects.,positive
+1727,432,2026-Q1,Sales,0.9,8.0,7,10,9,7,Passive,I feel supported by my manager.,positive
+1728,432,2026-Q2,Sales,0.9,8.2,8,9,10,8,Promoter,Great team culture and collaboration.,positive
+1729,433,2025-Q3,R&D,5.5,9.1,9,9,7,8,Promoter,I feel supported by my manager.,positive
+1730,433,2025-Q4,R&D,5.5,8.3,8,8,9,10,Promoter,Happy with the growth opportunities here.,positive
+1731,433,2026-Q1,R&D,5.5,8.9,9,8,8,8,Promoter,Proud to work on meaningful projects.,positive
+1732,433,2026-Q2,R&D,5.5,9.1,10,9,8,6,Promoter,Leadership communicates clearly and often.,positive
+1733,434,2025-Q3,R&D,2.6,5.8,5,7,5,5,Detractor,"Things are okay, nothing stands out.",neutral
+1734,434,2025-Q4,R&D,2.6,5.6,5,7,4,3,Detractor,Workload is manageable most weeks.,neutral
+1735,434,2026-Q1,R&D,2.6,6.0,8,6,5,4,Passive,Workload is manageable most weeks.,neutral
+1736,434,2026-Q2,R&D,2.6,6.0,6,6,5,4,Passive,Workload is manageable most weeks.,neutral
+1737,435,2025-Q3,Sales,5.1,7.2,7,6,5,6,Passive,No strong opinion either way this quarter.,neutral
+1738,435,2025-Q4,Sales,5.1,7.1,7,7,9,8,Passive,No strong opinion either way this quarter.,neutral
+1739,435,2026-Q1,Sales,5.1,7.0,4,7,7,8,Passive,"Things are okay, nothing stands out.",neutral
+1740,435,2026-Q2,Sales,5.1,7.4,7,6,6,5,Passive,No strong opinion either way this quarter.,neutral
+1741,436,2025-Q3,Sales,1.7,7.9,8,9,7,6,Passive,I feel supported by my manager.,positive
+1742,436,2025-Q4,Sales,1.7,6.9,7,8,6,6,Passive,"Things are okay, nothing stands out.",neutral
+1743,436,2026-Q1,Sales,1.7,7.5,5,9,7,7,Passive,Happy with the growth opportunities here.,positive
+1744,436,2026-Q2,Sales,1.7,7.4,7,7,8,7,Passive,Workload is manageable most weeks.,neutral
+1745,437,2025-Q3,Operations,0.5,6.0,6,6,6,5,Passive,Workload is manageable most weeks.,neutral
+1746,437,2025-Q4,Operations,0.5,7.6,8,7,7,5,Passive,Great team culture and collaboration.,positive
+1747,437,2026-Q1,Operations,0.5,8.0,8,7,9,8,Passive,Proud to work on meaningful projects.,positive
+1748,437,2026-Q2,Operations,0.5,7.4,8,7,5,5,Passive,"Things are okay, nothing stands out.",neutral
+1749,438,2025-Q3,Finance,1.0,7.4,7,9,7,6,Passive,"Things are okay, nothing stands out.",neutral
+1750,438,2025-Q4,Finance,1.0,7.2,8,8,9,5,Passive,No strong opinion either way this quarter.,neutral
+1751,438,2026-Q1,Finance,1.0,7.4,7,8,6,8,Passive,No strong opinion either way this quarter.,neutral
+1752,438,2026-Q2,Finance,1.0,8.3,7,8,10,8,Promoter,Great team culture and collaboration.,positive
+1753,439,2025-Q3,Sales,6.5,7.2,7,7,6,7,Passive,No strong opinion either way this quarter.,neutral
+1754,439,2025-Q4,Sales,6.5,8.3,9,6,8,6,Promoter,I feel supported by my manager.,positive
+1755,439,2026-Q1,Sales,6.5,7.8,7,7,6,5,Passive,I feel supported by my manager.,positive
+1756,439,2026-Q2,Sales,6.5,8.1,8,8,8,8,Promoter,Proud to work on meaningful projects.,positive
+1757,440,2025-Q3,Sales,4.9,8.6,7,9,10,7,Promoter,I feel supported by my manager.,positive
+1758,440,2025-Q4,Sales,4.9,8.0,9,7,7,7,Promoter,Great team culture and collaboration.,positive
+1759,440,2026-Q1,Sales,4.9,7.4,6,7,8,6,Passive,Workload is manageable most weeks.,neutral
+1760,440,2026-Q2,Sales,4.9,8.3,7,7,6,6,Promoter,Leadership communicates clearly and often.,positive
+1761,441,2025-Q3,Finance,20.0,6.2,7,5,7,6,Passive,"Things are okay, nothing stands out.",neutral
+1762,441,2025-Q4,Finance,20.0,6.3,5,6,7,5,Passive,Workload is manageable most weeks.,neutral
+1763,441,2026-Q1,Finance,20.0,6.6,7,8,4,7,Passive,"Things are okay, nothing stands out.",neutral
+1764,441,2026-Q2,Finance,20.0,6.4,7,4,6,5,Passive,No strong opinion either way this quarter.,neutral
+1765,442,2025-Q3,Sales,0.6,6.7,6,7,7,7,Passive,Workload is manageable most weeks.,neutral
+1766,442,2025-Q4,Sales,0.6,6.0,5,5,7,5,Detractor,Workload is manageable most weeks.,neutral
+1767,442,2026-Q1,Sales,0.6,6.6,7,5,6,5,Passive,No strong opinion either way this quarter.,neutral
+1768,442,2026-Q2,Sales,0.6,6.1,7,5,4,6,Passive,Workload is manageable most weeks.,neutral
+1769,443,2025-Q3,Human Resources,2.8,7.2,7,4,8,6,Passive,No strong opinion either way this quarter.,neutral
+1770,443,2025-Q4,Human Resources,2.8,7.2,8,7,5,6,Passive,Workload is manageable most weeks.,neutral
+1771,443,2026-Q1,Human Resources,2.8,8.2,6,7,8,6,Promoter,I feel supported by my manager.,positive
+1772,443,2026-Q2,Human Resources,2.8,8.2,8,8,8,9,Promoter,Leadership communicates clearly and often.,positive
+1773,444,2025-Q3,R&D,0.8,8.5,9,8,10,8,Promoter,Leadership communicates clearly and often.,positive
+1774,444,2025-Q4,R&D,0.8,9.1,9,10,9,9,Promoter,I feel supported by my manager.,positive
+1775,444,2026-Q1,R&D,0.8,9.4,8,9,9,7,Promoter,I feel supported by my manager.,positive
+1776,444,2026-Q2,R&D,0.8,9.5,10,10,8,10,Promoter,Proud to work on meaningful projects.,positive
+1777,445,2025-Q3,Operations,1.1,8.8,9,8,8,8,Promoter,I feel supported by my manager.,positive
+1778,445,2025-Q4,Operations,1.1,9.3,9,7,8,10,Promoter,Proud to work on meaningful projects.,positive
+1779,445,2026-Q1,Operations,1.1,8.9,8,10,9,9,Promoter,I feel supported by my manager.,positive
+1780,445,2026-Q2,Operations,1.1,9.3,10,7,8,8,Promoter,Leadership communicates clearly and often.,positive
+1781,446,2025-Q3,Sales,2.1,7.7,8,9,9,7,Passive,Leadership communicates clearly and often.,positive
+1782,446,2025-Q4,Sales,2.1,8.1,7,6,8,8,Promoter,Leadership communicates clearly and often.,positive
+1783,446,2026-Q1,Sales,2.1,8.4,10,8,8,8,Promoter,Great team culture and collaboration.,positive
+1784,446,2026-Q2,Sales,2.1,8.4,7,10,9,8,Promoter,Great team culture and collaboration.,positive
+1785,447,2025-Q3,Sales,6.5,7.2,8,6,7,6,Passive,"Things are okay, nothing stands out.",neutral
+1786,447,2025-Q4,Sales,6.5,7.0,7,6,5,7,Passive,"Things are okay, nothing stands out.",neutral
+1787,447,2026-Q1,Sales,6.5,7.5,7,8,6,9,Passive,Great team culture and collaboration.,positive
+1788,447,2026-Q2,Sales,6.5,7.0,9,8,6,8,Passive,Workload is manageable most weeks.,neutral
+1789,448,2025-Q3,R&D,7.3,8.8,10,9,7,8,Promoter,Great team culture and collaboration.,positive
+1790,448,2025-Q4,R&D,7.3,8.9,10,10,8,8,Promoter,Happy with the growth opportunities here.,positive
+1791,448,2026-Q1,R&D,7.3,9.8,9,9,9,9,Promoter,I feel supported by my manager.,positive
+1792,448,2026-Q2,R&D,7.3,9.1,8,9,7,8,Promoter,Great team culture and collaboration.,positive
+1793,449,2025-Q3,Finance,1.3,5.8,6,5,5,5,Detractor,Workload is manageable most weeks.,neutral
+1794,449,2025-Q4,Finance,1.3,7.2,8,8,8,7,Passive,Workload is manageable most weeks.,neutral
+1795,449,2026-Q1,Finance,1.3,6.0,7,5,6,5,Detractor,Workload is manageable most weeks.,neutral
+1796,449,2026-Q2,Finance,1.3,7.5,7,7,8,8,Passive,"Things are okay, nothing stands out.",neutral
+1797,450,2025-Q3,IT,0.9,7.0,7,8,7,7,Passive,No strong opinion either way this quarter.,neutral
+1798,450,2025-Q4,IT,0.9,6.3,4,6,5,5,Passive,No strong opinion either way this quarter.,neutral
+1799,450,2026-Q1,IT,0.9,6.9,7,8,7,7,Passive,Workload is manageable most weeks.,neutral
+1800,450,2026-Q2,IT,0.9,6.8,7,7,6,6,Passive,No strong opinion either way this quarter.,neutral
